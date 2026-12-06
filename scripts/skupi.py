@@ -144,7 +144,7 @@ def iso(d):
 # Redoslijed je bitan: prvo pravilo koje odgovara određuje vrstu.
 VRSTE = [
     ("juhe", r"\b(juh|corb|supa|supe|supi|varivo|variv|manestr|ricet|gulas|paprikas|grah\b|soup|stew|chili|chowder|bisque|pho\b|minestrone)"),
-    ("kolaci", r"(kolac|torta|usecer|karamel|buhtl|banana bre|hrpic|torte|tortu|kolacic|keks|biskvit|stangic|kuglic|rolat|rozen|sit[ae]\b|snit|krafn|fritul|kroasan|strudl|struk|savijac|pita od jabuk|tiramisu|puding|krem[ae]?\b|sladoled|desert|slatk|cokolad|muffin|brownie|cookie|cake|cupcake|dessert|pie\b|crumble|cobbler|fudge|candy|cinnamon roll|banana bread|bars?\b|smuti|smoothie)"),
+    ("kolaci", r"(kolac|torta|rolic|usecer|karamel|buhtl|banana bre|hrpic|torte|tortu|kolacic|keks|biskvit|stangic|kuglic|rolat|rozen|sit[ae]\b|snit|krafn|fritul|kroasan|strudl|struk|savijac|pita od jabuk|tiramisu|puding|krem[ae]?\b|sladoled|desert|slatk|cokolad|muffin|brownie|cookie|cake|cupcake|dessert|pie\b|crumble|cobbler|fudge|candy|cinnamon roll|banana bread|bars?\b|smuti|smoothie)"),
     ("salate", r"(salat|salad|slaw)"),
     ("dorucak", r"(dorucak|breakfast|brunch|palacink|pancake|waffle|vafl|omlet|omelet|kajgan|jaja|eggs?\b|french toast|granola|zobene|oats|overnight|frittata|quiche|shakshuka)"),
     ("predjela", r"(predjel|namaz|pasteta|dip\b|hummus|humus|grickal|snack|appetizer|bruschett|umak|sos\b|sosovi|sauce|dressing|zimnic|ajvar|marmelad|dzem\b|pekmez|cips|chips|turšij|tursij|kiselo povrce|pickle|salsa)"),
@@ -160,8 +160,11 @@ def razvrstaj(item, hint=""):
     ostalo = norm(" ".join([hint, item.get("opis", "")]))
     vrsta = None
     # najprije gledamo naslov, pa kategoriju izvora; opis zna zavarati pa ga ne gledamo
-    for txt in (naslov, norm(hint)):
+    for i, txt in enumerate((naslov, norm(hint))):
         for k, pat in VRSTE:
+            # u kategorijama izvora "doručak" vrijedi samo ako tako i piše
+            if i == 1 and k == "dorucak":
+                pat = r"(dorucak|breakfast|brunch)"
             if re.search(pat, txt):
                 vrsta = k
                 break
@@ -342,14 +345,13 @@ def main():
         for r in novi:
             if r["url"] in recepti:
                 continue
+            if any(x["izvor"] == r["izvor"] and x["naslov"] == r["naslov"] for x in recepti.values()):
+                continue
             datum = r.pop("_datum", None)
-            hint = r.pop("_hint", "")
+            r["kat"] = r.pop("_hint", "")[:200]
             fiksna = r.pop("_vrsta", None)
-            razvrstaj(r, hint)
-            # Recepti.com ima vlastite kategorije; vjerujemo im, osim kad naslov
-            # glavnog jela jasno kaže da je juha ili salata.
-            if fiksna and not (fiksna == "glavna" and r["vrsta"] in ("juhe", "salate")):
-                r["vrsta"] = fiksna
+            if fiksna:
+                r["kat_izvora"] = fiksna
             r["datum"] = iso(datum)
             r["dodano"] = iso(NOW)
             if not r.get("min"):
@@ -358,6 +360,15 @@ def main():
             dodano += 1
         stanje[ime] = dodano
         log(f"  novih: {dodano}")
+
+    # razvrstaj sve iznova, da se popravci pravila odmah vide i na starijim receptima
+    for r in recepti.values():
+        razvrstaj(r, r.get("kat", ""))
+        fiksna = r.get("kat_izvora")
+        # Recepti.com ima vlastite kategorije; vjerujemo im, osim kad naslov
+        # glavnog jela jasno kaže da je juha ili salata.
+        if fiksna and not (fiksna == "glavna" and r["vrsta"] in ("juhe", "salate")):
+            r["vrsta"] = fiksna
 
     granica = NOW - dt.timedelta(days=KEEP_DAYS)
     lista = [r for r in recepti.values() if (parse_date(r.get("dodano")) or NOW) >= granica]
