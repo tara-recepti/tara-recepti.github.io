@@ -1,10 +1,808 @@
 {
- "osvjezeno": "2026-12-06T14:30:22Z",
+ "osvjezeno": "2026-12-06T15:33:25Z",
  "izvori": {
   "Coolinarika": 25,
   "Recepti.com": 25,
   "Kuhaj.hr": 5,
   "Budget Bytes": 8
  },
- "recepti": []
+ "recepti": [
+  {
+   "naslov": "Posna musaka sa krompirom i sojinim ljuspicama",
+   "opis": "Recept za Posnu musaku sa krompirom i sojinim ljuspicama. Za spremanje ovog jela neophodno je pripremiti krompir, sojine ljuspice, praziluk, šargarepu, paradajz, ulje, beli luk, alevu papriku, biber…",
+   "url": "https://www.recepti.com/kuvar/glavna-jela/63252-posna-musaka-sa-krompirom-i-sojinim-ljuspicama",
+   "izvor": "Recepti.com",
+   "kat": "  glavna jela",
+   "kat_izvora": "glavna",
+   "datum": "2026-12-06T15:33:25Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "glavna",
+   "oznake": [
+    "posno"
+   ]
+  },
+  {
+   "naslov": "Jednostavan rolat sa bananom",
+   "opis": "Recept za Jednostavan rolat sa bananom. Za spremanje poslastice neophodno je pripremiti jaja, brašno, prašak za pecivo, vanil šećer,",
+   "url": "https://www.recepti.com/kuvar/kolaci/63251-jednostavan-rolat-sa-bananom",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-06T15:33:25Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "kolaci",
+   "oznake": []
+  },
+  {
+   "naslov": "Pita sa jabukama i keksom",
+   "opis": "Recept za Pitu sa jabukama i keksom. Za spremanje pite neophodno je pripremiti jabuke, šećer, keks, kore.",
+   "url": "https://www.recepti.com/kuvar/pite-i-testa/63250-pita-sa-jabukama-i-keksom",
+   "izvor": "Recepti.com",
+   "kat": "  pite i testa",
+   "kat_izvora": "kruh",
+   "datum": "2026-12-06T15:33:25Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "kruh",
+   "oznake": []
+  },
+  {
+   "naslov": "Urnebes trouglići",
+   "opis": "Recept za Urnebes trougliće. Za spremanje ovog jela neophodno je pripremiti sir, beli luk, ulje, mlevenu papriku, hleb, susam, trapist.",
+   "url": "https://www.recepti.com/kuvar/hladna-predjela/63249-urnebes-trouglici",
+   "izvor": "Recepti.com",
+   "kat": "  hladna predjela",
+   "kat_izvora": "predjela",
+   "datum": "2026-12-06T15:33:25Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "predjela",
+   "oznake": []
+  },
+  {
+   "naslov": "Savijača sa sirom",
+   "opis": "Recept za Savijaču sa sirom. Za spremanje savijače neophodno je pripremiti jaja, jogurt, ulje, brašno, so, prašak za pecivo, kore, sir.",
+   "url": "https://www.recepti.com/kuvar/pite-i-testa/63248-savijaca-sa-sirom",
+   "izvor": "Recepti.com",
+   "kat": "  pite i testa",
+   "kat_izvora": "kruh",
+   "datum": "2026-12-06T15:33:25Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "kruh",
+   "oznake": []
+  },
+  {
+   "naslov": "Proteinski smuti",
+   "opis": "Recept za Proteinski smuti. Za spremanje poslastice neophodno je pripremiti mleko, med, banane, voce.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63247-proteinski-smuti",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-06T15:33:25Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "kolaci",
+   "oznake": []
+  },
+  {
+   "naslov": "Posna čorba od sočiva",
+   "opis": "Recept za Posnu čorbu od sočiva. Za spremanje ovog jela neophodno je pripremiti luk, šargarepu, sočivo, ulje, lovor, so, biber, brašno, beli luk.",
+   "url": "https://www.recepti.com/kuvar/supe-i-corbe/63246-posna-corba-od-sociva",
+   "izvor": "Recepti.com",
+   "kat": "  supe i corbe",
+   "kat_izvora": "juhe",
+   "datum": "2026-12-06T15:33:25Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "juhe",
+   "oznake": [
+    "posno"
+   ]
+  },
+  {
+   "naslov": "Posni čorbast grašak",
+   "opis": "Recept za Posni čorbast grašak. Za spremanje ovog jela neophodno je pripremiti luk, šargarepu, grašak, ulje, vodu, so, začin, krompir, brašno, alevu papriku, ulje.",
+   "url": "https://www.recepti.com/kuvar/glavna-jela/63245-posni-corbast-grasak",
+   "izvor": "Recepti.com",
+   "kat": "  glavna jela",
+   "kat_izvora": "glavna",
+   "datum": "2026-12-06T15:33:25Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "juhe",
+   "oznake": [
+    "posno"
+   ]
+  },
+  {
+   "naslov": "Posna boranija",
+   "opis": "Recept za Posnu boraniju. Za spremanje ovog jela neophodno je pripremiti boraniju, luk, šargarepu, krompir, paradajz, lovor, biber, peršun.",
+   "url": "https://www.recepti.com/kuvar/glavna-jela/63244-posna-boranija",
+   "izvor": "Recepti.com",
+   "kat": "  glavna jela",
+   "kat_izvora": "glavna",
+   "datum": "2026-12-06T15:33:25Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "glavna",
+   "oznake": [
+    "posno"
+   ]
+  },
+  {
+   "naslov": "Rozen sa makom i plazmom",
+   "opis": "Recept za Rozen sa makom i plazmom. Za spremanje poslastice neophodno je pripremiti plazmu, mak, šećer, mileram, slatku pavlaku, belu čokoladu, griz.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63243-rozen-sa-makom-i-plazmom",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-06T15:33:25Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "kolaci",
+   "oznake": []
+  },
+  {
+   "naslov": "Kocke od plazma keksa, kikiriki putera i čokolade",
+   "opis": "Recept za Kocke od plazma keksa, kikiriki putera i čokolade. Za spremanje poslastice neophodno je pripremiti plazmu, čokoladu, kikiriki puter.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63242-kocke-od-plazma-keksakikiriki-putera-i-cokolade",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-06T15:33:25Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "kolaci",
+   "oznake": []
+  },
+  {
+   "naslov": "Rolat sa makom i džemom",
+   "opis": "Recept za Rolat sa makom i džemom. Za spremanje rolata neophodno je pripremiti belanca, žumanca, šećer, mak, prašak za pecivo, šlag, keks, džem.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63241-rolat-sa-makom-i-dzemom",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-06T15:33:25Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "kolaci",
+   "oznake": []
+  },
+  {
+   "naslov": "Slani rolat sa punjenim štapićima i mimoza kuglice",
+   "opis": "Recept za Slani rolat sa punjenim štapićima i mimoza kuglice. Za spremanje ovog jela neophodno je pripremiti jaja, jogurt, brašno, so, prašak za pecivo, ulje, sir, pavlaku, krompir.",
+   "url": "https://www.recepti.com/kuvar/hladna-predjela/63240-slani-rolat-sa-punjenim-stapicima-i-mimoza-kuglice",
+   "izvor": "Recepti.com",
+   "kat": "  hladna predjela",
+   "kat_izvora": "predjela",
+   "datum": "2026-12-06T15:33:25Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "predjela",
+   "oznake": []
+  },
+  {
+   "naslov": "Posni rolat sa spanaćem",
+   "opis": "Recept za Posni rolat sa spanaćem. Za spremanje ovog jela neophodno je pripremiti kore, brašno, prašak za pecivo, so, ulje, vodu, spanać, praziluk.",
+   "url": "https://www.recepti.com/kuvar/pite-i-testa/63239-posni-rolat-sa-spanacem",
+   "izvor": "Recepti.com",
+   "kat": "  pite i testa",
+   "kat_izvora": "kruh",
+   "datum": "2026-12-06T15:33:25Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "kruh",
+   "oznake": [
+    "posno"
+   ]
+  },
+  {
+   "naslov": "Kolač sa višnjama",
+   "opis": "Recept za Kolač sa višnjama. Za spremanje poslastice neophodno je pripremiti jaja, šećer, vanil šećer, jogurt, ulje, brašno, prašak za pecivo, višnje.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63238-kolac-sa-visnjama",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-06T15:33:25Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "kolaci",
+   "oznake": []
+  },
+  {
+   "naslov": "Mesni rolat sa šampinjonima",
+   "opis": "Recept za Mesni rolat sa šampinjonima. Za spremanje rolata neophodno je pripremiti mesni rolat, luk, začin, biber, spanać, šampinjone, kačkavalj.",
+   "url": "https://www.recepti.com/kuvar/glavna-jela/63237-mesni-rolat-sa-sampinjonima",
+   "izvor": "Recepti.com",
+   "kat": "  glavna jela",
+   "kat_izvora": "glavna",
+   "datum": "2026-12-06T15:33:25Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "glavna",
+   "oznake": []
+  },
+  {
+   "naslov": "Pogača",
+   "opis": "Recept za Pogaču. Za spremanje pogače neophodno je pripremiti brašno, kvasac, mleko, vodu, jaja, belanca, ulje.",
+   "url": "https://www.recepti.com/kuvar/pite-i-testa/63236-pogaca",
+   "izvor": "Recepti.com",
+   "kat": "  pite i testa",
+   "kat_izvora": "kruh",
+   "datum": "2026-12-06T15:33:25Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "kruh",
+   "oznake": []
+  },
+  {
+   "naslov": "Slatke palačinke iz rerne",
+   "opis": "Recept za Slatke palačinke iz rerne. Za spremanje poslastice neophodno je pripremiti jaja, vanil šećer, ulje, brašno, mleko, prašak za pecivo, eurokrem, plazmu.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63235-slatke-palacinke-iz-rerne",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-06T15:33:25Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "kolaci",
+   "oznake": []
+  },
+  {
+   "naslov": "Posni ovseni keksići sa kokosom",
+   "opis": "Recept za Posne ovseni keksići sa kokosom. Za spremanje keksića neophodno je pripremiti ovsene pahuljice, brašno, kokos, prašak za pecivo, med, ulje, vodu.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63234-posni-ovseni-keksici-sa-kokosom",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-06T15:33:25Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "kolaci",
+   "oznake": [
+    "posno"
+   ]
+  },
+  {
+   "naslov": "Fil pita sa višnjama",
+   "opis": "Recept za Fil pita sa višnjama. Za spremanje pite neophodno je pripremiti kore, višnje, jaja, vanil šećer, jogurt, ulje, griz, prašak za pecivo.",
+   "url": "https://www.recepti.com/kuvar/pite-i-testa/63233-fil-pita-sa-visnjama",
+   "izvor": "Recepti.com",
+   "kat": "  pite i testa",
+   "kat_izvora": "kruh",
+   "datum": "2026-12-06T15:33:25Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "kruh",
+   "oznake": []
+  },
+  {
+   "naslov": "Posna salata sa pasuljem, kukuruzom, lukom...",
+   "opis": "Recept za Posna salata sa pasuljem, kukuruzom, lukom. Za spremanje salate neophodno je pripremiti pasulj, kukuruz šećerac, luk, papriku, peršun, papriku, ulje, sirće, biber.",
+   "url": "https://www.recepti.com/kuvar/salate/63232-posna-salata-sa-pasuljem-kukuruzom-lukom",
+   "izvor": "Recepti.com",
+   "kat": "  salate",
+   "kat_izvora": "salate",
+   "datum": "2026-12-06T15:33:25Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "salate",
+   "oznake": [
+    "posno"
+   ]
+  },
+  {
+   "naslov": "Dinstano svinjsko meso",
+   "opis": "Recept za Dinstano svinjsko meso. Za spremanje ovog jela neophodno je pripremiti svinjsko meso, mast, začin, mlevenu papriku.",
+   "url": "https://www.recepti.com/kuvar/glavna-jela/63231-dinstano-svinjsko-meso",
+   "izvor": "Recepti.com",
+   "kat": "  glavna jela",
+   "kat_izvora": "glavna",
+   "datum": "2026-12-06T15:33:25Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "glavna",
+   "oznake": []
+  },
+  {
+   "naslov": "Hleb sa više vrsta brašna",
+   "opis": "Recept za Hleb sa više vrsta brašna. Za spremanje hlebaovog jela neophodno je pripremiti brašno, kvasac, so, šećer, vodu, ulje.",
+   "url": "https://www.recepti.com/kuvar/pite-i-testa/63230-hleb-sa-vise-vrsta-brasna",
+   "izvor": "Recepti.com",
+   "kat": "  pite i testa",
+   "kat_izvora": "kruh",
+   "datum": "2026-12-06T15:33:25Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "kruh",
+   "oznake": []
+  },
+  {
+   "naslov": "Bajadera torta",
+   "opis": "Recept za Bajadera tortu. Za spremanje poslastice neophodno je pripremiti plazmu, mleko, maslac, čokoladu, puding, orah, lešnik.",
+   "url": "https://www.recepti.com/kuvar/torte/63229-bajadera-torta",
+   "izvor": "Recepti.com",
+   "kat": "  torte",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-06T15:33:25Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "kolaci",
+   "oznake": []
+  },
+  {
+   "naslov": "Vazdušaste posne kiflice",
+   "opis": "Recept za Vazdušaste posne kiflice. Za spremanje peciva neophodno je pripremiti brašno, so, vodu, šećer, kvasac, vodu, pavlaku, ulje, kačkavalj, ajvar.",
+   "url": "https://www.recepti.com/kuvar/pite-i-testa/63228-vazdusaste-posne-kiflice",
+   "izvor": "Recepti.com",
+   "kat": "  pite i testa",
+   "kat_izvora": "kruh",
+   "datum": "2026-12-06T15:33:25Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "kruh",
+   "oznake": [
+    "posno"
+   ]
+  },
+  {
+   "naslov": "Pileće šnicle u kremastom sosu od pečene bundeve, šampinjona i parmezana",
+   "opis": "Nedavno sam počela da uz pomoć AI-ja smišljam recepte od onoga što već imam u kući, pa ću ovde beležiti one koji su baš dobro ispali. Ovaj je nastao jer peče...",
+   "min": 30,
+   "url": "https://www.coolinarika.com/recept/piletina-u-kremastom-sosu-od-bundeve-pecuraka-i-parmezana-0c219f07-9263-44e9-bcf6-fca250caaa38",
+   "izvor": "Coolinarika",
+   "kat": "  ",
+   "datum": "2026-12-05T23:01:40Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "glavna",
+   "oznake": [
+    "brzo"
+   ]
+  },
+  {
+   "komentara": 2,
+   "naslov": "Latkes",
+   "url": "https://www.budgetbytes.com/latkes/",
+   "izvor": "Budget Bytes",
+   "opis": "These easy potato Latkes are made with basic pantry ingredients and shallow-fried until golden and crispy. No matzo meal or special equipment needed!",
+   "kat": "Appetizer Recipes Dairy Free Recipes Globally Inspired Recipes Holiday Recipes Potato Recipes Recipes Recipes under $5 Side Dish Recipes Under $1 per serving Vegetable Recipes Vegetarian Recipes All-P",
+   "datum": "2026-12-04T14:30:00Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "predjela",
+   "oznake": []
+  },
+  {
+   "naslov": "Čokoladne štangice",
+   "opis": "Inspirirane tradicionalnim talijanskim panforte kolačem iz Toskane, ove bogate čokoladne štangice spajaju čokoladu, med, orašaste plodove i sušeno voće u neo...",
+   "min": 60,
+   "url": "https://www.coolinarika.com/recept/cokoladne-stangice-2-125fa641-787e-48f4-9f45-5024e7f99085",
+   "izvor": "Coolinarika",
+   "kat": "  ",
+   "datum": "2026-12-03T12:52:10Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "kolaci",
+   "oznake": []
+  },
+  {
+   "naslov": "Ušećereni bademi s cimetom",
+   "opis": "Ušećereni bademi s cimetom neodoljiva su domaća poslastica koja osvaja hrskavom teksturom i toplim aromama Dolcela Cimet šećera i Dolcela Bourbon vanilija še...",
+   "min": 35,
+   "url": "https://www.coolinarika.com/recept/usecereni-bademi-s-cimetom-089a352f-a952-4bbe-8111-30899d1c9808",
+   "izvor": "Coolinarika",
+   "kat": "  ",
+   "datum": "2026-12-03T08:55:33Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "kolaci",
+   "oznake": []
+  },
+  {
+   "naslov": "Honey Dijon Slow Cooker Meatballs",
+   "url": "https://www.budgetbytes.com/honey-dijon-slow-cooker-meatballs/",
+   "izvor": "Budget Bytes",
+   "opis": "These soft and tender slow cooker honey Dijon turkey meatballs have a sweet, tangy, and savory flavor. Delicious and easy to prepare, they are incredibly versatile.",
+   "kat": "Recipes Recipes under $10 Slow Cooker Recipes Turkey Recipes Under $3 per serving Cottage Cheese Garlic Powder Ground Turkey Onion Panko Breadcrumbs Parsley poultry seasoning Worcestershire Sauce",
+   "datum": "2026-12-02T14:30:00Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "predjela",
+   "oznake": []
+  },
+  {
+   "naslov": "Posna sarma na Marinin način 😀",
+   "opis": "Posna sarma iz moje kuhinje – od sastojaka koje sam imala u kući ❤️ Nekada najbolja jela nastanu sasvim spontano, bez unaprijed pripremljenog recepta i pose...",
+   "url": "https://www.coolinarika.com/recept/posna-sarma-na-marinin-nacin-37cd4980-5768-4c01-a91a-5c0134df3146",
+   "izvor": "Coolinarika",
+   "kat": "  ",
+   "datum": "2026-12-01T20:03:47Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "glavna",
+   "oznake": [
+    "posno"
+   ]
+  },
+  {
+   "komentara": 64,
+   "naslov": "Honey Garlic Chicken",
+   "url": "https://www.budgetbytes.com/honey-garlic-chicken/",
+   "izvor": "Budget Bytes",
+   "opis": "This saucy Honey Garlic Chicken is a quick & easy recipe with lots of chicken and an irresistible sweet & tangy honey garlic sauce.",
+   "kat": "Asian Inspired Recipes Chicken Breast Recipes Chicken Recipes Comfort Food Recipes Egg Free Recipes Main Dish Recipes Meat Recipes Quick Chicken Recipes Quick Recipes Recipes Recipes under $10 Under $",
+   "datum": "2026-11-30T14:30:00Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "glavna",
+   "oznake": [
+    "brzo"
+   ]
+  },
+  {
+   "komentara": 1,
+   "naslov": "Turkey Soup",
+   "url": "https://www.budgetbytes.com/turkey-soup/",
+   "izvor": "Budget Bytes",
+   "opis": "Make the most of your leftover turkey with this hearty Turkey Soup, made with homemade broth, tender veggies, rotini pasta, and simple pantry staples.",
+   "kat": "Budget Friendly Meal Prep Ideas Dairy Free Recipes Meat Recipes Pasta Recipes Recipes Recipes under $10 Soup Recipes Soy Free Recipes Thanksgiving Recipes Turkey Recipes Under $1 per serving Apple Cid",
+   "datum": "2026-11-28T14:30:00Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "juhe",
+   "oznake": []
+  },
+  {
+   "naslov": "Kornfleks hrpice",
+   "opis": "Predobro i brzo,,",
+   "min": 15,
+   "url": "https://www.coolinarika.com/recept/kornfleks-hrpice-f50e2727-21ad-46be-82e3-9d4d8288c9f8",
+   "izvor": "Coolinarika",
+   "kat": "  ",
+   "datum": "2026-11-27T17:13:56Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "kolaci",
+   "oznake": [
+    "brzo"
+   ]
+  },
+  {
+   "komentara": 62,
+   "naslov": "Sweet Potato Pie",
+   "url": "https://www.budgetbytes.com/sweet-potato-pie/",
+   "izvor": "Budget Bytes",
+   "opis": "Impress your guests with this creamy & delicious Sweet Potato Pie recipe! It adds the perfect touch to finish your Thanksgiving meal.",
+   "kat": "Christmas Recipes Dessert Recipes Fall Recipes Holiday Recipes Recipes Recipes under $5 Seasonal Thanksgiving Recipes Under $1 per serving Vegetarian Recipes Winter Recipes Brown Sugar Butter Cinnamon",
+   "datum": "2026-11-25T14:30:00Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "kolaci",
+   "oznake": []
+  },
+  {
+   "komentara": 161,
+   "naslov": "Homemade Mac and Cheese",
+   "url": "https://www.budgetbytes.com/extra-cheesy-homemade-mac-and-cheese/",
+   "izvor": "Budget Bytes",
+   "opis": "This incredibly creamy and cheesy homemade mac and cheese recipe features an easy cheese sauce made with sharp cheddar, milk, and butter.",
+   "kat": "Comfort Food Recipes Egg Free Recipes Holiday Recipes Pasta Recipes Quick Pasta Recipes Quick Recipes Recipes Recipes under $5 Side Dish Recipes Soy Free Recipes Thanksgiving Recipes Under $1.50 per s",
+   "datum": "2026-11-23T14:30:00Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "glavna",
+   "oznake": [
+    "brzo"
+   ]
+  },
+  {
+   "naslov": "Banana bred",
+   "opis": "Količine su po banani. Koliko imate gnjilih banana, sa tim brojem pomnožite i napravite smesu, ali izlivajte da bude debljina smese oko 2cm.",
+   "min": 60,
+   "url": "https://www.coolinarika.com/recept/banana-bred-0637b1a0-8e33-4c2d-a5d4-d36505dd6f16",
+   "izvor": "Coolinarika",
+   "kat": "  ",
+   "datum": "2026-11-22T18:14:49Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "kolaci",
+   "oznake": []
+  },
+  {
+   "naslov": "Studentski wok",
+   "opis": "Jedan recept za povrtni wok iz studentskih dana na kojeg se često vraćam.",
+   "min": 45,
+   "url": "https://www.coolinarika.com/recept/studentski-wok-b794882d-68e2-4068-95d3-c3b1d10305e2",
+   "izvor": "Coolinarika",
+   "kat": "  ",
+   "datum": "2026-11-22T16:24:56Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "glavna",
+   "oznake": []
+  },
+  {
+   "komentara": 48,
+   "naslov": "Twice Baked Potatoes",
+   "url": "https://www.budgetbytes.com/twice-baked-potatoes/",
+   "izvor": "Budget Bytes",
+   "opis": "Twice baked potatoes are the ultimate comfort food featuring fluffy mashed potatoes, bacon, cheddar cheese, and more delicious toppings.",
+   "kat": "Appetizer Recipes Budget Friendly Meal Prep Ideas Comfort Food Recipes Potato Recipes Recipes Recipes under $10 Side Dish Recipes Under $1 per serving Bacon Butter Cheddar Green Onion Milk Potato Sour",
+   "datum": "2026-11-21T14:30:00Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "predjela",
+   "oznake": []
+  },
+  {
+   "komentara": 12,
+   "naslov": "Cornbread Salad",
+   "url": "https://www.budgetbytes.com/cornbread-salad/",
+   "izvor": "Budget Bytes",
+   "opis": "This easy Southern Cornbread Salad layers tender cornbread, pinto beans, crisp veggies, and cheddar with homemade ranch. A simple showstopping centerpiece!",
+   "kat": "Bean Recipes Budget Friendly Meal Prep Ideas Recipes Recipes under $10 Salad Recipes Soy Free Recipes Under $1 per serving Vegetarian Meal Prep Recipes Vegetarian Recipes All-Purpose Flour Baking Powd",
+   "datum": "2026-11-20T14:30:00Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "salate",
+   "oznake": []
+  },
+  {
+   "naslov": "Bijeli pašta fažol",
+   "opis": "Ovaj sam recept pronašla na Internetu, ukućani su oduševljeni pa sam ga odlučila podijeliti. Brzo, zdravo, jeftino i fino!",
+   "min": 35,
+   "url": "https://www.coolinarika.com/recept/bijeli-pasta-fazol-550127c2-9f0b-4db8-9209-d3533281180f",
+   "izvor": "Coolinarika",
+   "kat": "  ",
+   "datum": "2026-11-19T19:17:24Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "glavna",
+   "oznake": []
+  },
+  {
+   "naslov": "Cimet rolice s višnjama i Lino Ladom White Chocolate",
+   "opis": "Slatke i mirisne, cimet rolice već su same po sebi razlog za paljenje pećnice, a kad su tu još sočne višnje i kremasta Lino Lada White Chocolate, mogle bi po...",
+   "min": 90,
+   "url": "https://www.coolinarika.com/recept/cimet-rolice-s-visnjama-i-lino-ladom-white-chocolate-0a69aa1a-a0b7-4221-9d7e-4e5b45845a81",
+   "izvor": "Coolinarika",
+   "kat": "  ",
+   "datum": "2026-11-17T13:24:13Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "kolaci",
+   "oznake": []
+  },
+  {
+   "naslov": "Krompir čorbica/paprikaš",
+   "opis": "Recept za najjosnovniju krompir čorbicu Sastojci: 2 velika krompira 2 pileca filea ili 3 veća bataka za seckanje pola glavice crnog luka 2 šargarepe malo b...",
+   "min": 120,
+   "url": "https://www.coolinarika.com/recept/krompir-corbica-paprikas-f856a4ca-5196-4b66-8ee9-9a5fc64cf2bb",
+   "izvor": "Coolinarika",
+   "kat": "  ",
+   "datum": "2026-11-15T17:38:35Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "juhe",
+   "oznake": []
+  },
+  {
+   "naslov": "Marmelada od dunja",
+   "opis": ".",
+   "url": "https://www.coolinarika.com/recept/marmelada-od-dunja-2-e90a13bc-8d40-4e8e-bf97-32dc0aa39afa",
+   "izvor": "Coolinarika",
+   "kat": "  ",
+   "datum": "2026-11-14T21:31:24Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "predjela",
+   "oznake": []
+  },
+  {
+   "naslov": "Mekane aromatične i sočne kremenadle",
+   "opis": "Od mita da kremenadla ne može biti sočna do realizacije toga na tanjiru.Rezultat recepta je mekano i socno meso :).Pa da krenemo Meso: kremenadle Marinada:...",
+   "url": "https://www.coolinarika.com/recept/mekane-i-socne-kremenadle-0dcd4da7-fac1-4b48-988a-6e30d4dc7ba7",
+   "izvor": "Coolinarika",
+   "kat": "  ",
+   "datum": "2026-11-08T13:19:29Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "glavna",
+   "oznake": []
+  },
+  {
+   "naslov": "Vegetarijanske punjene paprike iz air fryera",
+   "opis": "",
+   "min": 30,
+   "url": "https://www.coolinarika.com/recept/vegetarijanske-punjene-paprike-iz-air-fryera-5999a65b-a92f-4e16-a741-b5ddcb081785",
+   "izvor": "Coolinarika",
+   "kat": "  ",
+   "datum": "2026-11-05T08:45:20Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "glavna",
+   "oznake": [
+    "brzo"
+   ]
+  },
+  {
+   "naslov": "Ražnjići s mesnim okruglicama",
+   "opis": "",
+   "min": 30,
+   "url": "https://www.coolinarika.com/recept/raznjici-s-mesnim-okruglicama-2-2578d616-bbcf-4f0e-a367-32a13732b916",
+   "izvor": "Coolinarika",
+   "kat": "  ",
+   "datum": "2026-11-05T08:26:45Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "glavna",
+   "oznake": [
+    "brzo"
+   ]
+  },
+  {
+   "naslov": "Hrskavi štapići od ramen rezanaca",
+   "opis": "",
+   "min": 15,
+   "url": "https://www.coolinarika.com/recept/hrskavi-stapici-od-ramen-rezanaca-0ac5c79e-3ea7-4b74-ad7e-f467e825a21e",
+   "izvor": "Coolinarika",
+   "kat": "  ",
+   "datum": "2026-11-05T08:16:55Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "glavna",
+   "oznake": [
+    "brzo"
+   ]
+  },
+  {
+   "naslov": "Hrskavi čips od tjestenine",
+   "opis": "",
+   "min": 15,
+   "url": "https://www.coolinarika.com/recept/hrskavi-cips-od-tjestenine-7069e600-5e1e-4572-824f-9b4fb0cb5286",
+   "izvor": "Coolinarika",
+   "kat": "  ",
+   "datum": "2026-11-05T08:09:01Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "predjela",
+   "oznake": [
+    "brzo"
+   ]
+  },
+  {
+   "naslov": "Air fryer döner kebab",
+   "opis": "",
+   "min": 25,
+   "url": "https://www.coolinarika.com/recept/air-fryer-doner-kebab-7dc37638-2faa-40f4-bb96-d82e416654a4",
+   "izvor": "Coolinarika",
+   "kat": "  ",
+   "datum": "2026-11-05T08:00:16Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "glavna",
+   "oznake": [
+    "brzo"
+   ]
+  },
+  {
+   "naslov": "Tandoori pileći ražnjići iz air fryera",
+   "opis": "Tandoori ražnjići donose dašak indijske kuhinje na stol. Pripremljeni u air fryeru, gotovi su bez puno truda, a savršeno se slažu s osvježavajućim umakom i o...",
+   "min": 25,
+   "url": "https://www.coolinarika.com/recept/tandoori-pileci-raznjici-iz-air-fryera-4d9867c0-0b7b-4e8b-850e-416ef6eb2831",
+   "izvor": "Coolinarika",
+   "kat": "  ",
+   "datum": "2026-11-04T13:43:15Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "glavna",
+   "oznake": [
+    "brzo"
+   ]
+  },
+  {
+   "naslov": "Hrskavi čips od tikvica iz air fryera",
+   "opis": "Mali zalogaji za veliki užitak. Tanko narezane, fino začinjene i pripremljene u air fryeru, tikvice se pretvaraju malo drukčiju verziju čipsa",
+   "min": 35,
+   "url": "https://www.coolinarika.com/recept/hrskavi-cips-od-tikvica-iz-air-fryera-ebed6874-ac26-48c4-96a4-ca526fb94bab",
+   "izvor": "Coolinarika",
+   "kat": "  ",
+   "datum": "2026-11-04T13:36:22Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "predjela",
+   "oznake": []
+  },
+  {
+   "naslov": "Pečene mahune s gljivama i crvenim lukom",
+   "opis": "Mahune ne moraju uvijek završiti u varivu. Volite li isprobavati, ovo je za vas, jer u kombinaciji s pečenim gljivama i crvenim lukom postaju jednostavan, ar...",
+   "min": 30,
+   "url": "https://www.coolinarika.com/recept/pecene-mahune-s-gljivama-i-crvenim-lukom-785b82c4-69a1-4874-b18e-9f41265f5f19",
+   "izvor": "Coolinarika",
+   "kat": "  ",
+   "datum": "2026-11-04T13:25:44Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "glavna",
+   "oznake": [
+    "brzo"
+   ]
+  },
+  {
+   "naslov": "Složenac od tune",
+   "opis": "Kad se spoje tuna, povrće i tjestenina, nastaje složenac s fino zapečenom koricom koji se priprema bez kompliciranja, a donosi baš puno okusa.",
+   "min": 20,
+   "url": "https://www.coolinarika.com/recept/slozenac-od-tune-2-b74b2224-c703-4e90-a86b-51ffa162f280",
+   "izvor": "Coolinarika",
+   "kat": "  ",
+   "datum": "2026-11-04T11:40:11Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "glavna",
+   "oznake": [
+    "brzo"
+   ]
+  },
+  {
+   "naslov": "Mac & cheese s povrćem",
+   "opis": "Pomiješate li u fritezi na vrući zrak tjesteninu, povrće, slatko vrhnje, mlijeko, sir, vodu i Vegetu Mac & Cheese, samo vas 20 minuta dijeli od ručka za ...",
+   "min": 20,
+   "url": "https://www.coolinarika.com/recept/mac-cheese-s-povrcem-303a0384-6f2a-41ce-b6e5-56c49d85f639",
+   "izvor": "Coolinarika",
+   "kat": "  ",
+   "datum": "2026-11-04T11:22:18Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "glavna",
+   "oznake": [
+    "brzo"
+   ]
+  },
+  {
+   "naslov": "Hrskava pikantna piletina",
+   "opis": "5 sastojaka, maksimalna hrskavost i kvalitetan zalogaj od pilećeg mesa poslužite s umakom i omiljenom salatom.",
+   "min": 30,
+   "url": "https://www.coolinarika.com/recept/hrskava-pikantna-piletina-0a169f61-d67b-4673-a74c-68771d7e6588",
+   "izvor": "Coolinarika",
+   "kat": "  ",
+   "datum": "2026-11-04T11:13:16Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "glavna",
+   "oznake": [
+    "brzo"
+   ]
+  },
+  {
+   "naslov": "Pileća krilca s medom i sezamom",
+   "opis": "Zlatna glazura od meda, lagana hrskavost sezama i sočna pileća krilca za samo 25 minuta. Pripremite ih u air fryeru za druženje ili samo za sebe kad poželite...",
+   "min": 40,
+   "url": "https://www.coolinarika.com/recept/pileca-krilca-s-medom-i-sezamom-ba705d1e-c4cc-4cdb-8ab4-e9e49aedfae7",
+   "izvor": "Coolinarika",
+   "kat": "  ",
+   "datum": "2026-11-04T10:49:58Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "glavna",
+   "oznake": []
+  },
+  {
+   "naslov": "Losos i tris grahorica",
+   "opis": "Tko kaže da pravilna prehrana mora biti dosadna? Grilani losos, kao izvor proteina i omega-3 masnih kiselina, u kombinaciji s vlaknima i biljnim proteinima i...",
+   "min": 40,
+   "url": "https://www.coolinarika.com/recept/losos-i-tris-grahorica-81b86ccc-139e-4d89-80e7-c8135db6f6fe",
+   "izvor": "Coolinarika",
+   "kat": "  ",
+   "datum": "2026-11-04T09:31:44Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "predjela",
+   "oznake": []
+  },
+  {
+   "naslov": "Artičoke s graškom",
+   "url": "https://www.kuhaj.hr/articoke-s-graskom-2/",
+   "izvor": "Kuhaj.hr",
+   "opis": "Artičoke s graškom su omiljeno jelo vegana. Napravite ovo jelo po receptu koji vam donosimo. Artičoke s graškom poslužite uvijek na toplom tanjuru.",
+   "kat": "Uncategorized Vegetarijanska hrana artičoke češnjak grašak. maslinovo ulje krušne mrvice limunov sok papar Peršin Sol",
+   "datum": "2023-01-31T22:32:40Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "glavna",
+   "oznake": [
+    "posno"
+   ]
+  },
+  {
+   "naslov": "Ratatuj",
+   "url": "https://www.kuhaj.hr/ratatuj/",
+   "izvor": "Kuhaj.hr",
+   "opis": "Artičoke s graškom su omiljeno jelo vegana. Napravite ovo jelo po receptu koji vam donosimo. Artičoke s graškom poslužite uvijek na toplom tanjuru.",
+   "kat": "Uncategorized bosiljak crvena ljuta paprika crvena slatka paprika luk Maslinovo ulje patliđan rajčica Sol svježa paprika tikvica",
+   "datum": "2020-06-04T13:58:48Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "kolaci",
+   "oznake": [
+    "posno"
+   ]
+  },
+  {
+   "naslov": "Juha od cikle",
+   "url": "https://www.kuhaj.hr/juha-od-cikle/",
+   "izvor": "Kuhaj.hr",
+   "opis": "Recept za juhu od cikle. Brzo pripremite svoju omiljenu juhu koja je zdrava i ukusna. Juha od cikle može se spremiti na više načina, ovo je jedan od njih.",
+   "kat": "Uncategorized češnjak. maslinovo ulje cikla crveni luk krumpir lovorov list mrkva ocat papar Sol suhi kopar temeljac od povrća",
+   "datum": "2020-06-04T13:26:18Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "juhe",
+   "oznake": []
+  },
+  {
+   "naslov": "Usoljena crvena paprika",
+   "url": "https://www.kuhaj.hr/usoljena-crvena-paprika/",
+   "izvor": "Kuhaj.hr",
+   "opis": "Usoljena crvena paprika u staklenci. Recept kako napraviti usoljenu papriku i spremiti ju za zimnicu. Pokušajte provjerenim receptima naših predaka.",
+   "kat": "Zimnica crvena paprika Sol",
+   "datum": "2020-06-04T12:35:00Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "predjela",
+   "oznake": []
+  },
+  {
+   "naslov": "Pirjano povrće za đuveč",
+   "url": "https://www.kuhaj.hr/pirjano-povrce-za-duvec/",
+   "izvor": "Kuhaj.hr",
+   "opis": "Pirjano povrće za đuveč možete pripremiti kao zimnicu. Punite u staklenku te skladištite na hladnom i tamnom mjestu kako bi ostala sviježa.",
+   "kat": "Zimnica češnjak češnjak. sol luk patliđan peršinov list tikvica zelena paprika",
+   "datum": "2020-06-04T12:21:24Z",
+   "dodano": "2026-12-06T15:33:25Z",
+   "vrsta": "predjela",
+   "oznake": []
+  }
+ ]
 }
