@@ -1,0 +1,255 @@
+{
+ "osvjezeno": "2026-12-06T05:00:00Z",
+ "izvori": {
+  "Coolinarika": 4,
+  "Recepti.com": 16,
+  "Kuhaj.hr": 1,
+  "Budget Bytes": 2
+ },
+ "recepti": [
+  {
+   "naslov": "Posni čorbast grašak",
+   "url": "https://www.recepti.com/kuvar/glavna-jela/63245-posni-corbast-grasak",
+   "izvor": "Recepti.com",
+   "opis": "",
+   "vrsta": "juhe",
+   "oznake": [
+    "posno"
+   ],
+   "datum": "2026-12-06T08:00:00Z",
+   "dodano": "2026-12-06T05:00:00Z"
+  },
+  {
+   "naslov": "Posna boranija",
+   "url": "https://www.recepti.com/kuvar/glavna-jela/63244-posna-boranija",
+   "izvor": "Recepti.com",
+   "opis": "",
+   "vrsta": "glavna",
+   "oznake": [
+    "posno"
+   ],
+   "datum": "2026-12-06T08:00:00Z",
+   "dodano": "2026-12-06T05:00:00Z"
+  },
+  {
+   "naslov": "Jednostavan rolat sa bananom",
+   "url": "https://www.recepti.com/kuvar/kolaci/63251-jednostavan-rolat-sa-bananom",
+   "izvor": "Recepti.com",
+   "opis": "",
+   "vrsta": "kolaci",
+   "oznake": [],
+   "datum": "2026-12-06T08:00:00Z",
+   "dodano": "2026-12-06T05:00:00Z"
+  },
+  {
+   "naslov": "Rozen sa makom i plazmom",
+   "url": "https://www.recepti.com/kuvar/kolaci/63243-rozen-sa-makom-i-plazmom",
+   "izvor": "Recepti.com",
+   "opis": "",
+   "vrsta": "kolaci",
+   "oznake": [],
+   "datum": "2026-12-06T08:00:00Z",
+   "dodano": "2026-12-06T05:00:00Z"
+  },
+  {
+   "naslov": "Kocke od plazma keksa, kikiriki putera i čokolade",
+   "url": "https://www.recepti.com/kuvar/kolaci/63242-kocke-od-plazma-keksakikiriki-putera-i-cokolade",
+   "izvor": "Recepti.com",
+   "opis": "",
+   "vrsta": "kolaci",
+   "oznake": [],
+   "datum": "2026-12-06T08:00:00Z",
+   "dodano": "2026-12-06T05:00:00Z"
+  },
+  {
+   "naslov": "Rolat sa makom i džemom",
+   "url": "https://www.recepti.com/kuvar/kolaci/63241-rolat-sa-makom-i-dzemom",
+   "izvor": "Recepti.com",
+   "opis": "",
+   "vrsta": "kolaci",
+   "oznake": [],
+   "datum": "2026-12-06T08:00:00Z",
+   "dodano": "2026-12-06T05:00:00Z"
+  },
+  {
+   "naslov": "Posna čorba od sočiva",
+   "url": "https://www.recepti.com/kuvar/supe-i-corbe/63246-posna-corba-od-sociva",
+   "izvor": "Recepti.com",
+   "opis": "",
+   "vrsta": "juhe",
+   "oznake": [
+    "posno"
+   ],
+   "datum": "2026-12-06T08:00:00Z",
+   "dodano": "2026-12-06T05:00:00Z"
+  },
+  {
+   "naslov": "Piletina u kremastom sosu od bundeve, pečuraka i parmezana",
+   "url": "https://www.coolinarika.com/recept/piletina-u-kremastom-sosu-od-bundeve-pecuraka-i-parmezana-0c219f07-9263-44e9-bcf6-fca250caaa38",
+   "izvor": "Coolinarika",
+   "opis": "",
+   "vrsta": "glavna",
+   "oznake": [],
+   "datum": "2026-12-05T23:15:04Z",
+   "dodano": "2026-12-06T05:00:00Z"
+  },
+  {
+   "naslov": "Mesni rolat sa šampinjonima",
+   "url": "https://www.recepti.com/kuvar/glavna-jela/63237-mesni-rolat-sa-sampinjonima",
+   "izvor": "Recepti.com",
+   "opis": "",
+   "vrsta": "glavna",
+   "oznake": [],
+   "datum": "2026-12-05T08:00:00Z",
+   "dodano": "2026-12-06T05:00:00Z"
+  },
+  {
+   "naslov": "Dinstano svinjsko meso",
+   "url": "https://www.recepti.com/kuvar/glavna-jela/63231-dinstano-svinjsko-meso",
+   "izvor": "Recepti.com",
+   "opis": "",
+   "vrsta": "glavna",
+   "oznake": [],
+   "datum": "2026-12-05T08:00:00Z",
+   "dodano": "2026-12-06T05:00:00Z"
+  },
+  {
+   "naslov": "Kolač sa višnjama",
+   "url": "https://www.recepti.com/kuvar/kolaci/63238-kolac-sa-visnjama",
+   "izvor": "Recepti.com",
+   "opis": "",
+   "vrsta": "kolaci",
+   "oznake": [],
+   "datum": "2026-12-05T08:00:00Z",
+   "dodano": "2026-12-06T05:00:00Z"
+  },
+  {
+   "naslov": "Latkes",
+   "url": "https://www.budgetbytes.com/latkes/",
+   "izvor": "Budget Bytes",
+   "opis": "",
+   "vrsta": "glavna",
+   "oznake": [],
+   "datum": "2026-12-04T15:00:00Z",
+   "dodano": "2026-12-06T05:00:00Z"
+  },
+  {
+   "naslov": "Artičoke s graškom",
+   "url": "https://www.kuhaj.hr/articoke-s-graskom-2/",
+   "izvor": "Kuhaj.hr",
+   "opis": "",
+   "vrsta": "glavna",
+   "oznake": [],
+   "datum": "2026-12-04T09:00:00Z",
+   "dodano": "2026-12-06T05:00:00Z"
+  },
+  {
+   "naslov": "Piletina s krompirom iz rerne",
+   "url": "https://www.recepti.com/kuvar/glavna-jela/63227-piletina-s-krompirom-iz-rerne",
+   "izvor": "Recepti.com",
+   "opis": "",
+   "vrsta": "glavna",
+   "oznake": [],
+   "datum": "2026-12-04T08:00:00Z",
+   "dodano": "2026-12-06T05:00:00Z"
+  },
+  {
+   "naslov": "Pljeskavice od oslića (POSNO)",
+   "url": "https://www.recepti.com/kuvar/glavna-jela/63221-pljeskavice-od-oslica-posno",
+   "izvor": "Recepti.com",
+   "opis": "",
+   "vrsta": "glavna",
+   "oznake": [
+    "posno"
+   ],
+   "datum": "2026-12-04T08:00:00Z",
+   "dodano": "2026-12-06T05:00:00Z"
+  },
+  {
+   "naslov": "Čokoladne štangice",
+   "url": "https://www.coolinarika.com/recept/cokoladne-stangice-2-125fa641-787e-48f4-9f45-5024e7f99085",
+   "izvor": "Coolinarika",
+   "opis": "",
+   "vrsta": "kolaci",
+   "oznake": [],
+   "datum": "2026-12-04T07:35:21Z",
+   "dodano": "2026-12-06T05:00:00Z"
+  },
+  {
+   "naslov": "Ušećereni bademi s cimetom",
+   "url": "https://www.coolinarika.com/recept/usecereni-bademi-s-cimetom-089a352f-a952-4bbe-8111-30899d1c9808",
+   "izvor": "Coolinarika",
+   "opis": "",
+   "vrsta": "kolaci",
+   "oznake": [],
+   "datum": "2026-12-03T08:55:36Z",
+   "dodano": "2026-12-06T05:00:00Z"
+  },
+  {
+   "naslov": "Honey Dijon Slow Cooker Meatballs",
+   "url": "https://www.budgetbytes.com/honey-dijon-slow-cooker-meatballs/",
+   "izvor": "Budget Bytes",
+   "opis": "",
+   "vrsta": "glavna",
+   "oznake": [],
+   "datum": "2026-12-02T15:00:00Z",
+   "dodano": "2026-12-06T05:00:00Z"
+  },
+  {
+   "naslov": "Grašak sa piletinom",
+   "url": "https://www.recepti.com/kuvar/glavna-jela/63194-grasak-sa-piletinom",
+   "izvor": "Recepti.com",
+   "opis": "",
+   "vrsta": "glavna",
+   "oznake": [],
+   "datum": "2026-12-02T08:00:00Z",
+   "dodano": "2026-12-06T05:00:00Z"
+  },
+  {
+   "naslov": "Brzi grah",
+   "url": "https://www.recepti.com/kuvar/supe-i-corbe/63199-brzi-grah",
+   "izvor": "Recepti.com",
+   "opis": "",
+   "vrsta": "juhe",
+   "oznake": [
+    "brzo"
+   ],
+   "datum": "2026-12-02T08:00:00Z",
+   "dodano": "2026-12-06T05:00:00Z"
+  },
+  {
+   "naslov": "Posna sarma na Marinin način",
+   "url": "https://www.coolinarika.com/recept/posna-sarma-na-marinin-nacin-37cd4980-5768-4c01-a91a-5c0134df3146",
+   "izvor": "Coolinarika",
+   "opis": "Posna sarma iz moje kuhinje, od sastojaka koje sam imala u kući. Nekada najbolja jela nastanu sasvim spontano.",
+   "vrsta": "glavna",
+   "oznake": [
+    "posno"
+   ],
+   "datum": "2026-12-01T20:08:36Z",
+   "dodano": "2026-12-06T05:00:00Z"
+  },
+  {
+   "naslov": "Brza čorbica sa spanaćem",
+   "url": "https://www.recepti.com/kuvar/supe-i-corbe/63178-brza-corbica-sa-spanacem",
+   "izvor": "Recepti.com",
+   "opis": "",
+   "vrsta": "juhe",
+   "oznake": [
+    "brzo"
+   ],
+   "datum": "2026-12-01T08:00:00Z",
+   "dodano": "2026-12-06T05:00:00Z"
+  },
+  {
+   "naslov": "Jesenja supa",
+   "url": "https://www.recepti.com/kuvar/supe-i-corbe/63098-jesenja-supa",
+   "izvor": "Recepti.com",
+   "opis": "",
+   "vrsta": "juhe",
+   "oznake": [],
+   "datum": "2026-12-01T08:00:00Z",
+   "dodano": "2026-12-06T05:00:00Z"
+  }
+ ]
+}

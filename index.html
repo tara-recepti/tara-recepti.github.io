@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Novi recepti</title>
+<meta name="description" content="Svako jutro novi recepti s Coolinarike, Recepti.com, Kuhaj.hr i Budget Bytesa, složeni po vrsti jela.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><circle cx='32' cy='32' r='30' fill='%23d8402a'/><circle cx='32' cy='32' r='18' fill='%23fff'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1a1311);--ink:light-dark(#2a1a14,#f6ece6);--soft:light-dark(#6d5a51,#c4b2a8);--line:light-dark(#eadfd9,#3a2c27);--card:light-dark(#ffffff,#241a17);--red:#d8402a;--green:light-dark(#2f7a3e,#7cc58a);--sun:#f3b43b;--tint:light-dark(#fff3ef,#2c1f1b)}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+html{scroll-padding-top:80px}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Caprasimo,Georgia,serif;font-weight:400;line-height:1.08;letter-spacing:-.01em;margin:0}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto}
+.top{background:var(--red);color:#fff;padding:28px max(5vw,16px) 26px}
+.hrow{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 24px}
+.top h1{font-size:clamp(36px,5vw,54px)}
+.top p{margin:6px 0 0;opacity:.92}
+.mine{display:inline-flex;align-items:center;gap:8px;background:#fff;color:#2a1a14;text-decoration:none;font-weight:700;border-radius:12px;padding:10px 16px;min-height:44px}
+.tools{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:12px;margin-top:22px}
+.field{display:flex;align-items:center;gap:8px;background:#fff;color:#2a1a14;border-radius:14px;padding:0 14px;min-height:52px}
+.field input,.field select{flex:1;border:0;background:none;font:16px Figtree,sans-serif;color:inherit;padding:12px 0;outline:none}
+.field svg{flex:none;opacity:.55}
+.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:12px max(5vw,16px);scrollbar-width:none;max-width:1320px;margin:0 auto}
+.chips button{flex:none;border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:8px 15px;min-height:42px;font-weight:600;white-space:nowrap}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chips .tg[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
+.chips b{font-weight:400;opacity:.65;margin-left:4px}
+.chips .sep{flex:none;width:1px;background:var(--line);margin:4px 4px}
+main{padding:8px max(5vw,16px) 60px}
+.info{color:var(--soft);margin:14px 0 6px;font-size:15px}
+section{margin-top:34px}
+.shd{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-bottom:2px solid var(--ink);padding-bottom:8px;margin-bottom:16px}
+.shd h2{font-size:clamp(26px,3vw,34px)}
+.shd span{color:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}
+.card{display:flex;flex-direction:column;border:1.5px solid var(--line);border-radius:18px;background:var(--card);padding:16px 16px 12px;position:relative}
+.card:hover{border-color:color-mix(in srgb,var(--ink) 30%,var(--line))}
+.src{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:var(--soft);padding-right:44px}
+.dot{width:10px;height:10px;border-radius:50%;flex:none}
+.card h3{font-size:21px;margin:8px 0 6px}
+.card h3 a{text-decoration:none}
+.card h3 a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+.card p{margin:0 0 10px;color:var(--soft);font-size:15px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px;align-items:center}
+.tag{font-size:13px;font-weight:600;border-radius:999px;padding:3px 10px;background:var(--tint)}
+.tag.brzo{background:color-mix(in srgb,var(--sun) 30%,transparent)}
+.tag.posno{background:color-mix(in srgb,var(--green) 22%,transparent)}
+.when{font-size:13px;color:var(--soft);margin-left:auto}
+.fav{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:0;background:none;display:grid;place-items:center}
+.fav svg{width:24px;height:24px;fill:none;stroke:var(--soft);stroke-width:2}
+.fav[aria-pressed=true] svg{fill:var(--red);stroke:var(--red)}
+.more{margin-top:14px;border:1.5px solid var(--line);background:var(--card);border-radius:12px;padding:10px 16px;font-weight:600;min-height:44px}
+.empty{padding:40px 20px;text-align:center;color:var(--soft);border:1.5px dashed var(--line);border-radius:18px;margin-top:24px}
+.saved{background:var(--tint);border-radius:18px;padding:18px;margin-top:24px}
+.saved h2{font-size:28px}
+.saved p{margin:6px 0 14px;color:var(--soft)}
+.row{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
+.row a.t{font-weight:700;flex:1 1 240px}
+.btn{border:0;border-radius:10px;padding:9px 14px;min-height:42px;font-weight:600;background:var(--ink);color:var(--bg)}
+.btn.lt{background:var(--card);color:var(--ink);border:1.5px solid var(--line)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,140%);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:12px;max-width:min(92vw,520px);transition:transform .25s;z-index:20;font-weight:600}
+.toast.on{transform:translate(-50%,0)}
+footer{color:var(--soft);font-size:14px;padding:0 max(5vw,16px) 40px}
+.hide{display:none!important}
+@media (max-width:700px){.tools{grid-template-columns:1fr}.top{padding-top:22px}}
+@media (prefers-reduced-motion:reduce){.toast{transition:none}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+ <div class="hrow">
+  <div><h1>Novi recepti</h1><p id="sub">Svako jutro skupljeni s omiljenih stranica, složeni po vrsti jela.</p></div>
+  <a class="mine" id="mine" href="https://claude.ai/artifact/9Tjx3GnYHiQWUVzcQHy5UV" target="_blank" rel="noopener">Moji recepti ↗</a>
+ </div>
+ <div class="tools">
+  <label class="field" for="q"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="q" type="search" placeholder="Traži, npr. tikvice ili piletina" autocomplete="off"></label>
+  <label class="field" for="izv"><select id="izv" aria-label="Izvor"><option value="">Sve stranice</option></select></label>
+ </div>
+</div></header>
+<div class="bar"><nav class="chips" id="chips" aria-label="Vrsta jela"></nav></div>
+<main><div class="wrap">
+ <p class="info" id="info">Učitavam recepte…</p>
+ <div id="out"></div>
+</div></main>
+<footer><div class="wrap">Ovdje su samo naslovi, kratki opisi i linkovi. Cijeli recept uvijek se otvara na stranici koja ga je objavila. Srce sprema recept samo na ovom uređaju.</div></footer>
+<div class="toast" id="toast" role="status"></div>
+<script>
+{
+const ZBIRKA='https://claude.ai/artifact/9Tjx3GnYHiQWUVzcQHy5UV';
+const VRSTE=[['juhe','Juhe i variva'],['glavna','Glavna jela'],['kolaci','Kolači i deserti'],['salate','Salate'],['dorucak','Doručak'],['predjela','Predjela, umaci i zimnica'],['kruh','Kruh, pite i peciva']];
+const KRATKO={juhe:'Juhe',glavna:'Glavna jela',kolaci:'Kolači',salate:'Salate',dorucak:'Doručak',predjela:'Predjela',kruh:'Kruh i pite'};
+const BOJE={'Coolinarika':'#d8402a','Recepti.com':'#2f7a3e','Kuhaj.hr':'#f3b43b','Budget Bytes':'#3d4fa8'};
+const PO=8;
+const $=id=>document.getElementById(id);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/đ/g,'d');
+const safe=u=>/^https:\/\//i.test(u||'')?u:'#';
+const heart='<svg viewBox="0 0 24 24"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg>';
+const plural=(n,a,b,c)=>n%10===1&&n%100!==11?a:[2,3,4].includes(n%10)&&![12,13,14].includes(n%100)?b:c;
+const kada=iso=>{const d=new Date(iso);if(isNaN(d))return'';const a=new Date();a.setHours(0,0,0,0);const b=new Date(d);b.setHours(0,0,0,0);const n=Math.round((a-b)/864e5);
+ return n<=0?'danas':n===1?'jučer':n<7?`prije ${n} ${plural(n,'dan','dana','dana')}`:d.toLocaleDateString('hr-HR',{day:'numeric',month:'numeric'})};
+
+let R=[],vrsta='sve',tags=new Set(),open={},fav=new Map();
+try{fav=new Map(JSON.parse(localStorage.getItem('novi-recepti-spremljeno')||'[]'))}catch(e){}
+const saveFav=()=>{try{localStorage.setItem('novi-recepti-spremljeno',JSON.stringify([...fav]))}catch(e){}};
+
+const ok=r=>{
+ if(vrsta!=='sve'&&vrsta!=='spremljeno'&&r.vrsta!==vrsta)return false;
+ for(const t of tags)if(!(r.oznake||[]).includes(t))return false;
+ const s=$('izv').value;if(s&&r.izvor!==s)return false;
+ const q=norm($('q').value.trim());if(!q)return true;
+ const h=norm(r.naslov+' '+(r.opis||'')+' '+r.izvor);
+ return q.split(/\s+/).every(w=>h.includes(w));
+};
+const card=r=>`<article class="card"><div class="src"><span class="dot" style="background:${BOJE[r.izvor]||'#999'}"></span>${esc(r.izvor)}</div>
+ <button class="fav" data-f="${esc(r.url)}" aria-pressed="${fav.has(r.url)}" aria-label="${fav.has(r.url)?'Makni iz spremljenih':'Spremi'}">${heart}</button>
+ <h3><a href="${esc(safe(r.url))}" target="_blank" rel="noopener">${esc(r.naslov)}</a></h3>
+ ${r.opis?`<p>${esc(r.opis)}</p>`:''}
+ <div class="meta">${(r.oznake||[]).includes('brzo')?'<span class="tag brzo">Brzo</span>':''}${(r.oznake||[]).includes('posno')?'<span class="tag posno">Posno</span>':''}${r.min?`<span class="tag">⏱ ${esc(r.min)} min</span>`:''}<span class="when">${kada(r.datum)}</span></div></article>`;
+
+const chips=()=>{
+ const base=R.filter(r=>{for(const t of tags)if(!(r.oznake||[]).includes(t))return false;const s=$('izv').value;return !s||r.izvor===s});
+ const n=k=>base.filter(r=>r.vrsta===k).length;
+ $('chips').innerHTML=[`<button data-v="sve" aria-pressed="${vrsta==='sve'}">Sve<b>${base.length}</b></button>`,
+  ...VRSTE.filter(([k])=>n(k)).map(([k])=>`<button data-v="${k}" aria-pressed="${vrsta===k}">${KRATKO[k]}<b>${n(k)}</b></button>`),
+  '<span class="sep"></span>',
+  `<button class="tg" data-t="brzo" aria-pressed="${tags.has('brzo')}">Brzo</button>`,
+  `<button class="tg" data-t="posno" aria-pressed="${tags.has('posno')}">Posno</button>`,
+  '<span class="sep"></span>',
+  `<button data-v="spremljeno" aria-pressed="${vrsta==='spremljeno'}">♥ Spremljeno<b>${fav.size}</b></button>`].join('');
+};
+const savedView=()=>{
+ const list=[...fav.values()].reverse();
+ if(!list.length)return `<div class="empty">Još nema spremljenih recepata. Klikni srce na receptu koji ti se sviđa.</div>`;
+ return `<div class="saved"><h2>Spremljeno</h2><p>Recept prebaciš u svoju zbirku ovako: klikni „Dodaj u Moji recepti”, link se kopira i otvori se tvoja zbirka. Tamo ga zalijepi u polje „Zalijepi link recepta” i klikni „Dodaj recept”.</p>
+ ${list.map(r=>`<div class="row"><a class="t" href="${esc(safe(r.url))}" target="_blank" rel="noopener">${esc(r.naslov)}</a><span class="tag">${esc(r.izvor)}</span><button class="btn" data-add="${esc(r.url)}">Dodaj u Moji recepti</button><button class="btn lt" data-f="${esc(r.url)}">Makni</button></div>`).join('')}</div>`;
+};
+const render=()=>{
+ chips();
+ if(vrsta==='spremljeno'){$('out').innerHTML=savedView();return}
+ const list=R.filter(ok);
+ if(!list.length){$('out').innerHTML=`<div class="empty">Nema recepata koji odgovaraju odabiru.<br><br><button class="btn lt" id="reset">Prikaži sve</button></div>`;return}
+ const grupe=VRSTE.map(([k,l])=>[k,l,list.filter(r=>r.vrsta===k)]).filter(g=>g[2].length);
+ $('out').innerHTML=grupe.map(([k,l,g])=>{const all=open[k]||vrsta!=='sve';const vis=all?g:g.slice(0,PO);
+  return `<section id="v-${k}"><div class="shd"><h2>${l}</h2><span>${g.length} ${plural(g.length,'recept','recepta','recepata')}</span></div><div class="grid">${vis.map(card).join('')}</div>${vis.length<g.length?`<button class="more" data-m="${k}">Prikaži još ${g.length-vis.length}</button>`:''}</section>`}).join('');
+};
+let tt;const toast=m=>{const t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),4200)};
+
+document.addEventListener('click',async e=>{
+ const t=e.target;
+ const f=t.closest('[data-f]');if(f){const u=f.dataset.f;if(fav.has(u)){fav.delete(u)}else{const r=R.find(x=>x.url===u);if(r){fav.set(u,{url:r.url,naslov:r.naslov,izvor:r.izvor});toast('Spremljeno. Nađeš ga pod ♥ Spremljeno.')}}saveFav();render();return}
+ const v=t.closest('[data-v]');if(v){vrsta=v.dataset.v;render();window.scrollTo({top:$('out').offsetTop-90,behavior:'smooth'});return}
+ const g=t.closest('[data-t]');if(g){const k=g.dataset.t;tags.has(k)?tags.delete(k):tags.add(k);render();return}
+ const m=t.closest('[data-m]');if(m){open[m.dataset.m]=true;render();return}
+ const a=t.closest('[data-add]');if(a){const u=a.dataset.add;let copied=false;try{await navigator.clipboard.writeText(u);copied=true}catch(err){}
+  window.open(ZBIRKA,'_blank','noopener');toast(copied?'Link je kopiran. U zbirci ga zalijepi u polje „Zalijepi link recepta”.':'Otvorila se zbirka. Kopiraj link recepta i zalijepi ga tamo.');return}
+ if(t.id==='reset'){vrsta='sve';tags.clear();$('q').value='';$('izv').value='';render()}
+});
+$('q').addEventListener('input',render);
+$('izv').addEventListener('change',render);
+
+fetch('data/recepti.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
+ R=(d.recepti||[]).filter(r=>r&&r.naslov&&r.url);
+ const izv=[...new Set(R.map(r=>r.izvor))].sort();
+ $('izv').innerHTML='<option value="">Sve stranice</option>'+izv.map(s=>`<option>${esc(s)}</option>`).join('');
+ const o=new Date(d.osvjezeno);
+ const danas=R.filter(r=>kada(r.dodano)==='danas').length;
+ $('info').textContent=`${R.length} ${plural(R.length,'recept','recepta','recepata')} iz zadnjih tjedana`+(danas?`, ${danas} ${plural(danas,'novi','nova','novih')} jutros`:'')+(isNaN(o)?'':`. Osvježeno ${o.toLocaleString('hr-HR',{weekday:'long',day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})}.`);
+ render();
+}).catch(()=>{$('info').textContent='Recepti se trenutno ne mogu učitati. Pokušaj osvježiti stranicu.'});
+}
+</script>
+</body>
+</html>
