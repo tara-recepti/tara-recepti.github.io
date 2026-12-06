@@ -104,7 +104,7 @@ footer{color:var(--soft);font-size:14px;padding:0 max(5vw,16px) 40px}
  <p class="info" id="info">Učitavam recepte…</p>
  <div id="out"></div>
 </div></main>
-<footer><div class="wrap">Ovdje su samo naslovi, kratki opisi i linkovi. Cijeli recept uvijek se otvara na stranici koja ga je objavila. Srce sprema recept na ovom uređaju, a uz prijavu na svim tvojim uređajima.</div></footer>
+<footer><div class="wrap">Recepti su ovdje napisani iznova, vlastitim riječima, a na dnu svakog je link na stranicu s koje dolazi. Recepti sa strelicom ↗ još se pripremaju i zasad vode na izvornu stranicu. Srce sprema recept na ovom uređaju, a uz prijavu na svim tvojim uređajima.</div></footer>
 <div class="toast" id="toast" role="status"></div>
 <script>
 {
@@ -117,6 +117,9 @@ const $=id=>document.getElementById(id);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const norm=s=>String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/đ/g,'d');
 const safe=u=>/^https:\/\//i.test(u||'')?u:'#';
+const naziv=r=>r.naslov_hr||r.naslov;
+const link=r=>r.cijeli?`recept.html?r=${encodeURIComponent(r.cijeli)}`:safe(r.url);
+const tab=r=>r.cijeli?'':' target="_blank" rel="noopener"';
 const heart='<svg viewBox="0 0 24 24"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg>';
 const plural=(n,a,b,c)=>n%10===1&&n%100!==11?a:[2,3,4].includes(n%10)&&![12,13,14].includes(n%100)?b:c;
 const kada=iso=>{const d=new Date(iso);if(isNaN(d))return'';const a=new Date();a.setHours(0,0,0,0);const b=new Date(d);b.setHours(0,0,0,0);const n=Math.round((a-b)/864e5);
@@ -128,7 +131,7 @@ const STOP=new Set('s sa i od na u za iz uz bez po a the and with of in for my r
 const OPCE=new Set(['kolac','torta','pita','salat','juha','supa','corba','rolat','keksi','kruh','hleb','pecivo','kifli','pogac','cake','soup','salad','bread','cooki','pie','pilet','chick','tijes','pasta','meso','vario','desert','slani','slatk']);
 const tok=n=>[...new Set(norm(n).replace(/\(.*?\)/g,' ').replace(/[^a-z0-9 ]/g,' ').split(/\s+/).filter(w=>w.length>2&&!STOP.has(w)&&!/^\d+$/.test(w)).map(w=>w.slice(0,5)))];
 const grupiraj=()=>{
- const T=R.map(r=>tok(r.naslov)),p=R.map((_,i)=>i),f=i=>p[i]===i?i:(p[i]=f(p[i]));
+ const T=R.map(r=>tok(naziv(r))),p=R.map((_,i)=>i),f=i=>p[i]===i?i:(p[i]=f(p[i]));
  const sub=(a,b)=>a.every(x=>b.includes(x));
  for(let i=0;i<R.length;i++)for(let j=i+1;j<R.length;j++){
   const [a,b]=T[i].length<=T[j].length?[T[i],T[j]]:[T[j],T[i]];
@@ -145,7 +148,7 @@ window.postaviBrojace=(srca,izbor,jeUrednik)=>{if(srca)SRCA=srca;if(izbor)IZBOR=
 try{fav=new Map(JSON.parse(localStorage.getItem('novi-recepti-spremljeno')||'[]'))}catch(e){}
 const saveFav=()=>{try{localStorage.setItem('novi-recepti-spremljeno',JSON.stringify([...fav]))}catch(e){}window.oblak?.spremi([...fav.values()])};
 // Prijava (firebase.js) poziva ovo kad stignu spremljeni s drugih uređaja.
-window.postaviSpremljene=(list,spoji)=>{const m=new Map();for(const r of list||[])if(r&&r.url)m.set(r.url,{url:r.url,naslov:r.naslov,izvor:r.izvor});
+window.postaviSpremljene=(list,spoji)=>{const m=new Map();for(const r of list||[])if(r&&r.url)m.set(r.url,{url:r.url,naslov:r.naslov,izvor:r.izvor,cijeli:r.cijeli||''});
  if(spoji)for(const [u,r] of fav)if(!m.has(u))m.set(u,r);
  const isto=m.size===fav.size&&[...m.keys()].every(u=>fav.has(u));fav=m;try{localStorage.setItem('novi-recepti-spremljeno',JSON.stringify([...fav]))}catch(e){}
  if(!isto||spoji)render();return [...fav.values()]};
@@ -156,19 +159,19 @@ const ok=r=>{
  for(const t of tags)if(!(r.oznake||[]).includes(t))return false;
  const s=$('izv').value;if(s&&r.izvor!==s)return false;
  const q=norm($('q').value.trim());if(!q)return true;
- const h=norm(r.naslov+' '+(r.opis||'')+' '+r.izvor);
+ const h=norm(r.naslov+' '+(r.naslov_hr||'')+' '+(r.opis||'')+' '+r.izvor);
  return q.split(/\s+/).every(w=>h.includes(w));
 };
 const stat=r=>[r.ocjena&&r.glasova?`★ ${String(r.ocjena).replace('.',',')} (${r.glasova})`:'',r.komentara?`${r.komentara} ${plural(r.komentara,'komentar','komentara','komentara')}`:'',SRCA[kljuc(r.url)]?`♥ ${SRCA[kljuc(r.url)]}`:''].filter(Boolean).join(' · ');
 const zvijezda=r=>urednik?`<button class="star" data-izbor="${esc(r.url)}" aria-pressed="${IZBOR.has(r.url)}">${IZBOR.has(r.url)?'★ Preporučeno':'☆ Preporuči'}</button>`:'';
 const card=(r,ost=[])=>`<article class="card">${ost.length?`<div class="grp">${esc(ime([r,...ost]))} · ${ost.length+1} ${plural(ost.length+1,'recept','recepta','recepata')}</div>`:''}<div class="src"><span class="dot" style="background:${BOJE[r.izvor]||'#999'}"></span>${esc(r.izvor)}</div>
  <button class="fav" data-f="${esc(r.url)}" aria-pressed="${fav.has(r.url)}" aria-label="${fav.has(r.url)?'Makni iz spremljenih':'Spremi'}">${heart}</button>
- <h3><a href="${esc(safe(r.url))}" target="_blank" rel="noopener">${esc(r.naslov)}</a></h3>
+ <h3><a href="${esc(link(r))}"${tab(r)}>${esc(naziv(r))}${r.cijeli?'':' ↗'}</a></h3>
  ${r.opis?`<p>${esc(r.opis)}</p>`:''}
  <div class="meta">${(r.oznake||[]).includes('brzo')?'<span class="tag brzo">Brzo</span>':''}${(r.oznake||[]).includes('posno')?'<span class="tag posno">Posno</span>':''}${r.min?`<span class="tag">⏱ ${esc(r.min)} min</span>`:''}<span class="when">${kada(r.datum)}</span></div>
  ${IZBOR.has(r.url)||stat(r)||urednik?`<div class="meta">${IZBOR.has(r.url)&&!urednik?'<span class="pick">★ Preporuka</span>':''}${zvijezda(r)}<span class="stat">${stat(r)}</span></div>`:''}
- ${ost.length?`<details class="alts"><summary>Još ${ost.length} ${plural(ost.length,'recept','recepta','recepata')} za isto jelo</summary><ol start="2">${ost.map(o=>`<li><a href="${esc(safe(o.url))}" target="_blank" rel="noopener">${esc(o.naslov)}</a> <span>· ${esc(o.izvor)}${stat(o)?' · '+stat(o):''}</span> ${zvijezda(o)}</li>`).join('')}</ol></details>`:''}</article>`;
-const ime=g=>{const t=[...g].sort((a,b)=>a.naslov.length-b.naslov.length)[0].naslov;return t.length>40?t.slice(0,38)+'…':t};
+ ${ost.length?`<details class="alts"><summary>Još ${ost.length} ${plural(ost.length,'recept','recepta','recepata')} za isto jelo</summary><ol start="2">${ost.map(o=>`<li><a href="${esc(link(o))}"${tab(o)}>${esc(naziv(o))}</a> <span>· ${esc(o.izvor)}${stat(o)?' · '+stat(o):''}</span> ${zvijezda(o)}</li>`).join('')}</ol></details>`:''}</article>`;
+const ime=g=>{const t=naziv([...g].sort((a,b)=>naziv(a).length-naziv(b).length)[0]);return t.length>40?t.slice(0,38)+'…':t};
 
 const chips=()=>{
  const base=R.filter(r=>{for(const t of tags)if(!(r.oznake||[]).includes(t))return false;const s=$('izv').value;return !s||r.izvor===s});
@@ -182,10 +185,10 @@ const chips=()=>{
   `<button data-v="spremljeno" aria-pressed="${vrsta==='spremljeno'}">♥ Spremljeno<b>${fav.size}</b></button>`].join('');
 };
 const savedView=()=>{
- const list=[...fav.values()].reverse();
+ const list=[...fav.values()].reverse().map(f=>({...f,...(R.find(x=>x.url===f.url&&x.cijeli)?{cijeli:R.find(x=>x.url===f.url).cijeli}:{})}));
  if(!list.length)return `<div class="empty">Još nema spremljenih recepata. Klikni srce na receptu koji ti se sviđa.</div>`;
  return `<div class="saved"><h2>Spremljeno</h2>${window.oblak?.korisnik?`<p>Prijavljena si kao <b>${esc(window.oblak.korisnik)}</b>, pa su spremljeni recepti isti na svim tvojim uređajima.</p>`:window.oblak?'<p>Spremljeni su zasad samo na ovom uređaju. <button class="btn lt" id="login2">Prijavi se</button> da budu na svim uređajima.</p>':''}<p>Recept prebaciš u svoju zbirku ovako: klikni „Dodaj u Moji recepti”, link se kopira i otvori se tvoja zbirka. Tamo ga zalijepi u polje „Zalijepi link recepta” i klikni „Dodaj recept”.</p>
- ${list.map(r=>`<div class="row"><a class="t" href="${esc(safe(r.url))}" target="_blank" rel="noopener">${esc(r.naslov)}</a><span class="tag">${esc(r.izvor)}</span><button class="btn" data-add="${esc(r.url)}">Dodaj u Moji recepti</button><button class="btn lt" data-f="${esc(r.url)}">Makni</button></div>`).join('')}</div>`;
+ ${list.map(r=>`<div class="row"><a class="t" href="${esc(link(r))}"${tab(r)}>${esc(r.naslov)}</a><span class="tag">${esc(r.izvor)}</span><button class="btn" data-add="${esc(r.url)}">Dodaj u Moji recepti</button><button class="btn lt" data-f="${esc(r.url)}">Makni</button></div>`).join('')}</div>`;
 };
 const render=()=>{
  chips();
@@ -202,7 +205,7 @@ let tt;const toast=m=>{const t=$('toast');t.textContent=m;t.classList.add('on');
 
 document.addEventListener('click',async e=>{
  const t=e.target;
- const f=t.closest('[data-f]');if(f){const u=f.dataset.f;window.oblak?.brojac(kljuc(u),fav.has(u)?-1:1);if(fav.has(u)){fav.delete(u)}else{const r=R.find(x=>x.url===u);if(r){fav.set(u,{url:r.url,naslov:r.naslov,izvor:r.izvor});toast('Spremljeno. Nađeš ga pod ♥ Spremljeno.')}}saveFav();render();return}
+ const f=t.closest('[data-f]');if(f){const u=f.dataset.f;window.oblak?.brojac(kljuc(u),fav.has(u)?-1:1);if(fav.has(u)){fav.delete(u)}else{const r=R.find(x=>x.url===u);if(r){fav.set(u,{url:r.url,naslov:naziv(r),izvor:r.izvor,cijeli:r.cijeli||''});toast('Spremljeno. Nađeš ga pod ♥ Spremljeno.')}}saveFav();render();return}
  const v=t.closest('[data-v]');if(v){vrsta=v.dataset.v;render();window.scrollTo({top:$('out').offsetTop-90,behavior:'smooth'});return}
  const g=t.closest('[data-t]');if(g){const k=g.dataset.t;tags.has(k)?tags.delete(k):tags.add(k);render();return}
  const m=t.closest('[data-m]');if(m){open[m.dataset.m]=true;render();return}
@@ -216,7 +219,7 @@ $('q').addEventListener('input',render);
 $('izv').addEventListener('change',render);
 
 fetch('data/recepti.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
- R=(d.recepti||[]).filter(r=>r&&r.naslov&&r.url);grupiraj();
+ R=(d.recepti||[]).filter(r=>r&&r.naslov&&r.url&&!r.nije_recept);grupiraj();
  const izv=[...new Set(R.map(r=>r.izvor))].sort();
  $('izv').innerHTML='<option value="">Sve stranice</option>'+izv.map(s=>`<option>${esc(s)}</option>`).join('');
  const o=new Date(d.osvjezeno);
