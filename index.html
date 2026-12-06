@@ -60,6 +60,17 @@ section{margin-top:34px}
 .fav{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:0;background:none;display:grid;place-items:center}
 .fav svg{width:24px;height:24px;fill:none;stroke:var(--soft);stroke-width:2}
 .fav[aria-pressed=true] svg{fill:var(--red);stroke:var(--red)}
+.grp{font-size:13px;font-weight:700;color:var(--green);margin:-2px 0 2px}
+.pick{font-size:13px;font-weight:700;border-radius:999px;padding:3px 10px;background:var(--sun);color:#2a1a14}
+.stat{font-size:13px;color:var(--soft)}
+.alts{margin-top:10px;border-top:1px solid var(--line);padding-top:6px}
+.alts summary{cursor:pointer;font-weight:700;font-size:14px;padding:8px 0;min-height:40px;display:flex;align-items:center;gap:6px}
+.alts ol{margin:0;padding:0 0 0 20px;font-size:14px}
+.alts li{padding:5px 0}
+.alts li a{font-weight:600}
+.alts li span{color:var(--soft)}
+.star{border:1.5px solid var(--line);background:none;border-radius:999px;padding:3px 10px;font-size:13px;font-weight:700;min-height:32px}
+.star[aria-pressed=true]{background:var(--sun);border-color:var(--sun);color:#2a1a14}
 .more{margin-top:14px;border:1.5px solid var(--line);background:var(--card);border-radius:12px;padding:10px 16px;font-weight:600;min-height:44px}
 .empty{padding:40px 20px;text-align:center;color:var(--soft);border:1.5px dashed var(--line);border-radius:18px;margin-top:24px}
 .saved{background:var(--tint);border-radius:18px;padding:18px;margin-top:24px}
@@ -111,7 +122,26 @@ const plural=(n,a,b,c)=>n%10===1&&n%100!==11?a:[2,3,4].includes(n%10)&&![12,13,1
 const kada=iso=>{const d=new Date(iso);if(isNaN(d))return'';const a=new Date();a.setHours(0,0,0,0);const b=new Date(d);b.setHours(0,0,0,0);const n=Math.round((a-b)/864e5);
  return n<=0?'danas':n===1?'jučer':n<7?`prije ${n} ${plural(n,'dan','dana','dana')}`:d.toLocaleDateString('hr-HR',{day:'numeric',month:'numeric'})};
 
-let R=[],vrsta='sve',tags=new Set(),open={},fav=new Map();
+let R=[],vrsta='sve',tags=new Set(),open={},fav=new Map(),GRUPA=new Map(),SRCA={},IZBOR=new Set(),urednik=false;
+// --- isto jelo: grupiranje po naslovu ---
+const STOP=new Set('s sa i od na u za iz uz bez po a the and with of in for my recipe recept recepti najbolji najbolja najbolje domaci domaca domace mamini mamina bakini bakina brzi brza brzo jednostavan jednostavni jednostavna jednostavno posni posna posno fini fina sočni socni socna ukusni ukusna savrseni savrsena nacin easy best homemade simple quick perfect the ultimate classic'.split(' '));
+const OPCE=new Set(['kolac','torta','pita','salat','juha','supa','corba','rolat','keksi','kruh','hleb','pecivo','kifli','pogac','cake','soup','salad','bread','cooki','pie','pilet','chick','tijes','pasta','meso','vario','desert','slani','slatk']);
+const tok=n=>[...new Set(norm(n).replace(/\(.*?\)/g,' ').replace(/[^a-z0-9 ]/g,' ').split(/\s+/).filter(w=>w.length>2&&!STOP.has(w)&&!/^\d+$/.test(w)).map(w=>w.slice(0,5)))];
+const grupiraj=()=>{
+ const T=R.map(r=>tok(r.naslov)),p=R.map((_,i)=>i),f=i=>p[i]===i?i:(p[i]=f(p[i]));
+ const sub=(a,b)=>a.every(x=>b.includes(x));
+ for(let i=0;i<R.length;i++)for(let j=i+1;j<R.length;j++){
+  const [a,b]=T[i].length<=T[j].length?[T[i],T[j]]:[T[j],T[i]];
+  if(!a.length||(a.length===1&&OPCE.has(a[0])))continue;
+  if(sub(a,b))p[f(i)]=f(j);
+ }
+ GRUPA=new Map(R.map((r,i)=>[r.url,f(i)]));
+};
+const kljuc=u=>{let h=2166136261;for(const c of u){h^=c.codePointAt(0);h=Math.imul(h,16777619)>>>0}return h.toString(36)};
+// Redoslijed: preporuka, pa ocjene i komentari s izvorne stranice, pa koliko je ljudi spremilo.
+const bod=r=>(IZBOR.has(r.url)?1000:0)+(r.ocjena&&r.glasova?(r.ocjena*r.glasova+3.5*5)/(r.glasova+5):0)+.3*Math.log2(1+(r.komentara||0))+.5*Math.log2(1+(SRCA[kljuc(r.url)]||0));
+const poBodu=(a,b)=>bod(b)-bod(a)||String(b.datum).localeCompare(String(a.datum));
+window.postaviBrojace=(srca,izbor,jeUrednik)=>{if(srca)SRCA=srca;if(izbor)IZBOR=new Set(izbor);if(jeUrednik!==undefined)urednik=jeUrednik;if(R.length)render()};
 try{fav=new Map(JSON.parse(localStorage.getItem('novi-recepti-spremljeno')||'[]'))}catch(e){}
 const saveFav=()=>{try{localStorage.setItem('novi-recepti-spremljeno',JSON.stringify([...fav]))}catch(e){}window.oblak?.spremi([...fav.values()])};
 // Prijava (firebase.js) poziva ovo kad stignu spremljeni s drugih uređaja.
@@ -129,11 +159,16 @@ const ok=r=>{
  const h=norm(r.naslov+' '+(r.opis||'')+' '+r.izvor);
  return q.split(/\s+/).every(w=>h.includes(w));
 };
-const card=r=>`<article class="card"><div class="src"><span class="dot" style="background:${BOJE[r.izvor]||'#999'}"></span>${esc(r.izvor)}</div>
+const stat=r=>[r.ocjena&&r.glasova?`★ ${String(r.ocjena).replace('.',',')} (${r.glasova})`:'',r.komentara?`${r.komentara} ${plural(r.komentara,'komentar','komentara','komentara')}`:'',SRCA[kljuc(r.url)]?`♥ ${SRCA[kljuc(r.url)]}`:''].filter(Boolean).join(' · ');
+const zvijezda=r=>urednik?`<button class="star" data-izbor="${esc(r.url)}" aria-pressed="${IZBOR.has(r.url)}">${IZBOR.has(r.url)?'★ Preporučeno':'☆ Preporuči'}</button>`:'';
+const card=(r,ost=[])=>`<article class="card">${ost.length?`<div class="grp">${esc(ime([r,...ost]))} · ${ost.length+1} ${plural(ost.length+1,'recept','recepta','recepata')}</div>`:''}<div class="src"><span class="dot" style="background:${BOJE[r.izvor]||'#999'}"></span>${esc(r.izvor)}</div>
  <button class="fav" data-f="${esc(r.url)}" aria-pressed="${fav.has(r.url)}" aria-label="${fav.has(r.url)?'Makni iz spremljenih':'Spremi'}">${heart}</button>
  <h3><a href="${esc(safe(r.url))}" target="_blank" rel="noopener">${esc(r.naslov)}</a></h3>
  ${r.opis?`<p>${esc(r.opis)}</p>`:''}
- <div class="meta">${(r.oznake||[]).includes('brzo')?'<span class="tag brzo">Brzo</span>':''}${(r.oznake||[]).includes('posno')?'<span class="tag posno">Posno</span>':''}${r.min?`<span class="tag">⏱ ${esc(r.min)} min</span>`:''}<span class="when">${kada(r.datum)}</span></div></article>`;
+ <div class="meta">${(r.oznake||[]).includes('brzo')?'<span class="tag brzo">Brzo</span>':''}${(r.oznake||[]).includes('posno')?'<span class="tag posno">Posno</span>':''}${r.min?`<span class="tag">⏱ ${esc(r.min)} min</span>`:''}<span class="when">${kada(r.datum)}</span></div>
+ ${IZBOR.has(r.url)||stat(r)||urednik?`<div class="meta">${IZBOR.has(r.url)&&!urednik?'<span class="pick">★ Preporuka</span>':''}${zvijezda(r)}<span class="stat">${stat(r)}</span></div>`:''}
+ ${ost.length?`<details class="alts"><summary>Još ${ost.length} ${plural(ost.length,'recept','recepta','recepata')} za isto jelo</summary><ol start="2">${ost.map(o=>`<li><a href="${esc(safe(o.url))}" target="_blank" rel="noopener">${esc(o.naslov)}</a> <span>· ${esc(o.izvor)}${stat(o)?' · '+stat(o):''}</span> ${zvijezda(o)}</li>`).join('')}</ol></details>`:''}</article>`;
+const ime=g=>{const t=[...g].sort((a,b)=>a.naslov.length-b.naslov.length)[0].naslov;return t.length>40?t.slice(0,38)+'…':t};
 
 const chips=()=>{
  const base=R.filter(r=>{for(const t of tags)if(!(r.oznake||[]).includes(t))return false;const s=$('izv').value;return !s||r.izvor===s});
@@ -157,20 +192,23 @@ const render=()=>{
  if(vrsta==='spremljeno'){$('out').innerHTML=savedView();return}
  const list=R.filter(ok);
  if(!list.length){$('out').innerHTML=`<div class="empty">Nema recepata koji odgovaraju odabiru.<br><br><button class="btn lt" id="reset">Prikaži sve</button></div>`;return}
- const grupe=VRSTE.map(([k,l])=>[k,l,list.filter(r=>r.vrsta===k)]).filter(g=>g[2].length);
- $('out').innerHTML=grupe.map(([k,l,g])=>{const all=open[k]||vrsta!=='sve';const vis=all?g:g.slice(0,PO);
-  return `<section id="v-${k}"><div class="shd"><h2>${l}</h2><span>${g.length} ${plural(g.length,'recept','recepta','recepata')}</span></div><div class="grid">${vis.map(card).join('')}</div>${vis.length<g.length?`<button class="more" data-m="${k}">Prikaži još ${g.length-vis.length}</button>`:''}</section>`}).join('');
+ const jela=new Map();for(const r of list){const g=GRUPA.get(r.url);if(!jela.has(g))jela.set(g,[]);jela.get(g).push(r)}
+ const kartice=[...jela.values()].map(g=>g.sort(poBodu)).sort((a,b)=>String(b[0].datum).localeCompare(String(a[0].datum)));
+ const grupe=VRSTE.map(([k,l])=>[k,l,kartice.filter(g=>g[0].vrsta===k)]).filter(g=>g[2].length);
+ $('out').innerHTML=grupe.map(([k,l,g])=>{const all=open[k]||vrsta!=='sve';const vis=all?g:g.slice(0,PO);const n=g.reduce((s,x)=>s+x.length,0);
+  return `<section id="v-${k}"><div class="shd"><h2>${l}</h2><span>${n} ${plural(n,'recept','recepta','recepata')}</span></div><div class="grid">${vis.map(([r,...ost])=>card(r,ost)).join('')}</div>${vis.length<g.length?`<button class="more" data-m="${k}">Prikaži još ${g.length-vis.length}</button>`:''}</section>`}).join('');
 };
 let tt;const toast=m=>{const t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),4200)};
 
 document.addEventListener('click',async e=>{
  const t=e.target;
- const f=t.closest('[data-f]');if(f){const u=f.dataset.f;if(fav.has(u)){fav.delete(u)}else{const r=R.find(x=>x.url===u);if(r){fav.set(u,{url:r.url,naslov:r.naslov,izvor:r.izvor});toast('Spremljeno. Nađeš ga pod ♥ Spremljeno.')}}saveFav();render();return}
+ const f=t.closest('[data-f]');if(f){const u=f.dataset.f;window.oblak?.brojac(kljuc(u),fav.has(u)?-1:1);if(fav.has(u)){fav.delete(u)}else{const r=R.find(x=>x.url===u);if(r){fav.set(u,{url:r.url,naslov:r.naslov,izvor:r.izvor});toast('Spremljeno. Nađeš ga pod ♥ Spremljeno.')}}saveFav();render();return}
  const v=t.closest('[data-v]');if(v){vrsta=v.dataset.v;render();window.scrollTo({top:$('out').offsetTop-90,behavior:'smooth'});return}
  const g=t.closest('[data-t]');if(g){const k=g.dataset.t;tags.has(k)?tags.delete(k):tags.add(k);render();return}
  const m=t.closest('[data-m]');if(m){open[m.dataset.m]=true;render();return}
  const a=t.closest('[data-add]');if(a){const u=a.dataset.add;let copied=false;try{await navigator.clipboard.writeText(u);copied=true}catch(err){}
   window.open(ZBIRKA,'_blank','noopener');toast(copied?'Link je kopiran. U zbirci ga zalijepi u polje „Zalijepi link recepta”.':'Otvorila se zbirka. Kopiraj link recepta i zalijepi ga tamo.');return}
+ const z=t.closest('[data-izbor]');if(z){window.oblak?.preporuci(z.dataset.izbor,!IZBOR.has(z.dataset.izbor));return}
  if(t.id==='login2'){window.oblak?.prijava();return}
  if(t.id==='reset'){vrsta='sve';tags.clear();$('q').value='';$('izv').value='';render()}
 });
@@ -178,7 +216,7 @@ $('q').addEventListener('input',render);
 $('izv').addEventListener('change',render);
 
 fetch('data/recepti.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
- R=(d.recepti||[]).filter(r=>r&&r.naslov&&r.url);
+ R=(d.recepti||[]).filter(r=>r&&r.naslov&&r.url);grupiraj();
  const izv=[...new Set(R.map(r=>r.izvor))].sort();
  $('izv').innerHTML='<option value="">Sve stranice</option>'+izv.map(s=>`<option>${esc(s)}</option>`).join('');
  const o=new Date(d.osvjezeno);

@@ -35,6 +35,19 @@ if (cfg && cfg.apiKey) {
       catch (e) { toast("Spremanje na račun nije uspjelo. Recept je spremljen na ovom uređaju."); }
     },
   };
+  // Zbirni broj spremanja po receptu (bez imena) i preporuke urednice.
+  const srcaRef = F.doc(db, "brojaci", "srca");
+  const izborRef = F.doc(db, "urednik", "izbor");
+  oblak.brojac = async (id, d) => {
+    if (!ref) return; // broje se samo prijavljeni
+    try { await F.setDoc(srcaRef, { n: { [id]: F.increment(d) } }, { merge: true }); } catch (e) {}
+  };
+  oblak.preporuci = async (url, on) => {
+    try { await F.setDoc(izborRef, { urls: on ? F.arrayUnion(url) : F.arrayRemove(url) }, { merge: true }); }
+    catch (e) { toast("Preporuka se nije spremila."); }
+  };
+  F.onSnapshot(srcaRef, (s) => window.postaviBrojace?.(s.exists() ? s.data().n || {} : {}), () => {});
+  F.onSnapshot(izborRef, (s) => window.postaviBrojace?.(null, s.exists() ? s.data().urls || [] : []), () => {});
   window.oblak = oblak;
   btn.classList.remove("hide");
   btn.addEventListener("click", async () => {
@@ -46,7 +59,9 @@ if (cfg && cfg.apiKey) {
     stop?.(); stop = null; ref = null; zadnje = "";
     oblak.korisnik = u ? (u.displayName?.split(" ")[0] || u.email || "ti") : null;
     btn.textContent = u ? `Odjava (${oblak.korisnik})` : "Prijava";
-    if (!u) { window.osvjeziPrikaz?.(); return; }
+    if (!u) { window.postaviBrojace?.(null, null, false); return; }
+    // Urednica je onaj tko smije pročitati urednik/provjera (pravilo u Firestoreu).
+    F.getDoc(F.doc(db, "urednik", "provjera")).then(() => window.postaviBrojace?.(null, null, true), () => window.postaviBrojace?.(null, null, false));
     ref = F.doc(db, "users", u.uid);
     let prvi = true;
     stop = F.onSnapshot(ref, (snap) => {

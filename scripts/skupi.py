@@ -193,7 +193,35 @@ def iz_stranice(url, izvor, hint="", naslov=""):
     mins = iso_minutes(rec.get("totalTime")) or (iso_minutes(rec.get("prepTime")) + iso_minutes(rec.get("cookTime")))
     cat = " ".join([as_text(rec.get("recipeCategory")), as_text(rec.get("keywords")), hint])
     datum = parse_date(rec.get("datePublished") or meta(page, "article:published_time"))
-    return {"naslov": strip_tags(n), "opis": short(opis), "min": mins or None, "_hint": cat, "_datum": datum}
+    out = {"naslov": strip_tags(n), "opis": short(opis), "min": mins or None, "_hint": cat, "_datum": datum}
+    out.update(ocjene(rec, page))
+    return out
+
+
+def broj(v):
+    try:
+        return float(str(v).replace(",", "."))
+    except (TypeError, ValueError):
+        return 0.0
+
+
+def ocjene(rec, page):
+    """Ocjena, broj glasova i broj komentara s izvorne stranice, ako ih ima."""
+    o = {}
+    ar = rec.get("aggregateRating") or {}
+    if isinstance(ar, dict):
+        val, cnt = broj(ar.get("ratingValue")), broj(ar.get("ratingCount") or ar.get("reviewCount"))
+        best = broj(ar.get("bestRating")) or 5
+        if val and cnt:
+            o["ocjena"] = round(val * 5 / best, 2)
+            o["glasova"] = int(cnt)
+    kom = broj(rec.get("commentCount"))
+    if not kom:
+        m = re.search(r'"commentCount"\s*:\s*"?(\d+)', page)
+        kom = broj(m.group(1)) if m else 0
+    if kom:
+        o["komentara"] = int(kom)
+    return o
 
 
 def coolinarika(seen):
@@ -292,7 +320,8 @@ def rss(url, izvor, preskoci_kat=(), samo_ako_kat=None):
         if samo_ako_kat and not samo_ako_kat(kats):
             continue
         opis = it.findtext("description", "")
-        out.append({
+        kom = broj(it.findtext("{http://purl.org/rss/1.0/modules/slash/}comments", ""))
+        out.append({**({"komentara": int(kom)} if kom else {}),
             "naslov": naslov, "url": link, "izvor": izvor, "opis": short(opis), "min": None,
             "_hint": " ".join(kats), "_datum": parse_date(it.findtext("pubDate", "")),
         })
@@ -363,6 +392,7 @@ def main():
 
     # razvrstaj sve iznova, da se popravci pravila odmah vide i na starijim receptima
     for r in recepti.values():
+        r["naslov"] = re.sub(r"\s*\(\d+\)\s*$", "", r["naslov"])  # "Pogača (38)" -> "Pogača"
         razvrstaj(r, r.get("kat", ""))
         fiksna = r.get("kat_izvora")
         # Recepti.com ima vlastite kategorije; vjerujemo im, osim kad naslov
