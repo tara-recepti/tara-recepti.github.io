@@ -23,6 +23,8 @@ button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{ou
 .hrow{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 24px}
 .top h1{font-size:clamp(36px,5vw,54px)}
 .top p{margin:6px 0 0;opacity:.92}
+.hbtns{display:flex;flex-wrap:wrap;gap:8px}
+.login{border:2px solid #fff;background:none;color:#fff;font-weight:700;border-radius:12px;padding:8px 14px;min-height:44px}
 .mine{display:inline-flex;align-items:center;gap:8px;background:#fff;color:#2a1a14;text-decoration:none;font-weight:700;border-radius:12px;padding:10px 16px;min-height:44px}
 .tools{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:12px;margin-top:22px}
 .field{display:flex;align-items:center;gap:8px;background:#fff;color:#2a1a14;border-radius:14px;padding:0 14px;min-height:52px}
@@ -79,7 +81,7 @@ footer{color:var(--soft);font-size:14px;padding:0 max(5vw,16px) 40px}
 <header class="top"><div class="wrap">
  <div class="hrow">
   <div><h1>Novi recepti</h1><p id="sub">Svako jutro skupljeni s omiljenih stranica, složeni po vrsti jela.</p></div>
-  <a class="mine" id="mine" href="https://claude.ai/artifact/9Tjx3GnYHiQWUVzcQHy5UV" target="_blank" rel="noopener">Moji recepti ↗</a>
+  <div class="hbtns"><button class="login hide" id="login" type="button">Prijava</button><a class="mine" id="mine" href="https://claude.ai/artifact/9Tjx3GnYHiQWUVzcQHy5UV" target="_blank" rel="noopener">Moji recepti ↗</a></div>
  </div>
  <div class="tools">
   <label class="field" for="q"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="q" type="search" placeholder="Traži, npr. tikvice ili piletina" autocomplete="off"></label>
@@ -91,7 +93,7 @@ footer{color:var(--soft);font-size:14px;padding:0 max(5vw,16px) 40px}
  <p class="info" id="info">Učitavam recepte…</p>
  <div id="out"></div>
 </div></main>
-<footer><div class="wrap">Ovdje su samo naslovi, kratki opisi i linkovi. Cijeli recept uvijek se otvara na stranici koja ga je objavila. Srce sprema recept samo na ovom uređaju.</div></footer>
+<footer><div class="wrap">Ovdje su samo naslovi, kratki opisi i linkovi. Cijeli recept uvijek se otvara na stranici koja ga je objavila. Srce sprema recept na ovom uređaju, a uz prijavu na svim tvojim uređajima.</div></footer>
 <div class="toast" id="toast" role="status"></div>
 <script>
 {
@@ -111,7 +113,13 @@ const kada=iso=>{const d=new Date(iso);if(isNaN(d))return'';const a=new Date();a
 
 let R=[],vrsta='sve',tags=new Set(),open={},fav=new Map();
 try{fav=new Map(JSON.parse(localStorage.getItem('novi-recepti-spremljeno')||'[]'))}catch(e){}
-const saveFav=()=>{try{localStorage.setItem('novi-recepti-spremljeno',JSON.stringify([...fav]))}catch(e){}};
+const saveFav=()=>{try{localStorage.setItem('novi-recepti-spremljeno',JSON.stringify([...fav]))}catch(e){}window.oblak?.spremi([...fav.values()])};
+// Prijava (firebase.js) poziva ovo kad stignu spremljeni s drugih uređaja.
+window.postaviSpremljene=(list,spoji)=>{const m=new Map();for(const r of list||[])if(r&&r.url)m.set(r.url,{url:r.url,naslov:r.naslov,izvor:r.izvor});
+ if(spoji)for(const [u,r] of fav)if(!m.has(u))m.set(u,r);
+ const isto=m.size===fav.size&&[...m.keys()].every(u=>fav.has(u));fav=m;try{localStorage.setItem('novi-recepti-spremljeno',JSON.stringify([...fav]))}catch(e){}
+ if(!isto||spoji)render();return [...fav.values()]};
+window.osvjeziPrikaz=()=>render();
 
 const ok=r=>{
  if(vrsta!=='sve'&&vrsta!=='spremljeno'&&r.vrsta!==vrsta)return false;
@@ -141,7 +149,7 @@ const chips=()=>{
 const savedView=()=>{
  const list=[...fav.values()].reverse();
  if(!list.length)return `<div class="empty">Još nema spremljenih recepata. Klikni srce na receptu koji ti se sviđa.</div>`;
- return `<div class="saved"><h2>Spremljeno</h2><p>Recept prebaciš u svoju zbirku ovako: klikni „Dodaj u Moji recepti”, link se kopira i otvori se tvoja zbirka. Tamo ga zalijepi u polje „Zalijepi link recepta” i klikni „Dodaj recept”.</p>
+ return `<div class="saved"><h2>Spremljeno</h2>${window.oblak?.korisnik?`<p>Prijavljena si kao <b>${esc(window.oblak.korisnik)}</b>, pa su spremljeni recepti isti na svim tvojim uređajima.</p>`:window.oblak?'<p>Spremljeni su zasad samo na ovom uređaju. <button class="btn lt" id="login2">Prijavi se</button> da budu na svim uređajima.</p>':''}<p>Recept prebaciš u svoju zbirku ovako: klikni „Dodaj u Moji recepti”, link se kopira i otvori se tvoja zbirka. Tamo ga zalijepi u polje „Zalijepi link recepta” i klikni „Dodaj recept”.</p>
  ${list.map(r=>`<div class="row"><a class="t" href="${esc(safe(r.url))}" target="_blank" rel="noopener">${esc(r.naslov)}</a><span class="tag">${esc(r.izvor)}</span><button class="btn" data-add="${esc(r.url)}">Dodaj u Moji recepti</button><button class="btn lt" data-f="${esc(r.url)}">Makni</button></div>`).join('')}</div>`;
 };
 const render=()=>{
@@ -163,6 +171,7 @@ document.addEventListener('click',async e=>{
  const m=t.closest('[data-m]');if(m){open[m.dataset.m]=true;render();return}
  const a=t.closest('[data-add]');if(a){const u=a.dataset.add;let copied=false;try{await navigator.clipboard.writeText(u);copied=true}catch(err){}
   window.open(ZBIRKA,'_blank','noopener');toast(copied?'Link je kopiran. U zbirci ga zalijepi u polje „Zalijepi link recepta”.':'Otvorila se zbirka. Kopiraj link recepta i zalijepi ga tamo.');return}
+ if(t.id==='login2'){window.oblak?.prijava();return}
  if(t.id==='reset'){vrsta='sve';tags.clear();$('q').value='';$('izv').value='';render()}
 });
 $('q').addEventListener('input',render);
@@ -179,5 +188,7 @@ fetch('data/recepti.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
 }).catch(()=>{$('info').textContent='Recepti se trenutno ne mogu učitati. Pokušaj osvježiti stranicu.'});
 }
 </script>
+<script src="firebase-config.js"></script>
+<script type="module" src="firebase.js"></script>
 </body>
 </html>
