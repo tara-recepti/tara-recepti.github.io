@@ -1,12 +1,227 @@
 {
- "osvjezeno": "2026-12-06T15:56:01Z",
+ "osvjezeno": "2026-12-07T05:58:23Z",
  "izvori": {
-  "Coolinarika": 14,
-  "Recepti.com": 25,
+  "Coolinarika": 1,
+  "Recepti.com": 16,
   "Kuhaj.hr": 0,
   "Budget Bytes": 0
  },
  "recepti": [
+  {
+   "naslov": "Posni kremasti namaz od pasulja, pečene paprike i kikiriki putera",
+   "opis": "Recept za Posni kremasti namaz od pasulja, pečene paprike i kikiriki putera. Za spremanje ovog jela neophodno je pripremiti pasulj, pečenu papriku, beli luk, kikiriki puter, ulje, so.",
+   "url": "https://www.recepti.com/kuvar/hladna-predjela/63265-posni-kremasti-namaz-od-pasulja-pecene-paprike-i-kikiriki-putera",
+   "izvor": "Recepti.com",
+   "kat": "  hladna predjela",
+   "kat_izvora": "predjela",
+   "datum": "2026-12-07T05:58:23Z",
+   "dodano": "2026-12-07T05:58:23Z",
+   "vrsta": "predjela",
+   "oznake": [
+    "posno"
+   ]
+  },
+  {
+   "naslov": "Grašak iz konzerve",
+   "opis": "Recept za Grašak iz konzerve. Za spremanje ovog jela neophodno je pripremiti grašak, šargarepu, beli luk, viršle, so, začin, brašno, ulje.",
+   "url": "https://www.recepti.com/kuvar/glavna-jela/63264-grasak-iz-konzerve",
+   "izvor": "Recepti.com",
+   "kat": "  glavna jela",
+   "kat_izvora": "glavna",
+   "datum": "2026-12-07T05:58:23Z",
+   "dodano": "2026-12-07T05:58:23Z",
+   "vrsta": "glavna",
+   "oznake": []
+  },
+  {
+   "naslov": "Posna sarma sa orasima",
+   "opis": "Recept za Posnu sarmu sa orasima. Za spremanje ovog jela neophodno je pripremiti kiseli kupus, praziluk, luk, pirinač, šargarepu, sojine ljuspice, ulje, lovor, biber.",
+   "url": "https://www.recepti.com/kuvar/glavna-jela/63263-posna-sarma-sa-orasima",
+   "izvor": "Recepti.com",
+   "kat": "  glavna jela",
+   "kat_izvora": "glavna",
+   "datum": "2026-12-07T05:58:23Z",
+   "dodano": "2026-12-07T05:58:23Z",
+   "vrsta": "glavna",
+   "oznake": [
+    "posno"
+   ]
+  },
+  {
+   "naslov": "Pekan pita-posno",
+   "opis": "Recept za Pekan pita-posno. Za spremanje pite neophodno je pripremiti brašno, prašak za pecivo, vanil šećer, biljnog mleko, orah.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63262-pekan-pita-posno",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-07T05:58:23Z",
+   "dodano": "2026-12-07T05:58:23Z",
+   "vrsta": "kolaci",
+   "oznake": [
+    "posno"
+   ]
+  },
+  {
+   "naslov": "Ćufte sa mesom i pirinčem u sosu",
+   "opis": "Recept za Ćufte sa mesom i pirinčem u sosu. Za spremanje ovog jela neophodno je pripremiti mleveno meso, pirinač, jaja, luk, prezle, so, mast, brašno.",
+   "url": "https://www.recepti.com/kuvar/glavna-jela/63261-cufte-sa-mesom-i-pirincem-u-sosu",
+   "izvor": "Recepti.com",
+   "kat": "  glavna jela",
+   "kat_izvora": "glavna",
+   "datum": "2026-12-07T05:58:23Z",
+   "dodano": "2026-12-07T05:58:23Z",
+   "vrsta": "glavna",
+   "oznake": []
+  },
+  {
+   "naslov": "Banini",
+   "opis": "Recept za Banine. Za spremanje ovog jela neophodno je pripremiti jaja, šećer, vanil šećer, prašak za pecivo, ulje, brašno, džem.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63260-banini",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-07T05:58:23Z",
+   "dodano": "2026-12-07T05:58:23Z",
+   "vrsta": "kolaci",
+   "oznake": []
+  },
+  {
+   "naslov": "Novogodišnji kuglof",
+   "opis": "Recept za Novogodišnji kuglof. Za spremanje poslastice neophodno je pripremiti jaja, brašno, šećer, prašak za pecivo, vanil šećer, mleko, margarin, kakao, nutela, perlice.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63259-novogodisnji-kuglof",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-07T05:58:23Z",
+   "dodano": "2026-12-07T05:58:23Z",
+   "vrsta": "kolaci",
+   "oznake": []
+  },
+  {
+   "naslov": "Hleb sa integralnim brašnom",
+   "opis": "Recept za Hleb sa integralnim brašnom. Za spremanje hleba neophodno je pripremiti brašno, vodu, kvasac, šećer, so, ulje.",
+   "url": "https://www.recepti.com/kuvar/pite-i-testa/63258-hleb-sa-integralnim-brasnom",
+   "izvor": "Recepti.com",
+   "kat": "  pite i testa",
+   "kat_izvora": "kruh",
+   "datum": "2026-12-07T05:58:23Z",
+   "dodano": "2026-12-07T05:58:23Z",
+   "vrsta": "kruh",
+   "oznake": []
+  },
+  {
+   "naslov": "Posne lisnate kiflice sa margarinom",
+   "opis": "Recept za Posne lisnate kiflice sa margarinom. Za spremanje ovog jela neophodno je pripremiti brašno, kvasac, so, šećer, ulje, margarin, vodu.",
+   "url": "https://www.recepti.com/kuvar/pite-i-testa/63257-posne-lisnate-kiflice-sa-margarinom",
+   "izvor": "Recepti.com",
+   "kat": "  pite i testa",
+   "kat_izvora": "kruh",
+   "datum": "2026-12-07T05:58:23Z",
+   "dodano": "2026-12-07T05:58:23Z",
+   "vrsta": "kruh",
+   "oznake": [
+    "posno"
+   ]
+  },
+  {
+   "naslov": "Posni kiseli kupus i proja",
+   "opis": "Recept za Posni kiseli kupus i proja. Za spremanje ovog jela neophodno je pripremiti kiseli kupus, ulje, luk, šargarepu, tikvice, lovor.",
+   "url": "https://www.recepti.com/kuvar/glavna-jela/63256-posni-kiseli-kupus-i-proja",
+   "izvor": "Recepti.com",
+   "kat": "  glavna jela",
+   "kat_izvora": "glavna",
+   "datum": "2026-12-07T05:58:23Z",
+   "dodano": "2026-12-07T05:58:23Z",
+   "vrsta": "glavna",
+   "oznake": [
+    "posno"
+   ]
+  },
+  {
+   "naslov": "Posni kolač sa jabukama, pomorandžom i lešnicima",
+   "opis": "Recept za Posni kolač sa jabukama, pomorandžom i lešnicima. Za spremanje poslastice neophodno je pripremiti jaja, brašno, lešnik, sok od pomorandže, ulje, biljno mleko, cimet, med, so.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63255-posni-kolac-sa-jabukama-pomorandzom-i-lesnicima",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-07T05:58:23Z",
+   "dodano": "2026-12-07T05:58:23Z",
+   "vrsta": "kolaci",
+   "oznake": [
+    "posno"
+   ]
+  },
+  {
+   "naslov": "Najlon torta sa krem bananicama",
+   "opis": "Recept za Najlon torta sa krem bananicama. Za spremanje poslastice neophodno je pripremiti banane, šećer, sirće, žumanca, puding, mleko, belu čokoladu, margarin, krem bananice, slatku pavlaku.",
+   "url": "https://www.recepti.com/kuvar/torte/63254-najlon-torta-sa-krembananicama",
+   "izvor": "Recepti.com",
+   "kat": "  torte",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-07T05:58:23Z",
+   "dodano": "2026-12-07T05:58:23Z",
+   "vrsta": "kolaci",
+   "oznake": []
+  },
+  {
+   "naslov": "Vanila keksi sa pudingom",
+   "opis": "Recept za Vanila keksi sa pudingom. Za spremanje poslastice neophodno je pripremiti brašno, puding, badem, maslac, šećer, jaja.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63253-vanila-keksi-sa-pudingom",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-07T05:58:23Z",
+   "dodano": "2026-12-07T05:58:23Z",
+   "vrsta": "kolaci",
+   "oznake": []
+  },
+  {
+   "naslov": "Dinstana pileća džigerica, uz pire krompir sa spanaćem",
+   "opis": "Recept za Dinstana pileća džigerica, uz pire krompir sa spanaćem. Za spremanje ovog jela neophodno je pripremiti pileću džigericu, luk, beli luk, mast, so, biber, papriku, začin.",
+   "url": "https://www.recepti.com/kuvar/glavna-jela/63195-dinstana-pileca-dzigerica-uz-pire-krompir-sa-spanacem",
+   "izvor": "Recepti.com",
+   "kat": "  glavna jela",
+   "kat_izvora": "glavna",
+   "datum": "2026-12-07T05:58:23Z",
+   "dodano": "2026-12-07T05:58:23Z",
+   "vrsta": "glavna",
+   "oznake": []
+  },
+  {
+   "naslov": "Grašak sa piletinom",
+   "opis": "Recept za Grašak sa piletinom. Za spremanje ovog jela neophodno je pripremiti graašak, šargarepu, pileće belo meso, luk, paradajz, brašno, mast.",
+   "url": "https://www.recepti.com/kuvar/glavna-jela/63194-grasak-sa-piletinom",
+   "izvor": "Recepti.com",
+   "kat": "  glavna jela",
+   "kat_izvora": "glavna",
+   "datum": "2026-12-07T05:58:23Z",
+   "dodano": "2026-12-07T05:58:23Z",
+   "vrsta": "glavna",
+   "oznake": []
+  },
+  {
+   "naslov": "Nešto od predjela za slavu....",
+   "opis": "Recept za Nešto od predjela za slavu. Za spremanje ovog jela neophodno je pripremiti jaja, kikiriki puter, pavlaku, majonez, paprike, praziluk.",
+   "url": "https://www.recepti.com/kuvar/hladna-predjela/63193-nesto-od-predjela-za-slavu",
+   "izvor": "Recepti.com",
+   "kat": "  hladna predjela",
+   "kat_izvora": "predjela",
+   "datum": "2026-12-07T05:58:23Z",
+   "dodano": "2026-12-07T05:58:23Z",
+   "vrsta": "predjela",
+   "oznake": []
+  },
+  {
+   "naslov": "🥯 Domaći vazdušasti uštipci",
+   "opis": "Mekani, vazdušasti i ukusni uštipci, jednostavni za pripremu ❤️",
+   "url": "https://www.coolinarika.com/recept/domaci-vazdusasti-ustipci-dc44b4cb-0e34-425b-b7dd-4aea6f780dee",
+   "izvor": "Coolinarika",
+   "kat": "  ",
+   "datum": "2026-12-06T18:09:55Z",
+   "dodano": "2026-12-07T05:58:23Z",
+   "vrsta": "glavna",
+   "oznake": []
+  },
   {
    "naslov": "Piletina s krompirom iz rerne",
    "opis": "Recept za Piletinu s krompirom iz rerne. Za spremanje ovog jela neophodno je pripremiti krompir, mast, vodu, batak, med, začin, so, ulje.",
