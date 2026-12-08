@@ -1,12 +1,69 @@
 {
- "osvjezeno": "2026-12-07T05:58:23Z",
+ "osvjezeno": "2026-12-08T05:51:05Z",
  "izvori": {
-  "Coolinarika": 1,
-  "Recepti.com": 16,
+  "Coolinarika": 3,
+  "Recepti.com": 2,
   "Kuhaj.hr": 0,
   "Budget Bytes": 0
  },
  "recepti": [
+  {
+   "naslov": "Pita sa sirom i pavlakom",
+   "opis": "Recept za Pitu sa sirom i pavlakom. Za spremanje pite neophodno je pripremiti brašno, vodu, so, ulje, sir, pavlaku.",
+   "url": "https://www.recepti.com/kuvar/pite-i-testa/63267-pita-sa-sirom-i-pavlakom",
+   "izvor": "Recepti.com",
+   "kat": "  pite i testa",
+   "kat_izvora": "kruh",
+   "datum": "2026-12-08T05:51:05Z",
+   "dodano": "2026-12-08T05:51:05Z",
+   "vrsta": "kruh",
+   "oznake": []
+  },
+  {
+   "naslov": "Lenja višnjopita",
+   "opis": "Recept za Lenju višnjopitu. Za spremanje poslastice neophodno je pripremiti mast, šećer, vanil šećer, jaja, korice, brašno, prašak za pecivo, vodu, višnje, griz.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63266-lenja-visnjopita",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-08T05:51:05Z",
+   "dodano": "2026-12-08T05:51:05Z",
+   "vrsta": "kolaci",
+   "oznake": []
+  },
+  {
+   "naslov": "Desert u čaši s aromom kuhanog vina",
+   "opis": "Spojite blagdanske arome brusnice, naranče i Dolcela Cimet šećera s finom Dolcela Perfetta vanilija kremom u jednostavnom slojevitom desertu u čaši. Bez alko...",
+   "url": "https://www.coolinarika.com/recept/desert-u-casi-s-aromom-kuhanog-vina-868ee856-a407-4062-a066-28d5ca81c123",
+   "izvor": "Coolinarika",
+   "kat": "  ",
+   "datum": "2026-12-07T14:21:44Z",
+   "dodano": "2026-12-08T05:51:05Z",
+   "vrsta": "kolaci",
+   "oznake": []
+  },
+  {
+   "naslov": "S'mores brownies",
+   "opis": "Uz Dolcela Brownies double choco mješavinu u samo 40 minuta pripremite sočne čokoladne browniese na podlozi od keksa sa zapečenim pjenastim bombonima – brz i...",
+   "url": "https://www.coolinarika.com/recept/s-mores-brownies-07f22f6f-5f35-4481-b2c4-051a577a940d",
+   "izvor": "Coolinarika",
+   "kat": "  ",
+   "datum": "2026-12-07T13:47:54Z",
+   "dodano": "2026-12-08T05:51:05Z",
+   "vrsta": "kolaci",
+   "oznake": []
+  },
+  {
+   "naslov": "Spiced Winter Pear Crumble and Food Photography Notes (7 December 2026)",
+   "opis": "A simple seasonal baked pear crumble recipe paired with practical kitchen notes on lighting, plating balance, and visual planning for home recipe collections...",
+   "url": "https://www.coolinarika.com/recept/spiced-winter-pear-crumble-and-food-photography-notes-7-december-2026-5be97c7f-1f1d-4d97-87d4-4628cca48557",
+   "izvor": "Coolinarika",
+   "kat": "  ",
+   "datum": "2026-12-07T08:11:55Z",
+   "dodano": "2026-12-08T05:51:05Z",
+   "vrsta": "kolaci",
+   "oznake": []
+  },
   {
    "naslov": "Posni kremasti namaz od pasulja, pečene paprike i kikiriki putera",
    "opis": "Recept za Posni kremasti namaz od pasulja, pečene paprike i kikiriki putera. Za spremanje ovog jela neophodno je pripremiti pasulj, pečenu papriku, beli luk, kikiriki puter, ulje, so.",
