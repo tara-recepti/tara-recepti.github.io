@@ -1,12 +1,102 @@
 {
- "osvjezeno": "2026-12-08T05:51:05Z",
+ "osvjezeno": "2026-12-09T06:29:28Z",
  "izvori": {
-  "Coolinarika": 3,
-  "Recepti.com": 2,
+  "Coolinarika": 2,
+  "Recepti.com": 5,
   "Kuhaj.hr": 0,
   "Budget Bytes": 0
  },
  "recepti": [
+  {
+   "naslov": "Baklava sa plazmom i orasima",
+   "opis": "Recept za Baklavu sa plazmom i orasima. Za spremanje poslastice neophodno je pripremiti kore, plazmu, orah, griz, ulje, prašak za pecivo, vanil šećer, limun.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63272-baklava-sa-plazmom-i-orasima",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-09T06:29:28Z",
+   "dodano": "2026-12-09T06:29:28Z",
+   "vrsta": "kolaci",
+   "oznake": []
+  },
+  {
+   "naslov": "Posne projice",
+   "opis": "Recept za Posne projice. Za spremanje projica neophodno je pripremiti brašno, so, šećer, ulje, kiselu vodu, prašak za pecivo, susam.",
+   "url": "https://www.recepti.com/kuvar/pite-i-testa/63271-posne-projice",
+   "izvor": "Recepti.com",
+   "kat": "  pite i testa",
+   "kat_izvora": "kruh",
+   "datum": "2026-12-09T06:29:28Z",
+   "dodano": "2026-12-09T06:29:28Z",
+   "vrsta": "kruh",
+   "oznake": [
+    "posno"
+   ]
+  },
+  {
+   "naslov": "Bajadere sa kikiriki puterom",
+   "opis": "Recept za Bajadere sa kikiriki puterom. Za spremanje poslastice neophodno je pripremiti čokoladu, kikiriki puter, belu čokoladu.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63270-bajadere-sa-kikiriki-puterom",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-09T06:29:28Z",
+   "dodano": "2026-12-09T06:29:28Z",
+   "vrsta": "kolaci",
+   "oznake": []
+  },
+  {
+   "naslov": "Posne projice sa ajvrom",
+   "opis": "Recept za Posne projice sa ajvrom. Za spremanje projica neophodno je pripremiti brašno, prašak za pecivo, so, ulje, kiselu vodu, ajvar, semenke.",
+   "url": "https://www.recepti.com/kuvar/hladna-predjela/63269-posne-projice-sa-ajvrom",
+   "izvor": "Recepti.com",
+   "kat": "  hladna predjela",
+   "kat_izvora": "predjela",
+   "datum": "2026-12-09T06:29:28Z",
+   "dodano": "2026-12-09T06:29:28Z",
+   "vrsta": "predjela",
+   "oznake": [
+    "posno"
+   ]
+  },
+  {
+   "naslov": "Kiflice sa kremom - bez čekanja da testo naraste",
+   "opis": "Recept za Kiflice sa kremom - bez čekanja da testo naraste. Za spremanje ovog jela neophodno je pripremiti vodu, mleko, šećer, kvasac, jogurt, ulje, brašno, prašak za pecivo, so, čokoladu, jaja.",
+   "url": "https://www.recepti.com/kuvar/pite-i-testa/63268-kiflice-sa-kremom-bez-cekanja-da-testo-naraste",
+   "izvor": "Recepti.com",
+   "kat": "  pite i testa",
+   "kat_izvora": "kruh",
+   "datum": "2026-12-09T06:29:28Z",
+   "dodano": "2026-12-09T06:29:28Z",
+   "vrsta": "kruh",
+   "oznake": []
+  },
+  {
+   "naslov": "Torta u zdjeli",
+   "opis": "Bogat čokoladno-voćni desert po uzoru na trifle, u kojem se gusti komadi browniesa slažu s kremom Dolcela Perfetta Čokolada i kiselkastim višnjama. Kiselost ...",
+   "min": 45,
+   "url": "https://www.coolinarika.com/recept/torta-u-zdjeli-ba5c77bb-e21a-44f6-ab41-81c81e5b2438",
+   "izvor": "Coolinarika",
+   "kat": "  ",
+   "datum": "2026-12-08T07:54:25Z",
+   "dodano": "2026-12-09T06:29:28Z",
+   "vrsta": "kolaci",
+   "oznake": []
+  },
+  {
+   "naslov": "Churro keksi",
+   "opis": "Pripremite hrskave Churro kekse uz Dolcela Churros mješavinu i bogatu glazuru od Lino Lade Gold Creamy. Gotovi u trenu i posuti krokantom te prstohvatom krup...",
+   "min": 20,
+   "url": "https://www.coolinarika.com/recept/churro-keksi-5e21adb1-dcd0-4bf3-9039-a1845c554ce9",
+   "izvor": "Coolinarika",
+   "kat": "  ",
+   "datum": "2026-12-08T07:37:56Z",
+   "dodano": "2026-12-09T06:29:28Z",
+   "vrsta": "kolaci",
+   "oznake": [
+    "brzo"
+   ]
+  },
   {
    "naslov": "Pita sa sirom i pavlakom",
    "opis": "Recept za Pitu sa sirom i pavlakom. Za spremanje pite neophodno je pripremiti brašno, vodu, so, ulje, sir, pavlaku.",
