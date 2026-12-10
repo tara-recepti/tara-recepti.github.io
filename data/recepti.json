@@ -1301,7 +1301,10 @@
    "vrsta": "glavna",
    "oznake": [
     "posno"
-   ]
+   ],
+   "cijeli": "a5b5f20ba3d4",
+   "naslov_hr": "Posna sarma s tunom, pšenicom i rižom",
+   "min": 420
   },
   {
    "komentara": 64,
@@ -1330,7 +1333,10 @@
    "datum": "2026-11-28T14:30:00Z",
    "dodano": "2026-12-06T15:33:25Z",
    "vrsta": "juhe",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "a0a746cca985",
+   "naslov_hr": "Juha od puretine s tjesteninom",
+   "min": 120
   },
   {
    "naslov": "Kornfleks hrpice",
@@ -1344,7 +1350,9 @@
    "vrsta": "kolaci",
    "oznake": [
     "brzo"
-   ]
+   ],
+   "cijeli": "7b0dbae155d1",
+   "naslov_hr": "Čokoladne hrpice s kornfleksom i bademima"
   },
   {
    "komentara": 62,
@@ -1356,7 +1364,10 @@
    "datum": "2026-11-25T14:30:00Z",
    "dodano": "2026-12-06T15:33:25Z",
    "vrsta": "kolaci",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "17732720fd15",
+   "naslov_hr": "Pita od batata",
+   "min": 220
   },
   {
    "komentara": 161,
@@ -1370,7 +1381,10 @@
    "vrsta": "glavna",
    "oznake": [
     "brzo"
-   ]
+   ],
+   "cijeli": "e642a46c4e92",
+   "naslov_hr": "Domaći makaroni sa sirom",
+   "min": 25
   },
   {
    "naslov": "Banana bred",
@@ -1382,7 +1396,9 @@
    "datum": "2026-11-22T18:14:49Z",
    "dodano": "2026-12-06T15:33:25Z",
    "vrsta": "kolaci",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "6a887b984e23",
+   "naslov_hr": "Banana kruh s čokoladom (po banani)"
   },
   {
    "naslov": "Studentski wok",
@@ -1394,7 +1410,9 @@
    "datum": "2026-11-22T16:24:56Z",
    "dodano": "2026-12-06T15:33:25Z",
    "vrsta": "glavna",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "c170c86daa64",
+   "naslov_hr": "Studentski wok s povrćem i kikirikijem"
   },
   {
    "komentara": 48,
@@ -1406,7 +1424,10 @@
    "datum": "2026-11-21T14:30:00Z",
    "dodano": "2026-12-06T15:33:25Z",
    "vrsta": "predjela",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "f8a771c6e252",
+   "naslov_hr": "Dvaput pečeni krumpiri sa slaninom i cheddarom",
+   "min": 90
   },
   {
    "komentara": 12,
@@ -1418,7 +1439,10 @@
    "datum": "2026-11-20T14:30:00Z",
    "dodano": "2026-12-06T15:33:25Z",
    "vrsta": "salate",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "6cfda0513e84",
+   "naslov_hr": "Slojevita salata s kukuruznim kruhom",
+   "min": 40
   },
   {
    "naslov": "Bijeli pašta fažol",
@@ -1430,7 +1454,9 @@
    "datum": "2026-11-19T19:17:24Z",
    "dodano": "2026-12-06T15:33:25Z",
    "vrsta": "glavna",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "7a867f131387",
+   "naslov_hr": "Bijeli pasta fažol sa špinatom"
   },
   {
    "naslov": "Cimet rolice s višnjama i Lino Ladom White Chocolate",
@@ -1454,7 +1480,9 @@
    "datum": "2026-11-15T17:38:35Z",
    "dodano": "2026-12-06T15:33:25Z",
    "vrsta": "juhe",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "b1d8747d3211",
+   "naslov_hr": "Krumpir paprikaš s piletinom"
   },
   {
    "naslov": "Mini pica",
