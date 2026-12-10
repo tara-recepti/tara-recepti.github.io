@@ -1041,7 +1041,10 @@
    "vrsta": "kruh",
    "oznake": [
     "posno"
-   ]
+   ],
+   "cijeli": "975c6129b12d",
+   "naslov_hr": "Posni slani rolat sa špinatom, porilukom i gljivama",
+   "min": 60
   },
   {
    "naslov": "Kolač sa višnjama",
@@ -1053,7 +1056,10 @@
    "datum": "2026-12-06T15:33:25Z",
    "dodano": "2026-12-06T15:33:25Z",
    "vrsta": "kolaci",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "0218b5ea8a04",
+   "naslov_hr": "Brzi kolač s višnjama",
+   "min": 60
   },
   {
    "naslov": "Mesni rolat sa šampinjonima",
@@ -1065,7 +1071,10 @@
    "datum": "2026-12-06T15:33:25Z",
    "dodano": "2026-12-06T15:33:25Z",
    "vrsta": "glavna",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "b9b2827c9cd4",
+   "naslov_hr": "Rolat od mljevenog mesa sa šampinjonima i špinatom",
+   "min": 100
   },
   {
    "naslov": "Pogača",
@@ -1077,7 +1086,10 @@
    "datum": "2026-12-06T15:33:25Z",
    "dodano": "2026-12-06T15:33:25Z",
    "vrsta": "kruh",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "35867295c32b",
+   "naslov_hr": "Pogača s kolutićima, sezamom i lanom",
+   "min": 90
   },
   {
    "naslov": "Slatke palačinke iz rerne",
@@ -1089,7 +1101,10 @@
    "datum": "2026-12-06T15:33:25Z",
    "dodano": "2026-12-06T15:33:25Z",
    "vrsta": "kolaci",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "aaae085675b8",
+   "naslov_hr": "Palačinke iz pećnice s čokoladnim namazom",
+   "min": 40
   },
   {
    "naslov": "Posni ovseni keksići sa kokosom",
@@ -1103,7 +1118,10 @@
    "vrsta": "kolaci",
    "oznake": [
     "posno"
-   ]
+   ],
+   "cijeli": "1fb869fb344b",
+   "naslov_hr": "Posni zobeni keksići s kokosom",
+   "min": 20
   },
   {
    "naslov": "Fil pita sa višnjama",
@@ -1115,7 +1133,10 @@
    "datum": "2026-12-06T15:33:25Z",
    "dodano": "2026-12-06T15:33:25Z",
    "vrsta": "kruh",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "8e62dfa7704f",
+   "naslov_hr": "Savijača s višnjama i jogurtom",
+   "min": 60
   },
   {
    "naslov": "Posna salata sa pasuljem, kukuruzom, lukom...",
@@ -1129,7 +1150,10 @@
    "vrsta": "salate",
    "oznake": [
     "posno"
-   ]
+   ],
+   "cijeli": "df71530d94fb",
+   "naslov_hr": "Posna salata od graha i kukuruza",
+   "min": 30
   },
   {
    "naslov": "Dinstano svinjsko meso",
@@ -1141,7 +1165,10 @@
    "datum": "2026-12-06T15:33:25Z",
    "dodano": "2026-12-06T15:33:25Z",
    "vrsta": "glavna",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "13751dd7f417",
+   "naslov_hr": "Pirjana svinjetina s paprikom",
+   "min": 120
   },
   {
    "naslov": "Hleb sa više vrsta brašna",
@@ -1153,7 +1180,10 @@
    "datum": "2026-12-06T15:33:25Z",
    "dodano": "2026-12-06T15:33:25Z",
    "vrsta": "kruh",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "cc14cc98b1f1",
+   "naslov_hr": "Kruh od pet vrsta brašna",
+   "min": 90
   },
   {
    "naslov": "Bajadera torta",
@@ -1165,7 +1195,10 @@
    "datum": "2026-12-06T15:33:25Z",
    "dodano": "2026-12-06T15:33:25Z",
    "vrsta": "kolaci",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "7a635fd52dbe",
+   "naslov_hr": "Bajadera torta",
+   "min": 60
   },
   {
    "naslov": "Vazdušaste posne kiflice",
@@ -1179,7 +1212,10 @@
    "vrsta": "kruh",
    "oznake": [
     "posno"
-   ]
+   ],
+   "cijeli": "fcf7a6f41baf",
+   "naslov_hr": "Prozračne posne kiflice s ajvarom",
+   "min": 60
   },
   {
    "naslov": "Pileće šnicle u kremastom sosu od pečene bundeve, šampinjona i parmezana",
@@ -1193,7 +1229,9 @@
    "vrsta": "glavna",
    "oznake": [
     "brzo"
-   ]
+   ],
+   "cijeli": "0e8a72dbb542",
+   "naslov_hr": "Piletina u kremastom umaku od bundeve, gljiva i parmezana"
   },
   {
    "komentara": 2,
@@ -1220,7 +1258,9 @@
    "datum": "2026-12-03T12:52:10Z",
    "dodano": "2026-12-06T15:33:25Z",
    "vrsta": "kolaci",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "2ff264a9f98c",
+   "naslov_hr": "Čokoladne štanglice s orašastim plodovima i suhim voćem"
   },
   {
    "naslov": "Ušećereni bademi s cimetom",
@@ -1232,7 +1272,9 @@
    "datum": "2026-12-03T08:55:33Z",
    "dodano": "2026-12-06T15:33:25Z",
    "vrsta": "kolaci",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "36fee290bbad",
+   "naslov_hr": "Ušećereni bademi s cimetom"
   },
   {
    "naslov": "Honey Dijon Slow Cooker Meatballs",
@@ -1243,7 +1285,10 @@
    "datum": "2026-12-02T14:30:00Z",
    "dodano": "2026-12-06T15:33:25Z",
    "vrsta": "predjela",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "8d569f6515ef",
+   "naslov_hr": "Pureće ćufte u umaku od meda i senfa (spori lonac)",
+   "min": 200
   },
   {
    "naslov": "Posna sarma na Marinin način 😀",
