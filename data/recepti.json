@@ -19,7 +19,10 @@
    "vrsta": "predjela",
    "oznake": [
     "posno"
-   ]
+   ],
+   "cijeli": "9d311af89a06",
+   "naslov_hr": "Crveni posni rolat s tunom",
+   "min": 90
   },
   {
    "naslov": "Cufte u paradajz sosu",
@@ -31,7 +34,9 @@
    "datum": "2026-12-09T17:53:30Z",
    "dodano": "2026-12-10T06:38:13Z",
    "vrsta": "glavna",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "70581c660e6d",
+   "naslov_hr": "Ćufte u umaku od rajčice"
   },
   {
    "naslov": "Homemade Pasta",
@@ -42,7 +47,10 @@
    "datum": "2026-12-09T14:30:00Z",
    "dodano": "2026-12-10T06:38:13Z",
    "vrsta": "glavna",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "d0550e4c0e72",
+   "naslov_hr": "Domaća tjestenina od jaja",
+   "min": 65
   },
   {
    "naslov": "Zimska granola",
@@ -54,7 +62,9 @@
    "datum": "2026-12-09T13:06:20Z",
    "dodano": "2026-12-10T06:38:13Z",
    "vrsta": "dorucak",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "6e1e6b4dc5ac",
+   "naslov_hr": "Zimska granola s narančom, brusnicama i čokoladom"
   },
   {
    "naslov": "Baklava sa plazmom i orasima",
