@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Novi recepti</title>
-<meta name="description" content="Svako jutro novi recepti s Coolinarike, Recepti.com, Kuhaj.hr i Budget Bytesa, složeni po vrsti jela.">
+<title>Tara recepti</title>
+<meta name="description" content="Tara recepti: svako jutro novi recepti s Coolinarike, Recepti.com, Kuhaj.hr i Budget Bytesa, složeni po vrsti jela.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><circle cx='32' cy='32' r='30' fill='%23d8402a'/><circle cx='32' cy='32' r='18' fill='%23fff'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
@@ -19,13 +19,17 @@ a{color:inherit}
 button{font:inherit;color:inherit;cursor:pointer}
 button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
 .wrap{max-width:1240px;margin:0 auto}
-.top{background:var(--red);color:#fff;padding:28px max(5vw,16px) 26px}
-.hrow{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 24px}
-.top h1{font-size:clamp(36px,5vw,54px)}
-.top p{margin:6px 0 0;opacity:.92}
-.hbtns{display:flex;flex-wrap:wrap;gap:8px}
-.login{border:2px solid #fff;background:none;color:#fff;font-weight:700;border-radius:12px;padding:8px 14px;min-height:44px}
-.mine{display:inline-flex;align-items:center;gap:8px;background:#fff;color:#2a1a14;text-decoration:none;font-weight:700;border-radius:12px;padding:10px 16px;min-height:44px}
+.top{--leaf:#2f6b45;background:radial-gradient(120% 140% at 85% 30%,#2f5e40 0%,#1f3f2b 55%,#173222 100%);color:#fff8ec;padding:30px max(5vw,16px) 30px;position:relative;overflow:hidden}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px 40px;align-items:center}
+.brand{display:flex;align-items:center;gap:14px}
+.brand svg{flex:none;width:58px;height:58px}
+.top h1{font-size:clamp(40px,6vw,66px);line-height:1;letter-spacing:-.015em;text-wrap:balance}
+.top p{margin:12px 0 0;max-width:46ch;color:#e9dcc6;font-size:17px}
+.hbtns{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.login{border:2px solid rgba(255,248,236,.7);background:none;color:#fff8ec;font-weight:700;border-radius:12px;padding:8px 16px;min-height:44px}
+.login:hover{background:rgba(255,248,236,.1)}
+.mine{display:inline-flex;align-items:center;gap:8px;background:var(--sun);color:#2a1a14;text-decoration:none;font-weight:700;border-radius:12px;padding:10px 16px;min-height:44px}
+.plates{width:100%;max-width:520px;justify-self:end;filter:drop-shadow(0 18px 24px rgba(0,0,0,.28))}
 .tools{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:12px;margin-top:22px}
 .field{display:flex;align-items:center;gap:8px;background:#fff;color:#2a1a14;border-radius:14px;padding:0 14px;min-height:52px}
 .field input,.field select{flex:1;border:0;background:none;font:16px Figtree,sans-serif;color:inherit;padding:12px 0;outline:none}
@@ -80,19 +84,31 @@ section{margin-top:34px}
 .row a.t{font-weight:700;flex:1 1 240px}
 .btn{border:0;border-radius:10px;padding:9px 14px;min-height:42px;font-weight:600;background:var(--ink);color:var(--bg)}
 .btn.lt{background:var(--card);color:var(--ink);border:1.5px solid var(--line)}
-.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,140%);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:12px;max-width:min(92vw,520px);transition:transform .25s;z-index:20;font-weight:600}
-.toast.on{transform:translate(-50%,0)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,200%);visibility:hidden;background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:12px;max-width:min(92vw,520px);transition:transform .25s;z-index:20;font-weight:600}
+.toast.on{transform:translate(-50%,0);visibility:visible}
 footer{color:var(--soft);font-size:14px;padding:0 max(5vw,16px) 40px}
 .hide{display:none!important}
-@media (max-width:700px){.tools{grid-template-columns:1fr}.top{padding-top:22px}}
+@media (max-width:760px){.tools{grid-template-columns:1fr}.top{padding-top:22px}.hgrid{grid-template-columns:1fr}.plates{max-width:340px;justify-self:center;margin:-6px 0 -4px}}
 @media (prefers-reduced-motion:reduce){.toast{transition:none}}
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap">
- <div class="hrow">
-  <div><h1>Novi recepti</h1><p id="sub">Svako jutro skupljeni s omiljenih stranica, složeni po vrsti jela.</p></div>
-  <div class="hbtns"><button class="login hide" id="login" type="button">Prijava</button><a class="mine" id="mine" href="https://claude.ai/artifact/9Tjx3GnYHiQWUVzcQHy5UV" target="_blank" rel="noopener">Moji recepti ↗</a></div>
+ <div class="hgrid">
+  <div>
+   <div class="brand"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#fff8ec"/><circle cx="32" cy="32" r="22" fill="#f1efe9"/><path d="M22 34c0-8 20-8 20 0s-16 7-16 0 12-5 12 0" stroke="#d8402a" stroke-width="3.5" fill="none" stroke-linecap="round"/><ellipse cx="40" cy="24" rx="6" ry="3" fill="#5f9e3f" transform="rotate(-30 40 24)"/></svg><h1>Tara recepti</h1></div>
+   <p id="sub">Svako jutro novi recepti s omiljenih stranica, napisani na jednom mjestu i složeni po vrsti jela.</p>
+   <div class="hbtns"><button class="login hide" id="login" type="button">Prijava</button><a class="mine" id="mine" href="https://claude.ai/artifact/9Tjx3GnYHiQWUVzcQHy5UV" target="_blank" rel="noopener">Moji recepti ↗</a></div>
+  </div>
+  <svg class="plates" viewBox="0 0 560 345" aria-hidden="true">
+<g opacity=".18" fill="#fff8ec"><circle cx="60" cy="40" r="3"/><circle cx="520" cy="300" r="3"/><circle cx="500" cy="30" r="2"/><circle cx="30" cy="280" r="2"/></g>
+<g transform="translate(410 120) scale(.78)"><g><circle r="118" fill="#fbfbf9"/><circle r="96" fill="#f1efe9"/><circle r="118" fill="none" stroke="#e2ddd2" stroke-width="2"/><g transform="translate(-200 -150)"><path d="M200 150 L290 105 A100 100 0 0 1 300 160 Z" fill="#5a2f1f"/><path d="M110 120 A100 100 0 0 1 285 95 L200 150Z" fill="#6b3a26"/><circle cx="160" cy="118" r="7" fill="#c98b4e"/><circle cx="200" cy="110" r="6" fill="#c98b4e"/><circle cx="235" cy="118" r="7" fill="#c98b4e"/><circle cx="185" cy="132" r="5" fill="#c98b4e"/></g></g></g>
+<g transform="translate(160 205) scale(.82)"><g><circle r="118" fill="#fbfbf9"/><circle r="96" fill="#f1efe9"/><circle r="118" fill="none" stroke="#e2ddd2" stroke-width="2"/><g transform="translate(-200 -150)"><g fill="#e24b35"><circle cx="175" cy="125" r="11"/><circle cx="240" cy="175" r="11"/><circle cx="225" cy="118" r="11"/></g><g fill="#fbfaf2"><rect x="188" y="168" width="16" height="14" rx="2"/><rect x="150" y="140" width="14" height="13" rx="2"/><rect x="245" y="135" width="15" height="13" rx="2"/></g><g fill="#4d9a3b"><ellipse cx="205" cy="120" rx="8" ry="4"/><ellipse cx="160" cy="160" rx="8" ry="4"/><ellipse cx="200" cy="150" rx="14" ry="7"/><ellipse cx="225" cy="150" rx="10" ry="5"/></g></g></g></g>
+<g transform="translate(330 225) scale(.9)"><g><circle r="118" fill="#fbfbf9"/><circle r="96" fill="#f1efe9"/><circle r="118" fill="none" stroke="#e2ddd2" stroke-width="2"/><g transform="translate(-200 -150)"><circle cx="200" cy="150" r="70" fill="#e98a2b"/><circle cx="200" cy="150" r="70" fill="none" stroke="#c96d17" stroke-width="4"/><path d="M176 156c-4-22 18-36 36-28s20 30 2 34-20-14-6-16" stroke="#fff3d9" stroke-width="5" fill="none" stroke-linecap="round" opacity=".9"/><g fill="#3f6b2f"><ellipse cx="166" cy="168" rx="7" ry="4" transform="rotate(40 166 168)"/><ellipse cx="178" cy="176" rx="6" ry="3.5" transform="rotate(-20 178 176)"/><ellipse cx="232" cy="178" rx="7" ry="4" transform="rotate(15 232 178)"/></g><g fill="#f6e7c8"><circle cx="210" cy="160" r="3"/><circle cx="196" cy="182" r="2.5"/><circle cx="244" cy="150" r="2.5"/></g></g></g></g>
+<g transform="translate(262 108) rotate(-30)"><rect x="-6" y="-70" width="12" height="120" rx="6" fill="#c98b4e"/><ellipse cx="0" cy="-86" rx="22" ry="30" fill="#d9a066"/><ellipse cx="0" cy="-86" rx="14" ry="20" fill="#c98b4e"/></g>
+<g transform="translate(70 120) rotate(-20)"><path d="M0 0c14-20 40-22 52-14C44 6 18 14 0 0z" fill="#5f9e3f"/><path d="M0 0C18-3 34-8 50-13" stroke="#3f6b2f" stroke-width="2" fill="none"/></g><g transform="translate(92 98) rotate(-70)"><path d="M0 0c14-20 40-22 52-14C44 6 18 14 0 0z" fill="#5f9e3f"/><path d="M0 0C18-3 34-8 50-13" stroke="#3f6b2f" stroke-width="2" fill="none"/></g><g transform="translate(500 250) rotate(150)"><path d="M0 0c14-20 40-22 52-14C44 6 18 14 0 0z" fill="#5f9e3f"/><path d="M0 0C18-3 34-8 50-13" stroke="#3f6b2f" stroke-width="2" fill="none"/></g>
+<circle cx="520" cy="110" r="22" fill="#f3b43b"/><circle cx="514" cy="104" r="7" fill="#ffd77a"/><path d="M520 88c3-8 10-10 14-8" stroke="#5f9e3f" stroke-width="4" fill="none" stroke-linecap="round"/>
+<circle cx="120" cy="60" r="17" fill="#d8402a"/><circle cx="114" cy="55" r="5" fill="#f07a62"/><circle cx="96" cy="300" r="14" fill="#d8402a"/></svg>
  </div>
  <div class="tools">
   <label class="field" for="q"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="q" type="search" placeholder="Traži, npr. tikvice ili piletina" autocomplete="off"></label>

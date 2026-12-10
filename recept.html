@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Recept · Novi recepti</title>
+<title>Recept · Tara recepti</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><circle cx='32' cy='32' r='30' fill='%23d8402a'/><circle cx='32' cy='32' r='18' fill='%23fff'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
@@ -15,7 +15,7 @@ body{background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-
 h1,h2{font-family:"Bree Serif",Georgia,serif;font-weight:400;line-height:1.1;margin:0}
 a{color:inherit}
 a:focus-visible,input:focus-visible,button:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
-.top{background:var(--red);color:#fff;padding:16px max(5vw,16px)}
+.top{background:#1f3f2b;color:#fff;padding:16px max(5vw,16px)}
 .top a{color:#fff;font-weight:700;text-decoration:none;display:inline-flex;min-height:44px;align-items:center}
 .wrap{max-width:920px;margin:0 auto}
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:28px;align-items:center;padding:28px max(5vw,16px) 8px}
@@ -45,7 +45,7 @@ h2{font-size:28px;border-bottom:2px solid var(--ink);padding-bottom:6px;margin-b
 </style>
 </head>
 <body>
-<header class="top"><div class="wrap"><a href="./">← Novi recepti</a></div></header>
+<header class="top"><div class="wrap"><a href="./">← Tara recepti</a></div></header>
 <div id="out"><p class="empty">Učitavam recept…</p></div>
 <script>
 {
@@ -57,7 +57,7 @@ const BG={cake:'#f6d9c4',pasta:'#dcebc8',soup:'#fbe2b6',chicken:'#f3e0a8',pancak
 const dish={
  cake:'<path d="M200 150 L290 105 A100 100 0 0 1 300 160 Z" fill="#5a2f1f"/><path d="M110 120 A100 100 0 0 1 285 95 L200 150Z" fill="#6b3a26"/><circle cx="160" cy="118" r="7" fill="#c98b4e"/><circle cx="200" cy="110" r="6" fill="#c98b4e"/><circle cx="235" cy="118" r="7" fill="#c98b4e"/><circle cx="185" cy="132" r="5" fill="#c98b4e"/>',
  pasta:'<g fill="none" stroke="#f1cf6b" stroke-width="5" stroke-linecap="round"><path d="M150 150c0-40 100-40 100 0s-80 35-80 0 60-25 60 0"/><path d="M140 140c20-50 120-40 115 10"/><path d="M160 175c30 20 80 10 90-20"/></g><g fill="#5f9e3f"><ellipse cx="170" cy="120" rx="12" ry="6"/><ellipse cx="230" cy="170" rx="12" ry="6"/><ellipse cx="225" cy="125" rx="9" ry="5"/></g>',
- soup:'<circle cx="200" cy="150" r="70" fill="#e98a2b"/><circle cx="200" cy="150" r="70" fill="none" stroke="#c96d17" stroke-width="4"/><path d="M165 140c20-15 50 15 70 0" stroke="#fff3d9" stroke-width="5" fill="none" stroke-linecap="round"/><g fill="#3f6b2f"><ellipse cx="200" cy="170" rx="7" ry="4"/><ellipse cx="220" cy="160" rx="7" ry="4" transform="rotate(30 220 160)"/><ellipse cx="180" cy="160" rx="7" ry="4" transform="rotate(-30 180 160)"/></g>',
+ soup:'<circle cx="200" cy="150" r="70" fill="#e98a2b"/><circle cx="200" cy="150" r="70" fill="none" stroke="#c96d17" stroke-width="4"/><path d="M176 156c-4-22 18-36 36-28s20 30 2 34-20-14-6-16" stroke="#fff3d9" stroke-width="5" fill="none" stroke-linecap="round" opacity=".9"/><g fill="#3f6b2f"><ellipse cx="166" cy="168" rx="7" ry="4" transform="rotate(40 166 168)"/><ellipse cx="178" cy="176" rx="6" ry="3.5" transform="rotate(-20 178 176)"/><ellipse cx="232" cy="178" rx="7" ry="4" transform="rotate(15 232 178)"/></g>',
  chicken:'<g fill="#c9772f"><ellipse cx="175" cy="135" rx="38" ry="26" transform="rotate(-20 175 135)"/><ellipse cx="228" cy="160" rx="36" ry="25" transform="rotate(25 228 160)"/></g><g fill="#e2a24f" opacity=".7"><ellipse cx="168" cy="128" rx="18" ry="9" transform="rotate(-20 168 128)"/><ellipse cx="222" cy="152" rx="16" ry="8" transform="rotate(25 222 152)"/></g><g fill="#f0d27a"><circle cx="150" cy="180" r="14"/><circle cx="185" cy="190" r="13"/><circle cx="260" cy="120" r="13"/></g>',
  pancake:'<ellipse cx="200" cy="160" rx="72" ry="30" fill="#d79a4f"/><ellipse cx="200" cy="148" rx="72" ry="30" fill="#e8b46a"/><ellipse cx="200" cy="136" rx="72" ry="30" fill="#f2c983"/><g fill="#3d4fa8"><circle cx="185" cy="130" r="8"/><circle cx="205" cy="138" r="8"/><circle cx="220" cy="126" r="7"/></g><path d="M175 140c10 10 30 12 50 4" stroke="#e7a827" stroke-width="5" fill="none" stroke-linecap="round"/>',
  salad:'<g fill="#e24b35"><circle cx="175" cy="125" r="11"/><circle cx="240" cy="175" r="11"/><circle cx="225" cy="118" r="11"/></g><g fill="#fbfaf2"><rect x="188" y="168" width="16" height="14" rx="2"/><rect x="150" y="140" width="14" height="13" rx="2"/><rect x="245" y="135" width="15" height="13" rx="2"/></g><g fill="#4d9a3b"><ellipse cx="205" cy="120" rx="8" ry="4"/><ellipse cx="160" cy="160" rx="8" ry="4"/><ellipse cx="200" cy="150" rx="14" ry="7"/><ellipse cx="225" cy="150" rx="10" ry="5"/></g>',
@@ -68,7 +68,7 @@ const crtez=d=>{d=dish[d]?d:'cake';return `<svg class="pic" viewBox="0 0 400 300
 const id=(new URLSearchParams(location.search).get('r')||'').replace(/[^a-f0-9]/g,'');
 const nema=()=>{$('out').innerHTML='<p class="empty">Ovaj recept više nije na stranici. <a href="./">Pogledaj nove recepte</a>.</p>'};
 if(!id)nema();else fetch(`data/r/${id}.json`,{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(r=>{
- document.title=`${r.naslov} · Novi recepti`;
+ document.title=`${r.naslov} · Tara recepti`;
  $('out').innerHTML=`<section class="hero wrap">${crtez(r.crtez)}<div><span class="kat">${esc(VRSTE[r.vrsta]||'Recept')}</span><h1>${esc(r.naslov)}</h1>${r.uvod?`<p class="uvod">${esc(r.uvod)}</p>`:''}
  <div class="facts"><div><b>${r.min?esc(r.min)+' min':'–'}</b><small>ukupno</small></div><div><b>${esc(r.porcije||'–')}</b><small>porcija</small></div><div><b>${esc(r.tezina||'–')}</b><small>težina</small></div></div></div></section>
  <main class="wrap"><div class="cols"><div><h2>Sastojci</h2><ul class="ing">${(r.sastojci||[]).map((s,i)=>`<li><label><input type="checkbox" id="s${i}"><span>${esc(s)}</span></label></li>`).join('')}</ul></div>
