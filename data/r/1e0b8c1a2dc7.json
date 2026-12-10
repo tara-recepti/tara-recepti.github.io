@@ -1,0 +1,31 @@
+{
+ "id": "1e0b8c1a2dc7",
+ "naslov": "Mini pizze od jogurtnog tijesta",
+ "uvod": "Brze male pizze bez kvasca: tijesto od jogurta i brašna, kečap, parizer i kačkavalj. Za 10 minuta u pećnici.",
+ "porcije": null,
+ "min": 30,
+ "tezina": "Lako",
+ "sastojci": [
+  "1 čaša jogurta (oko 180 ml)",
+  "2 iste čaše brašna",
+  "2 žlice ulja",
+  "1 vrećica praška za pecivo",
+  "sol",
+  "kečap",
+  "origano",
+  "200 g parizera",
+  "200 g kačkavalja",
+  "(izvorni recept ne navodi količine soli, kečapa i origana)"
+ ],
+ "koraci": [
+  "Pećnicu zagrij na 200 °C.",
+  "Od jogurta, brašna, ulja, praška i soli zamijesi tijesto.",
+  "Razvaljaj ga na debljinu 1–2 cm i čašom izreži krugove.",
+  "Svaki krug premaži kečapom, pospi origanom i stavi parizer i kačkavalj.",
+  "Peci oko 10 minuta, dok dno ne dobije zlatnu boju."
+ ],
+ "crtez": "pasta",
+ "izvor": "Coolinarika",
+ "url": "https://www.coolinarika.com/recept/mini-pica-2-985a163a-231a-402c-9535-fb4631f09990",
+ "vrsta": "kruh"
+}

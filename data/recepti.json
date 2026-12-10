@@ -1085,7 +1085,10 @@
    "datum": "2026-12-06T15:33:25Z",
    "dodano": "2026-12-06T15:33:25Z",
    "vrsta": "kolaci",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "468b34972ead",
+   "naslov_hr": "Rolat s makom i džemom od malina",
+   "min": 40
   },
   {
    "naslov": "Slani rolat sa punjenim štapićima i mimoza kuglice",
@@ -1097,7 +1100,10 @@
    "datum": "2026-12-06T15:33:25Z",
    "dodano": "2026-12-06T15:33:25Z",
    "vrsta": "predjela",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "82829000f035",
+   "naslov_hr": "Slani rolat s punjenim štapićima i mimoza kuglice",
+   "min": 180
   },
   {
    "naslov": "Posni rolat sa spanaćem",
@@ -1568,7 +1574,9 @@
    "vrsta": "kruh",
    "oznake": [
     "brzo"
-   ]
+   ],
+   "cijeli": "1e0b8c1a2dc7",
+   "naslov_hr": "Mini pizze od jogurtnog tijesta"
   },
   {
    "naslov": "Buhtle",
@@ -1580,7 +1588,9 @@
    "datum": "2026-11-14T21:54:20Z",
    "dodano": "2026-12-06T15:56:01Z",
    "vrsta": "kolaci",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "943cd49546c4",
+   "naslov_hr": "Buhtle s pekmezom"
   },
   {
    "naslov": "Marmelada od dunja",
@@ -1591,7 +1601,10 @@
    "datum": "2026-11-14T21:31:24Z",
    "dodano": "2026-12-06T15:33:25Z",
    "vrsta": "predjela",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "f945059b92c9",
+   "naslov_hr": "Marmelada od dunja",
+   "min": 150
   },
   {
    "naslov": "Pica sa domacim pelat sosom",
@@ -1641,7 +1654,9 @@
    "datum": "2026-11-11T11:16:42Z",
    "dodano": "2026-12-06T15:56:01Z",
    "vrsta": "kolaci",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "d4847dca4ab6",
+   "naslov_hr": "Čokoladne krafne punjene ganacheom"
   },
   {
    "naslov": "Bezglutenski hleb (pirinač, heljda, proso)",
@@ -1653,7 +1668,9 @@
    "datum": "2026-11-11T09:39:39Z",
    "dodano": "2026-12-06T15:56:01Z",
    "vrsta": "kruh",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "a5d8c80e1cd3",
+   "naslov_hr": "Bezglutenski kruh od riže, heljde i prosa"
   },
   {
    "naslov": "Cimet rolice",
@@ -1664,7 +1681,10 @@
    "datum": "2026-11-08T17:40:27Z",
    "dodano": "2026-12-06T15:56:01Z",
    "vrsta": "kolaci",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "990f94c9865e",
+   "naslov_hr": "Cimet rolice s kiselim tijestom",
+   "min": 480
   },
   {
    "naslov": "Mekane aromatične i sočne kremenadle",
@@ -1675,7 +1695,10 @@
    "datum": "2026-11-08T13:19:29Z",
    "dodano": "2026-12-06T15:33:25Z",
    "vrsta": "glavna",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "d312ec687bb8",
+   "naslov_hr": "Mekane i sočne krmenadle iz pećnice",
+   "min": 75
   },
   {
    "naslov": "Vazdušasti slani mafini",
@@ -1686,7 +1709,10 @@
    "datum": "2026-11-08T12:48:23Z",
    "dodano": "2026-12-06T15:56:01Z",
    "vrsta": "glavna",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "e0bf0d93522c",
+   "naslov_hr": "Prozračni slani mafini sa suhomesnatim",
+   "min": 30
   },
   {
    "naslov": "Hrskave pržene sipice (bobići)",
@@ -1697,7 +1723,10 @@
    "datum": "2026-11-07T20:37:16Z",
    "dodano": "2026-12-06T15:56:01Z",
    "vrsta": "kruh",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "0dcdf2fe2d1a",
+   "naslov_hr": "Hrskave pržene sipice (bobići)",
+   "min": 20
   },
   {
    "naslov": "Sočni kolač s jabukama i jogurtom",
@@ -1709,7 +1738,9 @@
    "datum": "2026-11-06T13:59:14Z",
    "dodano": "2026-12-06T15:56:01Z",
    "vrsta": "kolaci",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "ec932ebe3d75",
+   "naslov_hr": "Sočni kolač s jabukama i jogurtom"
   },
   {
    "naslov": "Stracciatella kocke",
@@ -1721,7 +1752,9 @@
    "datum": "2026-11-06T10:59:09Z",
    "dodano": "2026-12-06T15:56:01Z",
    "vrsta": "glavna",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "6377b03d4e4c",
+   "naslov_hr": "Stracciatella kocke"
   },
   {
    "naslov": "Sočni čokoladni brownies s lješnjacima",
@@ -1747,7 +1780,9 @@
    "vrsta": "glavna",
    "oznake": [
     "brzo"
-   ]
+   ],
+   "cijeli": "609f611bc925",
+   "naslov_hr": "Vegetarijanske punjene paprike iz air fryera"
   },
   {
    "naslov": "Ražnjići s mesnim okruglicama",
@@ -1761,7 +1796,9 @@
    "vrsta": "glavna",
    "oznake": [
     "brzo"
-   ]
+   ],
+   "cijeli": "12d11721814d",
+   "naslov_hr": "Ražnjići od mesnih okruglica u lisnatom tijestu"
   },
   {
    "naslov": "Hrskavi štapići od ramen rezanaca",
@@ -1775,7 +1812,9 @@
    "vrsta": "glavna",
    "oznake": [
     "brzo"
-   ]
+   ],
+   "cijeli": "47124e106146",
+   "naslov_hr": "Hrskavi štapići od instant rezanaca"
   },
   {
    "naslov": "Hrskavi čips od tjestenine",
@@ -1789,7 +1828,9 @@
    "vrsta": "predjela",
    "oznake": [
     "brzo"
-   ]
+   ],
+   "cijeli": "9b943b8bf4fc",
+   "naslov_hr": "Hrskavi čips od tjestenine"
   },
   {
    "naslov": "Air fryer döner kebab",
@@ -1803,7 +1844,9 @@
    "vrsta": "glavna",
    "oznake": [
     "brzo"
-   ]
+   ],
+   "cijeli": "4346e5c14d84",
+   "naslov_hr": "Domaći döner kebab iz air fryera"
   },
   {
    "naslov": "Tandoori pileći ražnjići iz air fryera",
@@ -1817,7 +1860,9 @@
    "vrsta": "glavna",
    "oznake": [
     "brzo"
-   ]
+   ],
+   "cijeli": "fa0c114f3b05",
+   "naslov_hr": "Tandoori pileći ražnjići iz air fryera"
   },
   {
    "naslov": "Zamotuljci od srdela na brusketama",
@@ -1829,7 +1874,9 @@
    "datum": "2026-11-04T13:41:14Z",
    "dodano": "2026-12-06T15:56:01Z",
    "vrsta": "glavna",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "7e865d256de8",
+   "naslov_hr": "Smotuljci od srdela na bruschettama s tapenadom"
   },
   {
    "naslov": "Hrskavi čips od tikvica iz air fryera",
@@ -1841,7 +1888,9 @@
    "datum": "2026-11-04T13:36:22Z",
    "dodano": "2026-12-06T15:33:25Z",
    "vrsta": "predjela",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "5b3da80420d6",
+   "naslov_hr": "Hrskavi čips od tikvica iz air fryera"
   },
   {
    "naslov": "Pečene mahune s gljivama i crvenim lukom",
@@ -1855,7 +1904,9 @@
    "vrsta": "glavna",
    "oznake": [
     "brzo"
-   ]
+   ],
+   "cijeli": "cedaf4589c84",
+   "naslov_hr": "Pečene mahune s gljivama i crvenim lukom"
   },
   {
    "naslov": "Složenac od tune",
@@ -1869,7 +1920,9 @@
    "vrsta": "glavna",
    "oznake": [
     "brzo"
-   ]
+   ],
+   "cijeli": "898eb77d4184",
+   "naslov_hr": "Složenac od tune i tjestenine"
   },
   {
    "naslov": "Mac & cheese s povrćem",
@@ -1883,7 +1936,9 @@
    "vrsta": "glavna",
    "oznake": [
     "brzo"
-   ]
+   ],
+   "cijeli": "e61aa924bfef",
+   "naslov_hr": "Tjestenina sa sirom i povrćem iz air fryera"
   },
   {
    "naslov": "Hrskava pikantna piletina",
@@ -1897,7 +1952,9 @@
    "vrsta": "glavna",
    "oznake": [
     "brzo"
-   ]
+   ],
+   "cijeli": "9716bbda9a41",
+   "naslov_hr": "Hrskava pikantna piletina iz air fryera"
   },
   {
    "naslov": "Pileća krilca s medom i sezamom",
@@ -1909,7 +1966,9 @@
    "datum": "2026-11-04T10:49:58Z",
    "dodano": "2026-12-06T15:33:25Z",
    "vrsta": "glavna",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "f580d4d10342",
+   "naslov_hr": "Pileća krilca s medom i sezamom"
   },
   {
    "naslov": "Losos i tris grahorica",
@@ -1921,7 +1980,9 @@
    "datum": "2026-11-04T09:31:44Z",
    "dodano": "2026-12-06T15:33:25Z",
    "vrsta": "predjela",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "aa44c5f15ea8",
+   "naslov_hr": "Losos s tri vrste mahunarki"
   },
   {
    "naslov": "Artičoke s graškom",
@@ -1934,7 +1995,10 @@
    "vrsta": "glavna",
    "oznake": [
     "posno"
-   ]
+   ],
+   "cijeli": "073089e6ab84",
+   "naslov_hr": "Artičoke s graškom",
+   "min": 60
   },
   {
    "naslov": "Ratatuj",
@@ -1947,7 +2011,10 @@
    "vrsta": "kolaci",
    "oznake": [
     "posno"
-   ]
+   ],
+   "cijeli": "09ad38d8e661",
+   "naslov_hr": "Ratatouille od ljetnog povrća",
+   "min": 25
   },
   {
    "naslov": "Juha od cikle",
@@ -1972,7 +2039,10 @@
    "datum": "2020-06-04T12:35:00Z",
    "dodano": "2026-12-06T15:33:25Z",
    "vrsta": "predjela",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "cdfbc905fcf6",
+   "naslov_hr": "Usoljena mljevena crvena paprika",
+   "min": 60
   },
   {
    "naslov": "Pirjano povrće za đuveč",
@@ -1983,7 +2053,10 @@
    "datum": "2020-06-04T12:21:24Z",
    "dodano": "2026-12-06T15:33:25Z",
    "vrsta": "predjela",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "e3dfe797353f",
+   "naslov_hr": "Pirjano povrće za đuveč (zimnica)",
+   "min": 60
   }
  ]
 }
