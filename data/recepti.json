@@ -1,12 +1,61 @@
 {
- "osvjezeno": "2026-12-09T06:29:28Z",
+ "osvjezeno": "2026-12-10T06:38:13Z",
  "izvori": {
   "Coolinarika": 2,
-  "Recepti.com": 5,
+  "Recepti.com": 1,
   "Kuhaj.hr": 0,
-  "Budget Bytes": 0
+  "Budget Bytes": 1
  },
  "recepti": [
+  {
+   "naslov": "Crveni posni rolat",
+   "opis": "Recept za Crveni posni rolat. Za spremanje ovog jela neophodno je pripremiti brašno, ajvar, prašak za pecivo, so, biber, majonez, kačkavalj.",
+   "url": "https://www.recepti.com/kuvar/hladna-predjela/63273-crveni-posni-rolat",
+   "izvor": "Recepti.com",
+   "kat": "  hladna predjela",
+   "kat_izvora": "predjela",
+   "datum": "2026-12-10T06:38:13Z",
+   "dodano": "2026-12-10T06:38:13Z",
+   "vrsta": "predjela",
+   "oznake": [
+    "posno"
+   ]
+  },
+  {
+   "naslov": "Cufte u paradajz sosu",
+   "opis": "Letnje/Zimsko jelo koje vecina voli.",
+   "min": 60,
+   "url": "https://www.coolinarika.com/recept/cufte-u-paradajz-sosu-3-266a4e6c-4d63-478e-b81d-abbe654df9b5",
+   "izvor": "Coolinarika",
+   "kat": "  ",
+   "datum": "2026-12-09T17:53:30Z",
+   "dodano": "2026-12-10T06:38:13Z",
+   "vrsta": "glavna",
+   "oznake": []
+  },
+  {
+   "naslov": "Homemade Pasta",
+   "url": "https://www.budgetbytes.com/homemade-pasta/",
+   "izvor": "Budget Bytes",
+   "opis": "This easy Homemade Pasta recipe uses just 4 simple ingredients to make silky, tender fresh egg pasta from scratch. No mixer or pasta machine needed!",
+   "kat": "Dairy Free Recipes Globally Inspired Recipes How-To Italian Inspired Recipes Main Dish Recipes Pasta Recipes Recipes Recipes under $3 Under $1 per serving Vegetarian Recipes All-Purpose Flour Egg Oliv",
+   "datum": "2026-12-09T14:30:00Z",
+   "dodano": "2026-12-10T06:38:13Z",
+   "vrsta": "glavna",
+   "oznake": []
+  },
+  {
+   "naslov": "Zimska granola",
+   "opis": "Savršen spoj orašastih plodova, zobenih pahuljica i zimskih aroma koji svako jutro pretvara u mali, mirisni ritual uživanja.",
+   "min": 40,
+   "url": "https://www.coolinarika.com/recept/zimska-granola-2-c90960e7-a4e1-4705-988e-77895fe3123e",
+   "izvor": "Coolinarika",
+   "kat": "  ",
+   "datum": "2026-12-09T13:06:20Z",
+   "dodano": "2026-12-10T06:38:13Z",
+   "vrsta": "dorucak",
+   "oznake": []
+  },
   {
    "naslov": "Baklava sa plazmom i orasima",
    "opis": "Recept za Baklavu sa plazmom i orasima. Za spremanje poslastice neophodno je pripremiti kore, plazmu, orah, griz, ulje, prašak za pecivo, vanil šećer, limun.",
@@ -65,6 +114,7 @@
    "dodano": "2026-12-09T06:29:28Z",
    "vrsta": "predjela",
    "oznake": [
+    "brzo",
     "posno"
    ],
    "cijeli": "ecddd3b9f73b",
@@ -196,6 +246,7 @@
    "dodano": "2026-12-07T05:58:23Z",
    "vrsta": "predjela",
    "oznake": [
+    "brzo",
     "posno"
    ],
    "cijeli": "d589662e736f",
@@ -402,7 +453,9 @@
    "datum": "2026-12-07T05:58:23Z",
    "dodano": "2026-12-07T05:58:23Z",
    "vrsta": "glavna",
-   "oznake": [],
+   "oznake": [
+    "brzo"
+   ],
    "cijeli": "7164cb51a017",
    "naslov_hr": "Pirjana pileća jetrica uz pire krumpir sa špinatom",
    "min": 25
@@ -535,7 +588,9 @@
    "datum": "2026-12-06T15:56:01Z",
    "dodano": "2026-12-06T15:56:01Z",
    "vrsta": "predjela",
-   "oznake": [],
+   "oznake": [
+    "brzo"
+   ],
    "cijeli": "82adba97dc5a",
    "naslov_hr": "Popara sa sirom",
    "min": 20
@@ -610,6 +665,7 @@
    "dodano": "2026-12-06T15:56:01Z",
    "vrsta": "predjela",
    "oznake": [
+    "brzo",
     "posno"
    ],
    "cijeli": "c60c6526d7bd",
@@ -754,7 +810,9 @@
    "datum": "2026-12-06T15:56:01Z",
    "dodano": "2026-12-06T15:56:01Z",
    "vrsta": "kolaci",
-   "oznake": [],
+   "oznake": [
+    "brzo"
+   ],
    "cijeli": "d06d4a801cd9",
    "naslov_hr": "Krema od grčkog jogurta i borovnica",
    "min": 10
@@ -769,7 +827,9 @@
    "datum": "2026-12-06T15:56:01Z",
    "dodano": "2026-12-06T15:56:01Z",
    "vrsta": "kolaci",
-   "oznake": [],
+   "oznake": [
+    "brzo"
+   ],
    "cijeli": "7b578c17a856",
    "naslov_hr": "Rolat s džemom od smokava i čokolade",
    "min": 30
@@ -784,7 +844,9 @@
    "datum": "2026-12-06T15:56:01Z",
    "dodano": "2026-12-06T15:56:01Z",
    "vrsta": "predjela",
-   "oznake": [],
+   "oznake": [
+    "brzo"
+   ],
    "cijeli": "242d8d252dad",
    "naslov_hr": "Slane kuglice sa sirom, brusnicama i orasima",
    "min": 20
@@ -889,7 +951,9 @@
    "datum": "2026-12-06T15:33:25Z",
    "dodano": "2026-12-06T15:33:25Z",
    "vrsta": "predjela",
-   "oznake": [],
+   "oznake": [
+    "brzo"
+   ],
    "cijeli": "a81d9b75623c",
    "naslov_hr": "Trokutići od tosta s ljutim sirnim namazom",
    "min": 20
@@ -919,7 +983,9 @@
    "datum": "2026-12-06T15:33:25Z",
    "dodano": "2026-12-06T15:33:25Z",
    "vrsta": "kolaci",
-   "oznake": [],
+   "oznake": [
+    "brzo"
+   ],
    "cijeli": "536a3bcd3844",
    "naslov_hr": "Proteinski smoothie s bananom i crvenim voćem",
    "min": 5
@@ -985,7 +1051,9 @@
    "datum": "2026-12-06T15:33:25Z",
    "dodano": "2026-12-06T15:33:25Z",
    "vrsta": "kolaci",
-   "oznake": [],
+   "oznake": [
+    "brzo"
+   ],
    "cijeli": "727d2f8ab0f0",
    "naslov_hr": "Kolač od oblatni s makom i Plazma keksom",
    "min": 30
@@ -1000,7 +1068,9 @@
    "datum": "2026-12-06T15:33:25Z",
    "dodano": "2026-12-06T15:33:25Z",
    "vrsta": "kolaci",
-   "oznake": [],
+   "oznake": [
+    "brzo"
+   ],
    "cijeli": "9bb6f5b14c33",
    "naslov_hr": "Kocke od keksa, maslaca od kikirikija i čokolade",
    "min": 30
@@ -1117,6 +1187,7 @@
    "dodano": "2026-12-06T15:33:25Z",
    "vrsta": "kolaci",
    "oznake": [
+    "brzo",
     "posno"
    ],
    "cijeli": "1fb869fb344b",
@@ -1149,6 +1220,7 @@
    "dodano": "2026-12-06T15:33:25Z",
    "vrsta": "salate",
    "oznake": [
+    "brzo",
     "posno"
    ],
    "cijeli": "df71530d94fb",
