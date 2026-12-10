@@ -17,7 +17,10 @@
    "datum": "2026-12-09T06:29:28Z",
    "dodano": "2026-12-09T06:29:28Z",
    "vrsta": "kolaci",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "9423c0f4448a",
+   "naslov_hr": "Baklava s Plazma keksom i orasima",
+   "min": 60
   },
   {
    "naslov": "Posne projice",
@@ -31,7 +34,10 @@
    "vrsta": "kruh",
    "oznake": [
     "posno"
-   ]
+   ],
+   "cijeli": "b7b9323a13b7",
+   "naslov_hr": "Posne projice",
+   "min": 45
   },
   {
    "naslov": "Bajadere sa kikiriki puterom",
@@ -43,7 +49,10 @@
    "datum": "2026-12-09T06:29:28Z",
    "dodano": "2026-12-09T06:29:28Z",
    "vrsta": "kolaci",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "3edf4e4a2fbb",
+   "naslov_hr": "Bajadere s kikiriki maslacem",
+   "min": 50
   },
   {
    "naslov": "Posne projice sa ajvrom",
@@ -57,7 +66,10 @@
    "vrsta": "predjela",
    "oznake": [
     "posno"
-   ]
+   ],
+   "cijeli": "ecddd3b9f73b",
+   "naslov_hr": "Posne projice s ajvarom",
+   "min": 30
   },
   {
    "naslov": "Kiflice sa kremom - bez čekanja da testo naraste",
@@ -69,7 +81,10 @@
    "datum": "2026-12-09T06:29:28Z",
    "dodano": "2026-12-09T06:29:28Z",
    "vrsta": "kruh",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "576dddfa6d0f",
+   "naslov_hr": "Kiflice s čokoladnom kremom bez dizanja tijesta",
+   "min": 45
   },
   {
    "naslov": "Torta u zdjeli",
@@ -81,7 +96,9 @@
    "datum": "2026-12-08T07:54:25Z",
    "dodano": "2026-12-09T06:29:28Z",
    "vrsta": "kolaci",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "37773d0d4d00",
+   "naslov_hr": "Torta u zdjeli"
   },
   {
    "naslov": "Churro keksi",
@@ -95,7 +112,9 @@
    "vrsta": "kolaci",
    "oznake": [
     "brzo"
-   ]
+   ],
+   "cijeli": "2c03e4cdf012",
+   "naslov_hr": "Churro keksi"
   },
   {
    "naslov": "Pita sa sirom i pavlakom",
@@ -107,7 +126,10 @@
    "datum": "2026-12-08T05:51:05Z",
    "dodano": "2026-12-08T05:51:05Z",
    "vrsta": "kruh",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "670b995d7488",
+   "naslov_hr": "Savijača sa sirom i kiselim vrhnjem",
+   "min": 90
   },
   {
    "naslov": "Lenja višnjopita",
@@ -119,7 +141,10 @@
    "datum": "2026-12-08T05:51:05Z",
    "dodano": "2026-12-08T05:51:05Z",
    "vrsta": "kolaci",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "a51b077ecb9e",
+   "naslov_hr": "Lijena pita s višnjama",
+   "min": 90
   },
   {
    "naslov": "Desert u čaši s aromom kuhanog vina",
@@ -130,7 +155,10 @@
    "datum": "2026-12-07T14:21:44Z",
    "dodano": "2026-12-08T05:51:05Z",
    "vrsta": "kolaci",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "06337c8f4a42",
+   "naslov_hr": "Desert u čaši s aromom kuhanog vina",
+   "min": 240
   },
   {
    "naslov": "S'mores brownies",
@@ -141,7 +169,10 @@
    "datum": "2026-12-07T13:47:54Z",
    "dodano": "2026-12-08T05:51:05Z",
    "vrsta": "kolaci",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "dfd73109bbce",
+   "naslov_hr": "S'mores brownies",
+   "min": 40
   },
   {
    "naslov": "Spiced Winter Pear Crumble and Food Photography Notes (7 December 2026)",
@@ -166,7 +197,10 @@
    "vrsta": "predjela",
    "oznake": [
     "posno"
-   ]
+   ],
+   "cijeli": "d589662e736f",
+   "naslov_hr": "Posni namaz od graha, pečene paprike i kikiriki maslaca",
+   "min": 30
   },
   {
    "naslov": "Grašak iz konzerve",
@@ -178,7 +212,10 @@
    "datum": "2026-12-07T05:58:23Z",
    "dodano": "2026-12-07T05:58:23Z",
    "vrsta": "glavna",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "ac3c3aca3407",
+   "naslov_hr": "Brzi grašak iz konzerve",
+   "min": 45
   },
   {
    "naslov": "Posna sarma sa orasima",
@@ -192,7 +229,10 @@
    "vrsta": "glavna",
    "oznake": [
     "posno"
-   ]
+   ],
+   "cijeli": "fa29a50415ea",
+   "naslov_hr": "Posna sarma s orasima",
+   "min": 90
   },
   {
    "naslov": "Pekan pita-posno",
@@ -206,7 +246,10 @@
    "vrsta": "kolaci",
    "oznake": [
     "posno"
-   ]
+   ],
+   "cijeli": "831dee9afb6b",
+   "naslov_hr": "Posna pita s pekan orasima",
+   "min": 60
   },
   {
    "naslov": "Ćufte sa mesom i pirinčem u sosu",
@@ -218,7 +261,10 @@
    "datum": "2026-12-07T05:58:23Z",
    "dodano": "2026-12-07T05:58:23Z",
    "vrsta": "glavna",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "804e6304fce5",
+   "naslov_hr": "Ćufte s mesom i rižom u umaku od rajčice",
+   "min": 90
   },
   {
    "naslov": "Banini",
@@ -230,7 +276,10 @@
    "datum": "2026-12-07T05:58:23Z",
    "dodano": "2026-12-07T05:58:23Z",
    "vrsta": "kolaci",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "dc77d58ddb45",
+   "naslov_hr": "Banini (keksi s marmeladom)",
+   "min": 50
   },
   {
    "naslov": "Novogodišnji kuglof",
@@ -242,7 +291,10 @@
    "datum": "2026-12-07T05:58:23Z",
    "dodano": "2026-12-07T05:58:23Z",
    "vrsta": "kolaci",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "1faddd1fe558",
+   "naslov_hr": "Novogodišnji kuglof",
+   "min": 50
   },
   {
    "naslov": "Hleb sa integralnim brašnom",
@@ -254,7 +306,10 @@
    "datum": "2026-12-07T05:58:23Z",
    "dodano": "2026-12-07T05:58:23Z",
    "vrsta": "kruh",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "2742c1bb911b",
+   "naslov_hr": "Kruh s integralnim brašnom bez mijesenja",
+   "min": 120
   },
   {
    "naslov": "Posne lisnate kiflice sa margarinom",
@@ -268,7 +323,10 @@
    "vrsta": "kruh",
    "oznake": [
     "posno"
-   ]
+   ],
+   "cijeli": "35674f616643",
+   "naslov_hr": "Posne lisnate kiflice",
+   "min": 120
   },
   {
    "naslov": "Posni kiseli kupus i proja",
@@ -282,7 +340,10 @@
    "vrsta": "glavna",
    "oznake": [
     "posno"
-   ]
+   ],
+   "cijeli": "e80f8a46d1ca",
+   "naslov_hr": "Posni kiseli kupus s projom",
+   "min": 120
   },
   {
    "naslov": "Posni kolač sa jabukama, pomorandžom i lešnicima",
@@ -296,7 +357,10 @@
    "vrsta": "kolaci",
    "oznake": [
     "posno"
-   ]
+   ],
+   "cijeli": "5e198f0f4dcd",
+   "naslov_hr": "Posni kolač s jabukama, narančom i lješnjacima",
+   "min": 55
   },
   {
    "naslov": "Najlon torta sa krem bananicama",
@@ -308,7 +372,10 @@
    "datum": "2026-12-07T05:58:23Z",
    "dodano": "2026-12-07T05:58:23Z",
    "vrsta": "kolaci",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "64e56156cb9d",
+   "naslov_hr": "Najlon torta s krem bananicama",
+   "min": 240
   },
   {
    "naslov": "Vanila keksi sa pudingom",
@@ -320,7 +387,10 @@
    "datum": "2026-12-07T05:58:23Z",
    "dodano": "2026-12-07T05:58:23Z",
    "vrsta": "kolaci",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "570cb2072bb3",
+   "naslov_hr": "Vanilin kiflice s pudingom",
+   "min": 60
   },
   {
    "naslov": "Dinstana pileća džigerica, uz pire krompir sa spanaćem",
@@ -332,7 +402,10 @@
    "datum": "2026-12-07T05:58:23Z",
    "dodano": "2026-12-07T05:58:23Z",
    "vrsta": "glavna",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "7164cb51a017",
+   "naslov_hr": "Pirjana pileća jetrica uz pire krumpir sa špinatom",
+   "min": 25
   },
   {
    "naslov": "Grašak sa piletinom",
@@ -344,7 +417,10 @@
    "datum": "2026-12-07T05:58:23Z",
    "dodano": "2026-12-07T05:58:23Z",
    "vrsta": "glavna",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "97ad94daeaee",
+   "naslov_hr": "Grašak s piletinom",
+   "min": 60
   },
   {
    "naslov": "Nešto od predjela za slavu....",
@@ -367,7 +443,10 @@
    "datum": "2026-12-06T18:09:55Z",
    "dodano": "2026-12-07T05:58:23Z",
    "vrsta": "glavna",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "1d4c121e65eb",
+   "naslov_hr": "Domaći prozračni uštipci",
+   "min": 50
   },
   {
    "naslov": "Piletina s krompirom iz rerne",
@@ -379,7 +458,10 @@
    "datum": "2026-12-06T15:56:01Z",
    "dodano": "2026-12-06T15:56:01Z",
    "vrsta": "glavna",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "4c40616ce34f",
+   "naslov_hr": "Piletina s krumpirom iz pećnice",
+   "min": 100
   },
   {
    "naslov": "Slaviš sa kupusom",
@@ -1025,7 +1107,10 @@
    "datum": "2026-12-04T14:30:00Z",
    "dodano": "2026-12-06T15:33:25Z",
    "vrsta": "predjela",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "71d8598f73af",
+   "naslov_hr": "Latkes (hrskave pogačice od krumpira)",
+   "min": 70
   },
   {
    "naslov": "Čokoladne štangice",
@@ -1087,7 +1172,10 @@
    "vrsta": "glavna",
    "oznake": [
     "brzo"
-   ]
+   ],
+   "cijeli": "4f1eb454b347",
+   "naslov_hr": "Piletina u umaku od meda i češnjaka",
+   "min": 30
   },
   {
    "komentara": 1,
@@ -1627,7 +1715,10 @@
    "datum": "2020-06-04T13:26:18Z",
    "dodano": "2026-12-06T15:33:25Z",
    "vrsta": "juhe",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "d1f2e484dd08",
+   "naslov_hr": "Krem juha od cikle",
+   "min": 60
   },
   {
    "naslov": "Usoljena crvena paprika",
