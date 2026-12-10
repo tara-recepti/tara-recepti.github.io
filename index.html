@@ -113,7 +113,7 @@ dialog textarea{min-height:80px;resize:vertical}
   <div>
    <div class="brand"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#fff8ec"/><circle cx="32" cy="32" r="22" fill="#f1efe9"/><path d="M22 34c0-8 20-8 20 0s-16 7-16 0 12-5 12 0" stroke="#d8402a" stroke-width="3.5" fill="none" stroke-linecap="round"/><ellipse cx="40" cy="24" rx="6" ry="3" fill="#5f9e3f" transform="rotate(-30 40 24)"/></svg><h1>Tara recepti</h1></div>
    <p id="sub">Svako jutro novi recepti s omiljenih stranica, napisani na jednom mjestu i složeni po vrsti jela.</p>
-   <div class="hbtns"><button class="login hide" id="login" type="button">Prijava</button><button class="login hide" id="predlozi" type="button">Predloži recept</button><button class="login hide" id="prijedlozi" type="button">Prijedlozi</button><a class="mine" id="mine" href="https://claude.ai/artifact/9Tjx3GnYHiQWUVzcQHy5UV" target="_blank" rel="noopener">Moji recepti ↗</a></div>
+   <div class="hbtns"><button class="login hide" id="login" type="button">Prijava</button><button class="login" id="predlozi" type="button">Predloži recept</button><button class="login hide" id="prijedlozi" type="button">Prijedlozi</button><a class="mine" id="mine" href="https://claude.ai/artifact/9Tjx3GnYHiQWUVzcQHy5UV" target="_blank" rel="noopener">Moji recepti ↗</a></div>
   </div>
   <svg class="plates" viewBox="0 0 560 345" aria-hidden="true">
 <g opacity=".18" fill="#fff8ec"><circle cx="60" cy="40" r="3"/><circle cx="520" cy="300" r="3"/><circle cx="500" cy="30" r="2"/><circle cx="30" cy="280" r="2"/></g>
@@ -270,7 +270,7 @@ const prijedloziView=()=>{
  $('plist').innerHTML=PRIJ.length?PRIJ.map(p=>`<div class="pr"><a href="${esc(safe(p.url))}" target="_blank" rel="noopener">${esc(p.url)} ↗</a>${p.napomena?`<q>${esc(p.napomena)}</q>`:''}<span class="tag st-${esc(p.stanje)}">${STANJE[p.stanje]||esc(p.stanje)}</span><span class="when">${p.kad?kada(p.kad):''}</span><span style="flex:1"></span>${p.stanje!=='odobreno'?`<button class="btn" data-odluka="odobreno" data-id="${esc(p.id)}">Odobri</button>`:''}${p.stanje!=='odbijeno'?`<button class="btn lt" data-odluka="odbijeno" data-id="${esc(p.id)}">Odbij</button>`:''}</div>`).join(''):'<div class="empty">Još nema prijedloga.</div>';
 };
 window.postaviPrijedloge=list=>{PRIJ=list||[];$('prijedlozi').classList.toggle('hide',!urednik);prijedloziView()};
-const otvoriP=()=>{const prijavljen=!!window.oblak?.korisnik;$('pPrijava').classList.toggle('hide',prijavljen);$('pForma').classList.toggle('hide',!prijavljen);$('pUrl').required=prijavljen;$('dlgP').showModal();if(prijavljen)$('pUrl').focus()};
+const otvoriP=()=>{if(!window.oblak){toast('Prijava se još učitava. Osvježi stranicu i pokušaj ponovno.');return}const prijavljen=!!window.oblak?.korisnik;$('pPrijava').classList.toggle('hide',prijavljen);$('pForma').classList.toggle('hide',!prijavljen);$('pUrl').required=prijavljen;$('dlgP').showModal();if(prijavljen)$('pUrl').focus()};
 window.osvjeziPredlozi=()=>{if($('dlgP').open)otvoriP()};
 $('predlozi').addEventListener('click',otvoriP);
 $('prijedlozi').addEventListener('click',()=>{prijedloziView();$('dlgU').showModal()});
