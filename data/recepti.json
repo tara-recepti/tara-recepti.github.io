@@ -769,7 +769,10 @@
    "datum": "2026-12-06T15:56:01Z",
    "dodano": "2026-12-06T15:56:01Z",
    "vrsta": "kolaci",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "7b578c17a856",
+   "naslov_hr": "Rolat s džemom od smokava i čokolade",
+   "min": 30
   },
   {
    "naslov": "Slane bombice sa brusnicom",
@@ -781,7 +784,10 @@
    "datum": "2026-12-06T15:56:01Z",
    "dodano": "2026-12-06T15:56:01Z",
    "vrsta": "predjela",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "242d8d252dad",
+   "naslov_hr": "Slane kuglice sa sirom, brusnicama i orasima",
+   "min": 20
   },
   {
    "naslov": "Kolač sa višnjama, posni na vodi",
@@ -809,7 +815,10 @@
    "vrsta": "juhe",
    "oznake": [
     "brzo"
-   ]
+   ],
+   "cijeli": "d870354b25c5",
+   "naslov_hr": "Brzi grah s kobasicom i krumpirom",
+   "min": 80
   },
   {
    "naslov": "Slatko od kivija",
@@ -821,7 +830,10 @@
    "datum": "2026-12-06T15:56:01Z",
    "dodano": "2026-12-06T15:56:01Z",
    "vrsta": "predjela",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "15ba025d9091",
+   "naslov_hr": "Slatko od kivija",
+   "min": 180
   },
   {
    "naslov": "Posna musaka sa krompirom i sojinim ljuspicama",
@@ -835,7 +847,10 @@
    "vrsta": "glavna",
    "oznake": [
     "posno"
-   ]
+   ],
+   "cijeli": "d4a13643da18",
+   "naslov_hr": "Posna musaka s krumpirom i sojinim ljuskicama",
+   "min": 75
   },
   {
    "naslov": "Jednostavan rolat sa bananom",
@@ -859,7 +874,10 @@
    "datum": "2026-12-06T15:33:25Z",
    "dodano": "2026-12-06T15:33:25Z",
    "vrsta": "kruh",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "6d9b75bead70",
+   "naslov_hr": "Pita od jabuka s mljevenim keksom",
+   "min": 60
   },
   {
    "naslov": "Urnebes trouglići",
@@ -871,7 +889,10 @@
    "datum": "2026-12-06T15:33:25Z",
    "dodano": "2026-12-06T15:33:25Z",
    "vrsta": "predjela",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "a81d9b75623c",
+   "naslov_hr": "Trokutići od tosta s ljutim sirnim namazom",
+   "min": 20
   },
   {
    "naslov": "Savijača sa sirom",
@@ -883,7 +904,10 @@
    "datum": "2026-12-06T15:33:25Z",
    "dodano": "2026-12-06T15:33:25Z",
    "vrsta": "kruh",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "ded06b1988cb",
+   "naslov_hr": "Savijača sa sirom u puževima",
+   "min": 60
   },
   {
    "naslov": "Proteinski smuti",
@@ -895,7 +919,10 @@
    "datum": "2026-12-06T15:33:25Z",
    "dodano": "2026-12-06T15:33:25Z",
    "vrsta": "kolaci",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "536a3bcd3844",
+   "naslov_hr": "Proteinski smoothie s bananom i crvenim voćem",
+   "min": 5
   },
   {
    "naslov": "Posna čorba od sočiva",
@@ -909,7 +936,10 @@
    "vrsta": "juhe",
    "oznake": [
     "posno"
-   ]
+   ],
+   "cijeli": "6c2bf83e44a5",
+   "naslov_hr": "Posna čorba od leće",
+   "min": 60
   },
   {
    "naslov": "Posni čorbast grašak",
@@ -923,7 +953,10 @@
    "vrsta": "juhe",
    "oznake": [
     "posno"
-   ]
+   ],
+   "cijeli": "0574565fa417",
+   "naslov_hr": "Posni grašak varivo s krumpirom",
+   "min": 60
   },
   {
    "naslov": "Posna boranija",
@@ -937,7 +970,10 @@
    "vrsta": "glavna",
    "oznake": [
     "posno"
-   ]
+   ],
+   "cijeli": "34ab09d1742f",
+   "naslov_hr": "Posno varivo od mahuna",
+   "min": 75
   },
   {
    "naslov": "Rozen sa makom i plazmom",
@@ -949,7 +985,10 @@
    "datum": "2026-12-06T15:33:25Z",
    "dodano": "2026-12-06T15:33:25Z",
    "vrsta": "kolaci",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "727d2f8ab0f0",
+   "naslov_hr": "Kolač od oblatni s makom i Plazma keksom",
+   "min": 30
   },
   {
    "naslov": "Kocke od plazma keksa, kikiriki putera i čokolade",
@@ -961,7 +1000,10 @@
    "datum": "2026-12-06T15:33:25Z",
    "dodano": "2026-12-06T15:33:25Z",
    "vrsta": "kolaci",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "9bb6f5b14c33",
+   "naslov_hr": "Kocke od keksa, maslaca od kikirikija i čokolade",
+   "min": 30
   },
   {
    "naslov": "Rolat sa makom i džemom",
