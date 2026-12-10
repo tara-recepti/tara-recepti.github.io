@@ -130,7 +130,7 @@ def main():
 
     aktivni = set()
     napravljeno = 0
-    for r in data["recepti"]:
+    for r in sorted(data["recepti"], key=lambda x: not x.get("predlozeno")):  # prijedlozi prvi
         r_id = rid(r["url"])
         aktivni.add(r_id)
         if r.get("cijeli") or r.get("nije_recept"):

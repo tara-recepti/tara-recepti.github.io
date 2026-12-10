@@ -88,6 +88,21 @@ section{margin-top:34px}
 .toast.on{transform:translate(-50%,0);visibility:visible}
 footer{color:var(--soft);font-size:14px;padding:0 max(5vw,16px) 40px}
 .hide{display:none!important}
+dialog{border:0;border-radius:18px;padding:22px;width:min(92vw,560px);background:var(--card);color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.3)}
+dialog::backdrop{background:rgba(20,12,10,.55)}
+dialog h2{font-size:28px;margin-bottom:6px}
+dialog p{color:var(--soft);margin:6px 0 14px}
+dialog label{display:block;font-weight:700;margin:12px 0 6px}
+dialog input,dialog textarea{width:100%;font:16px Figtree,sans-serif;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:12px}
+dialog textarea{min-height:80px;resize:vertical}
+.dlgb{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;margin-top:16px}
+.pr{border-top:1px solid var(--line);padding:12px 0;display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
+.pr a{font-weight:700;flex:1 1 100%;word-break:break-all}
+.pr q{flex:1 1 100%;color:var(--soft);font-size:15px}
+.pr .when{margin-left:0}
+.st-odobreno{background:color-mix(in srgb,var(--green) 22%,transparent)}
+.st-odbijeno{background:var(--line)}
+.plist{max-height:60vh;overflow:auto}
 @media (max-width:760px){.tools{grid-template-columns:1fr}.top{padding-top:22px}.hgrid{grid-template-columns:1fr}.plates{max-width:340px;justify-self:center;margin:-6px 0 -4px}}
 @media (prefers-reduced-motion:reduce){.toast{transition:none}}
 </style>
@@ -98,7 +113,7 @@ footer{color:var(--soft);font-size:14px;padding:0 max(5vw,16px) 40px}
   <div>
    <div class="brand"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#fff8ec"/><circle cx="32" cy="32" r="22" fill="#f1efe9"/><path d="M22 34c0-8 20-8 20 0s-16 7-16 0 12-5 12 0" stroke="#d8402a" stroke-width="3.5" fill="none" stroke-linecap="round"/><ellipse cx="40" cy="24" rx="6" ry="3" fill="#5f9e3f" transform="rotate(-30 40 24)"/></svg><h1>Tara recepti</h1></div>
    <p id="sub">Svako jutro novi recepti s omiljenih stranica, napisani na jednom mjestu i složeni po vrsti jela.</p>
-   <div class="hbtns"><button class="login hide" id="login" type="button">Prijava</button><a class="mine" id="mine" href="https://claude.ai/artifact/9Tjx3GnYHiQWUVzcQHy5UV" target="_blank" rel="noopener">Moji recepti ↗</a></div>
+   <div class="hbtns"><button class="login hide" id="login" type="button">Prijava</button><button class="login hide" id="predlozi" type="button">Predloži recept</button><button class="login hide" id="prijedlozi" type="button">Prijedlozi</button><a class="mine" id="mine" href="https://claude.ai/artifact/9Tjx3GnYHiQWUVzcQHy5UV" target="_blank" rel="noopener">Moji recepti ↗</a></div>
   </div>
   <svg class="plates" viewBox="0 0 560 345" aria-hidden="true">
 <g opacity=".18" fill="#fff8ec"><circle cx="60" cy="40" r="3"/><circle cx="520" cy="300" r="3"/><circle cx="500" cy="30" r="2"/><circle cx="30" cy="280" r="2"/></g>
@@ -120,8 +135,24 @@ footer{color:var(--soft);font-size:14px;padding:0 max(5vw,16px) 40px}
  <p class="info" id="info">Učitavam recepte…</p>
  <div id="out"></div>
 </div></main>
-<footer><div class="wrap">Recepti su ovdje napisani iznova, vlastitim riječima, a na dnu svakog je link na stranicu s koje dolazi. Recepti sa strelicom ↗ još se pripremaju i zasad vode na izvornu stranicu. Srce sprema recept na ovom uređaju, a uz prijavu na svim tvojim uređajima.</div></footer>
+<footer><div class="wrap">Recepti su ovdje napisani iznova, vlastitim riječima, a na dnu svakog je link na stranicu s koje dolazi. Recepti sa strelicom ↗ još se pripremaju i zasad vode na izvornu stranicu. Srce sprema recept na ovom uređaju, a uz prijavu na svim tvojim uređajima. Fali ti neki recept? Prijavi se i klikni „Predloži recept”.</div></footer>
 <div class="toast" id="toast" role="status"></div>
+<dialog id="dlgP" aria-labelledby="dlgPh"><form id="formP" method="dialog">
+ <h2 id="dlgPh">Predloži recept</h2>
+ <p>Zalijepi link recepta s neke stranice. Tara pregleda prijedloge, a odobrene recepte napišemo iznova na ovoj stranici, s linkom na izvor.</p>
+ <div id="pPrijava" class="hide"><p><b>Za prijedlog se prvo prijavi</b> (Google račun), da prijedlozi ne bi stizali od robota.</p><div class="dlgb"><button class="btn lt" type="button" data-zatvori>Odustani</button><button class="btn" type="button" id="pLogin">Prijava</button></div></div>
+ <div id="pForma">
+  <label for="pUrl">Link recepta</label><input id="pUrl" type="url" inputmode="url" placeholder="https://…" required maxlength="490" autocomplete="off">
+  <label for="pNap">Poruka (nije obavezno)</label><textarea id="pNap" maxlength="300" placeholder="npr. Ovo radimo za Božić"></textarea>
+  <div class="dlgb"><button class="btn lt" type="button" data-zatvori>Odustani</button><button class="btn" type="submit" id="pPosalji">Pošalji prijedlog</button></div>
+ </div>
+</form></dialog>
+<dialog id="dlgU" aria-labelledby="dlgUh">
+ <h2 id="dlgUh">Prijedlozi posjetitelja</h2>
+ <p>Odobreni recepti pojave se na stranici sljedeće jutro. Odbijene nitko osim tebe ne vidi.</p>
+ <div class="plist" id="plist"></div>
+ <div class="dlgb"><button class="btn lt" type="button" data-zatvori>Zatvori</button></div>
+</dialog>
 <script>
 {
 const ZBIRKA='https://claude.ai/artifact/9Tjx3GnYHiQWUVzcQHy5UV';
@@ -230,6 +261,33 @@ document.addEventListener('click',async e=>{
  const z=t.closest('[data-izbor]');if(z){window.oblak?.preporuci(z.dataset.izbor,!IZBOR.has(z.dataset.izbor));return}
  if(t.id==='login2'){window.oblak?.prijava();return}
  if(t.id==='reset'){vrsta='sve';tags.clear();$('q').value='';$('izv').value='';render()}
+});
+// --- prijedlozi posjetitelja ---
+let PRIJ=[];
+const STANJE={novo:'Novo',odobreno:'Odobreno',odbijeno:'Odbijeno'};
+const prijedloziView=()=>{
+ $('prijedlozi').textContent=`Prijedlozi${PRIJ.filter(p=>p.stanje==='novo').length?` (${PRIJ.filter(p=>p.stanje==='novo').length})`:''}`;
+ $('plist').innerHTML=PRIJ.length?PRIJ.map(p=>`<div class="pr"><a href="${esc(safe(p.url))}" target="_blank" rel="noopener">${esc(p.url)} ↗</a>${p.napomena?`<q>${esc(p.napomena)}</q>`:''}<span class="tag st-${esc(p.stanje)}">${STANJE[p.stanje]||esc(p.stanje)}</span><span class="when">${p.kad?kada(p.kad):''}</span><span style="flex:1"></span>${p.stanje!=='odobreno'?`<button class="btn" data-odluka="odobreno" data-id="${esc(p.id)}">Odobri</button>`:''}${p.stanje!=='odbijeno'?`<button class="btn lt" data-odluka="odbijeno" data-id="${esc(p.id)}">Odbij</button>`:''}</div>`).join(''):'<div class="empty">Još nema prijedloga.</div>';
+};
+window.postaviPrijedloge=list=>{PRIJ=list||[];$('prijedlozi').classList.toggle('hide',!urednik);prijedloziView()};
+const otvoriP=()=>{const prijavljen=!!window.oblak?.korisnik;$('pPrijava').classList.toggle('hide',prijavljen);$('pForma').classList.toggle('hide',!prijavljen);$('pUrl').required=prijavljen;$('dlgP').showModal();if(prijavljen)$('pUrl').focus()};
+window.osvjeziPredlozi=()=>{if($('dlgP').open)otvoriP()};
+$('predlozi').addEventListener('click',otvoriP);
+$('prijedlozi').addEventListener('click',()=>{prijedloziView();$('dlgU').showModal()});
+$('pLogin').addEventListener('click',()=>window.oblak?.prijava());
+$('formP').addEventListener('submit',async e=>{
+ e.preventDefault();
+ const u=$('pUrl').value.trim();
+ if(!/^https:\/\/[^\s]{5,}$/i.test(u)){toast('Upiši cijeli link koji počinje s https://');return}
+ if(R.some(r=>r.url===u)){toast('Taj recept je već na stranici.');return}
+ $('pPosalji').disabled=true;
+ const ok=await window.oblak?.predlozi(u,$('pNap').value.trim());
+ $('pPosalji').disabled=false;
+ if(ok){$('dlgP').close();$('pUrl').value='';$('pNap').value='';toast('Hvala! Prijedlog je poslan Tari na pregled.')}
+});
+document.addEventListener('click',e=>{
+ const z=e.target.closest('[data-zatvori]');if(z){z.closest('dialog')?.close();return}
+ const o=e.target.closest('[data-odluka]');if(o){window.oblak?.odluci(o.dataset.id,o.dataset.odluka)}
 });
 $('q').addEventListener('input',render);
 $('izv').addEventListener('change',render);

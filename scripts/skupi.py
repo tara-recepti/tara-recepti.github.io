@@ -15,6 +15,7 @@ import re
 import sys
 import time
 import unicodedata
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from pathlib import Path
@@ -340,6 +341,38 @@ def budget_bytes(seen):
                preskoci_kat=("Recipe Roundups", "Meal Prep Plans", "Meal Plans", "Tips & Tricks"))
 
 
+FIREBASE_PROJEKT = "recepti-50ad5"
+POZNATI = {"coolinarika.com": "Coolinarika", "recepti.com": "Recepti.com", "kuhaj.hr": "Kuhaj.hr", "budgetbytes.com": "Budget Bytes"}
+
+
+def izvor_iz_linka(url):
+    host = re.sub(r"^www\.", "", urllib.parse.urlsplit(url).hostname or "").lower()
+    return POZNATI.get(host, host)
+
+
+def odobreni_prijedlozi():
+    """Linkovi koje su posjetitelji predložili, a Tara odobrila (Firestore: prijedlozi, stanje == odobreno).
+    Pravila dopuštaju javno čitanje samo odobrenih prijedloga, pa ključ nije potreban."""
+    url = (f"https://firestore.googleapis.com/v1/projects/{FIREBASE_PROJEKT}"
+           "/databases/(default)/documents:runQuery")
+    upit = {"structuredQuery": {
+        "from": [{"collectionId": "prijedlozi"}],
+        "where": {"fieldFilter": {"field": {"fieldPath": "stanje"}, "op": "EQUAL",
+                                  "value": {"stringValue": "odobreno"}}},
+        "limit": 300}}
+    req = urllib.request.Request(url, data=json.dumps(upit).encode(),
+                                 headers={"Content-Type": "application/json", "User-Agent": UA})
+    with urllib.request.urlopen(req, timeout=25) as r:
+        redovi = json.loads(r.read().decode("utf-8"))
+    out = []
+    for red in redovi:
+        f = (red.get("document") or {}).get("fields") or {}
+        u = (f.get("url") or {}).get("stringValue", "").strip()
+        if re.match(r"^https://\S+$", u) and u not in out:
+            out.append(u)
+    return out
+
+
 IZVORI = [
     ("Coolinarika", coolinarika),
     ("Recepti.com", recepti_com),
@@ -390,6 +423,36 @@ def main():
         stanje[ime] = dodano
         log(f"  novih: {dodano}")
 
+    # Prijedlozi posjetitelja koje je Tara odobrila
+    try:
+        odobreni = odobreni_prijedlozi()
+    except Exception as e:
+        log("Prijedlozi se ne mogu učitati:", e)
+        odobreni = []
+    dodano = 0
+    for u in odobreni:
+        if u in recepti:
+            recepti[u]["predlozeno"] = True
+            continue
+        izvor = izvor_iz_linka(u)
+        try:
+            r = iz_stranice(u, izvor)
+        except Exception as e:
+            log("  prijedlog se ne može otvoriti:", u, e)
+            continue
+        if not r.get("naslov"):
+            continue
+        r.pop("_datum", None)
+        r["kat"] = r.pop("_hint", "")[:200]
+        r.update({"url": u, "izvor": izvor, "predlozeno": True, "datum": iso(NOW), "dodano": iso(NOW)})
+        if not r.get("min"):
+            r.pop("min", None)
+        recepti[u] = r
+        dodano += 1
+        time.sleep(PAUSE)
+    stanje["Prijedlozi"] = dodano
+    log(f"  odobrenih prijedloga dodano: {dodano}")
+
     # razvrstaj sve iznova, da se popravci pravila odmah vide i na starijim receptima
     for r in recepti.values():
         r["naslov"] = re.sub(r"\s*\(\d+\)\s*$", "", r["naslov"])  # "Pogača (38)" -> "Pogača"
@@ -401,9 +464,13 @@ def main():
             r["vrsta"] = fiksna
 
     granica = NOW - dt.timedelta(days=KEEP_DAYS)
-    lista = [r for r in recepti.values() if (parse_date(r.get("dodano")) or NOW) >= granica]
+    # Napisani recepti i odobreni prijedlozi ostaju trajno; ostali nestaju nakon KEEP_DAYS.
+    trajni = [r for r in recepti.values() if r.get("cijeli") or r.get("predlozeno")]
+    ostali = [r for r in recepti.values() if not (r.get("cijeli") or r.get("predlozeno"))
+              and (parse_date(r.get("dodano")) or NOW) >= granica]
+    ostali.sort(key=lambda r: r.get("datum", ""), reverse=True)
+    lista = trajni + ostali[:max(0, MAX_ITEMS - len(trajni))]
     lista.sort(key=lambda r: r.get("datum", ""), reverse=True)
-    lista = lista[:MAX_ITEMS]
 
     DATA.parent.mkdir(parents=True, exist_ok=True)
     DATA.write_text(json.dumps({
@@ -413,7 +480,7 @@ def main():
     }, ensure_ascii=False, indent=1), "utf-8")
     log(f"Spremljeno {len(lista)} recepata u {DATA}")
     # Ako nijedan izvor nije radio, neka posao javi grešku.
-    if all(v == "greška" for v in stanje.values()):
+    if all(v == "greška" for k, v in stanje.items() if k != "Prijedlozi"):
         sys.exit(1)
 
 

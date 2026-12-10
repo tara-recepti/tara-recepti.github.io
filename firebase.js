@@ -48,8 +48,33 @@ if (cfg && cfg.apiKey) {
   };
   F.onSnapshot(srcaRef, (s) => window.postaviBrojace?.(s.exists() ? s.data().n || {} : {}), () => {});
   F.onSnapshot(izborRef, (s) => window.postaviBrojace?.(null, s.exists() ? s.data().urls || [] : []), () => {});
+  // Prijedlozi posjetitelja: svatko prijavljen može poslati link, samo urednica ih vidi i odobrava.
+  const prijRef = F.collection(db, "prijedlozi");
+  let stopPrij = null;
+  oblak.predlozi = async (url, napomena) => {
+    if (!ref) { toast("Za prijedlog se prvo prijavi."); return false; }
+    const d = { url, kad: F.serverTimestamp(), stanje: "novo" };
+    if (napomena) d.napomena = napomena.slice(0, 300);
+    try { await F.addDoc(prijRef, d); return true; }
+    catch (e) { toast("Prijedlog se nije poslao. Pokušaj ponovno."); return false; }
+  };
+  oblak.odluci = async (id, stanje) => {
+    try { await F.updateDoc(F.doc(db, "prijedlozi", id), { stanje }); }
+    catch (e) { toast("Promjena se nije spremila."); }
+  };
+  const pratiPrijedloge = (da) => {
+    stopPrij?.(); stopPrij = null;
+    if (!da) { window.postaviPrijedloge?.([]); return; }
+    stopPrij = F.onSnapshot(F.query(prijRef, F.orderBy("kad", "desc"), F.limit(200)), (snap) => {
+      window.postaviPrijedloge?.(snap.docs.map((d) => {
+        const x = d.data();
+        return { id: d.id, url: x.url, napomena: x.napomena || "", stanje: x.stanje, kad: x.kad?.toDate?.().toISOString() || "" };
+      }));
+    }, () => toast("Prijedlozi se trenutno ne mogu učitati."));
+  };
   window.oblak = oblak;
   btn.classList.remove("hide");
+  document.getElementById("predlozi")?.classList.remove("hide");
   btn.addEventListener("click", async () => {
     if (oblak.korisnik) { await A.signOut(auth); toast("Odjavljena si. Spremljeni ostaju i na ovom uređaju."); }
     else oblak.prijava();
@@ -59,9 +84,12 @@ if (cfg && cfg.apiKey) {
     stop?.(); stop = null; ref = null; zadnje = "";
     oblak.korisnik = u ? (u.displayName?.split(" ")[0] || u.email || "ti") : null;
     btn.textContent = u ? `Odjava (${oblak.korisnik})` : "Prijava";
-    if (!u) { window.postaviBrojace?.(null, null, false); return; }
+    window.osvjeziPredlozi?.();
+    if (!u) { window.postaviBrojace?.(null, null, false); pratiPrijedloge(false); return; }
     // Urednica je onaj tko smije pročitati urednik/provjera (pravilo u Firestoreu).
-    F.getDoc(F.doc(db, "urednik", "provjera")).then(() => window.postaviBrojace?.(null, null, true), () => window.postaviBrojace?.(null, null, false));
+    F.getDoc(F.doc(db, "urednik", "provjera")).then(
+      () => { window.postaviBrojace?.(null, null, true); pratiPrijedloge(true); },
+      () => { window.postaviBrojace?.(null, null, false); pratiPrijedloge(false); });
     ref = F.doc(db, "users", u.uid);
     let prvi = true;
     stop = F.onSnapshot(ref, (snap) => {
