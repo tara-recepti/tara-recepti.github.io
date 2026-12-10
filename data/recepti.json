@@ -432,7 +432,10 @@
    "datum": "2026-12-07T05:58:23Z",
    "dodano": "2026-12-07T05:58:23Z",
    "vrsta": "predjela",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "cca4f10bddca",
+   "naslov_hr": "Pladanj predjela za slavlje",
+   "min": 120
   },
   {
    "naslov": "🥯 Domaći vazdušasti uštipci",
@@ -473,7 +476,10 @@
    "datum": "2026-12-06T15:56:01Z",
    "dodano": "2026-12-06T15:56:01Z",
    "vrsta": "predjela",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "a5f7616ebbb1",
+   "naslov_hr": "Zapečeni kupus s jajima i vrhnjem",
+   "min": 60
   },
   {
    "naslov": "Desert u čaši",
@@ -485,7 +491,10 @@
    "datum": "2026-12-06T15:56:01Z",
    "dodano": "2026-12-06T15:56:01Z",
    "vrsta": "kolaci",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "a0c3effd6896",
+   "naslov_hr": "Desert u čaši s keksom, kremom i voćem",
+   "min": 45
   },
   {
    "naslov": "Kiflice",
@@ -497,7 +506,9 @@
    "datum": "2026-12-06T15:56:01Z",
    "dodano": "2026-12-06T15:56:01Z",
    "vrsta": "kruh",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "d942c123e322",
+   "naslov_hr": "Domaće kiflice sa sezamom"
   },
   {
    "naslov": "Proja ali ne svakidašnja",
@@ -509,7 +520,10 @@
    "datum": "2026-12-06T15:56:01Z",
    "dodano": "2026-12-06T15:56:01Z",
    "vrsta": "kruh",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "0941eaa20a5e",
+   "naslov_hr": "Proja sa sirom i bundevom",
+   "min": 50
   },
   {
    "naslov": "Popara",
@@ -521,7 +535,10 @@
    "datum": "2026-12-06T15:56:01Z",
    "dodano": "2026-12-06T15:56:01Z",
    "vrsta": "predjela",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "82adba97dc5a",
+   "naslov_hr": "Popara sa sirom",
+   "min": 20
   },
   {
    "naslov": "Pljeskavice od oslića (POSNO)",
@@ -535,7 +552,10 @@
    "vrsta": "glavna",
    "oznake": [
     "posno"
-   ]
+   ],
+   "cijeli": "7c3f6024772d",
+   "naslov_hr": "Posne pljeskavice od oslića",
+   "min": 60
   },
   {
    "naslov": "Mirisne štanglice",
@@ -547,7 +567,10 @@
    "datum": "2026-12-06T15:56:01Z",
    "dodano": "2026-12-06T15:56:01Z",
    "vrsta": "kolaci",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "47ab001d9352",
+   "naslov_hr": "Mirisne štanglice s cimetom i džemom",
+   "min": 40
   },
   {
    "naslov": "Mediteranska pita",
@@ -559,7 +582,10 @@
    "datum": "2026-12-06T15:56:01Z",
    "dodano": "2026-12-06T15:56:01Z",
    "vrsta": "kruh",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "c3ae45c70269",
+   "naslov_hr": "Mediteranska pita s fetom i maslinama",
+   "min": 60
   },
   {
    "naslov": "Slatka jesenja pita",
@@ -585,7 +611,10 @@
    "vrsta": "predjela",
    "oznake": [
     "posno"
-   ]
+   ],
+   "cijeli": "c60c6526d7bd",
+   "naslov_hr": "Posni slani rolat sa špinatom, ajvarom i lososom",
+   "min": 30
   },
   {
    "naslov": "Kremasta posna torta - čokolada, vanila i kokos",
@@ -599,7 +628,10 @@
    "vrsta": "kolaci",
    "oznake": [
     "posno"
-   ]
+   ],
+   "cijeli": "a756c5be4755",
+   "naslov_hr": "Posna torta s čokoladom, vanilijom i kokosom",
+   "min": 80
   },
   {
    "naslov": "Hleb sa tri vrste brašna",
@@ -611,7 +643,10 @@
    "datum": "2026-12-06T15:56:01Z",
    "dodano": "2026-12-06T15:56:01Z",
    "vrsta": "kruh",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "b313fc4fefa0",
+   "naslov_hr": "Kruh od tri vrste brašna",
+   "min": 90
   },
   {
    "naslov": "Posna slana pita sa prosom i muskatnom tikvom",
@@ -625,7 +660,10 @@
    "vrsta": "kruh",
    "oznake": [
     "posno"
-   ]
+   ],
+   "cijeli": "11a55f3ee251",
+   "naslov_hr": "Posna pita s prosom i muškatnom bundevom",
+   "min": 90
   },
   {
    "naslov": "Posna pita sa paprikom i ovsenim pahuljicama",
@@ -639,7 +677,10 @@
    "vrsta": "kruh",
    "oznake": [
     "posno"
-   ]
+   ],
+   "cijeli": "3b5261c1acff",
+   "naslov_hr": "Posna pita s paprikom i zobenim pahuljicama",
+   "min": 90
   },
   {
    "naslov": "Posna kisela pita sa spanaćem",
@@ -653,7 +694,10 @@
    "vrsta": "kruh",
    "oznake": [
     "posno"
-   ]
+   ],
+   "cijeli": "00f31312d455",
+   "naslov_hr": "Posna pita sa špinatom od domaćeg tijesta",
+   "min": 120
   },
   {
    "naslov": "Baklava sa domaćim makom",
@@ -665,7 +709,10 @@
    "datum": "2026-12-06T15:56:01Z",
    "dodano": "2026-12-06T15:56:01Z",
    "vrsta": "kolaci",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "11f9267a5f15",
+   "naslov_hr": "Baklava s makom",
+   "min": 90
   },
   {
    "naslov": "Kiflice sa sirom",
@@ -677,7 +724,10 @@
    "datum": "2026-12-06T15:56:01Z",
    "dodano": "2026-12-06T15:56:01Z",
    "vrsta": "kruh",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "d59cedf46873",
+   "naslov_hr": "Kiflice sa sirom",
+   "min": 180
   },
   {
    "naslov": "Mafini",
@@ -689,7 +739,10 @@
    "datum": "2026-12-06T15:56:01Z",
    "dodano": "2026-12-06T15:56:01Z",
    "vrsta": "kolaci",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "7d8550453216",
+   "naslov_hr": "Jednostavni mafini s jogurtom",
+   "min": 45
   },
   {
    "naslov": "Osvežavajuća poslastica sa borovnicama",
@@ -701,7 +754,10 @@
    "datum": "2026-12-06T15:56:01Z",
    "dodano": "2026-12-06T15:56:01Z",
    "vrsta": "kolaci",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "d06d4a801cd9",
+   "naslov_hr": "Krema od grčkog jogurta i borovnica",
+   "min": 10
   },
   {
    "naslov": "Rolat sa džemom od smokava sa čokoladom",
