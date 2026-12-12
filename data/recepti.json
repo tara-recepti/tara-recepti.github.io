@@ -1,13 +1,152 @@
 {
- "osvjezeno": "2026-12-11T06:27:12Z",
+ "osvjezeno": "2026-12-12T06:18:29Z",
  "izvori": {
-  "Coolinarika": 0,
-  "Recepti.com": 9,
+  "Coolinarika": 3,
+  "Recepti.com": 8,
   "Kuhaj.hr": 0,
   "Budget Bytes": 1,
   "Prijedlozi": 0
  },
  "recepti": [
+  {
+   "naslov": "Brza čokoladna plazma torta",
+   "opis": "Recept za Brzu čokoladnu plazma tortu. Za spremanje poslastice neophodno je pripremiti plazmu, mleko, krem puding, fil za tortu, margarin, šlag.",
+   "url": "https://www.recepti.com/kuvar/torte/63291-brza-cokoladna-plazma-torta",
+   "izvor": "Recepti.com",
+   "kat": "  torte",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-12T06:18:29Z",
+   "dodano": "2026-12-12T06:18:29Z",
+   "vrsta": "kolaci",
+   "oznake": [
+    "brzo"
+   ]
+  },
+  {
+   "naslov": "Posni kolač sa kruškama i orasima",
+   "opis": "Recept za Posni kolač sa kruškama i orasima. Za spremanje poslastice neophodno je pripremiti kruške, orah, brašno, šećer, ulje, sok, prašak za pecivo, vanil šećer, cimet.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63290-posni-kolac-sa-kruskama-i-orasima",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-12T06:18:29Z",
+   "dodano": "2026-12-12T06:18:29Z",
+   "vrsta": "kolaci",
+   "oznake": [
+    "posno"
+   ]
+  },
+  {
+   "naslov": "Proja sa sirom",
+   "opis": "Recept za Proju sa sirom. Za spremanje proju neophodno je pripremiti jaja, jogurt, margarin, sir, brašno, prašak za pecivo, so, kiselu vodu.",
+   "url": "https://www.recepti.com/kuvar/topla-predjela/63289-proja-sa-sirom",
+   "izvor": "Recepti.com",
+   "kat": "  topla predjela",
+   "kat_izvora": "predjela",
+   "datum": "2026-12-12T06:18:29Z",
+   "dodano": "2026-12-12T06:18:29Z",
+   "vrsta": "predjela",
+   "oznake": []
+  },
+  {
+   "naslov": "Čokoladni raspučanci",
+   "opis": "Recept za Čokoladni raspučanci. Za spremanje poslastice neophodno je pripremiti čokoladu, maslac, šećer, brašno, prašak za pecivo, kakao, cimet, jaja.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63287-cokoladni-raspucanci",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-12T06:18:29Z",
+   "dodano": "2026-12-12T06:18:29Z",
+   "vrsta": "kolaci",
+   "oznake": []
+  },
+  {
+   "naslov": "Čoko vanila keksi",
+   "opis": "Recept za Čoko vanila keksi. Za spremanje poslastice neophodno je pripremiti maslac, šećer, jaja, puding, sodu bikarbonu, prašak za pecivo, brašno, čokoladu.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63286-coko-vanila-keksi",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-12T06:18:29Z",
+   "dodano": "2026-12-12T06:18:29Z",
+   "vrsta": "kolaci",
+   "oznake": []
+  },
+  {
+   "naslov": "Hamburger pecivo",
+   "opis": "Recept za Hamburger pecivo. Za spremanje peciva neophodno je pripremiti brašno, mleko, brašno, so, mleko, kvasac, žumanca.",
+   "url": "https://www.recepti.com/kuvar/pite-i-testa/63285-hamburger-pecivo",
+   "izvor": "Recepti.com",
+   "kat": "  pite i testa",
+   "kat_izvora": "kruh",
+   "datum": "2026-12-12T06:18:29Z",
+   "dodano": "2026-12-12T06:18:29Z",
+   "vrsta": "kruh",
+   "oznake": []
+  },
+  {
+   "naslov": "Vitaminska posna salata",
+   "opis": "Recept za Vitaminsku posnu salatu. Za spremanje salate neophodno je pripremiti tunjevinu, cveklu, praziluk, masline, luk, celer, šargarepu, sirće, malsinovo ulje, so, biber.",
+   "url": "https://www.recepti.com/kuvar/salate/63284-vitaminska-posna-salata",
+   "izvor": "Recepti.com",
+   "kat": "  salate",
+   "kat_izvora": "salate",
+   "datum": "2026-12-12T06:18:29Z",
+   "dodano": "2026-12-12T06:18:29Z",
+   "vrsta": "salate",
+   "oznake": [
+    "posno"
+   ]
+  },
+  {
+   "naslov": "Posna ruska salata",
+   "opis": "Recept za Posnu rusku salatu. Za spremanje salate neophodno je pripremiti krastavčiće, majonez, senf, sok, so, biber, povrće.",
+   "url": "https://www.recepti.com/kuvar/hladna-predjela/63283-posna-ruska-salata",
+   "izvor": "Recepti.com",
+   "kat": "  hladna predjela",
+   "kat_izvora": "predjela",
+   "datum": "2026-12-12T06:18:29Z",
+   "dodano": "2026-12-12T06:18:29Z",
+   "vrsta": "predjela",
+   "oznake": [
+    "posno"
+   ]
+  },
+  {
+   "naslov": "Crockpot Lasagna",
+   "url": "https://www.budgetbytes.com/crockpot-lasagna/",
+   "izvor": "Budget Bytes",
+   "opis": "This easy Crockpot Lasagna is made with a savory Italian sausage sauce, creamy cottage cheese filling, and lasagna noodles for a delicious family dinner!",
+   "kat": "Budget Friendly Meal Prep Ideas Comfort Food Recipes Globally Inspired Recipes Italian Inspired Recipes Main Dish Recipes Meat Recipes Pasta Recipes Pork Meal Prep Recipes Pork Recipes Pork Slow Cooke",
+   "datum": "2026-12-11T14:30:00Z",
+   "dodano": "2026-12-12T06:18:29Z",
+   "vrsta": "glavna",
+   "oznake": []
+  },
+  {
+   "naslov": "*URADI SAM* mješavina za kekse - suhe smokve, naranča, bijela čokolada",
+   "opis": "Keksići sa suhim smokvama, mirisnom narančom i nježnom notom ruma stvaraju neodoljivu kombinaciju koja unosi toplinu, miris i slatkoću blagdana u svaki zalogaj.",
+   "min": 80,
+   "url": "https://www.coolinarika.com/recept/uradi-sam-mjesavina-za-kekse-suhe-smokve-naranca-bijela-cokolada-87c421ec-ea32-4adb-8305-ed28184553a2",
+   "izvor": "Coolinarika",
+   "kat": "  ",
+   "datum": "2026-12-11T10:25:07Z",
+   "dodano": "2026-12-12T06:18:29Z",
+   "vrsta": "kolaci",
+   "oznake": []
+  },
+  {
+   "naslov": "Božićni džem od naranče i jabuke",
+   "opis": "Domaći božićni džem od naranče i jabuke spaja mirisne agrume, sočne jabuke i tople blagdanske začine u bogati džem idealan za zimske doručke i slastice. Svak...",
+   "min": 55,
+   "url": "https://www.coolinarika.com/recept/bozicni-dzem-od-narance-i-jabuke-7637bcb5-3e83-49d3-9b0b-40593429e5a9",
+   "izvor": "Coolinarika",
+   "kat": "  ",
+   "datum": "2026-12-11T09:00:50Z",
+   "dodano": "2026-12-12T06:18:29Z",
+   "vrsta": "predjela",
+   "oznake": []
+  },
   {
    "naslov": "Rolat od mlevenog mesa",
    "opis": "Recept za Rolat od mlevenog mesa. Za spremanje ovog jela neophodno je pripremiti mleveno meso, luk, beli luk, začin, so, biber, jaja, prezle, jaja.",
@@ -117,6 +256,18 @@
    "kat_izvora": "kolaci",
    "datum": "2026-12-11T06:27:12Z",
    "dodano": "2026-12-11T06:27:12Z",
+   "vrsta": "kolaci",
+   "oznake": []
+  },
+  {
+   "naslov": "Špric keksi – jedna smjesa za pet vrsta keksa",
+   "opis": "Iz jedne čarobne osnovne smjese tijesta nastaje pet različitih vrsta blagdanskih kolačića koji će ispuniti dom toplinom i mirisima zime. Dovoljno je podijeli...",
+   "min": 150,
+   "url": "https://www.coolinarika.com/recept/spric-keksi-jedna-smjesa-za-pet-vrsta-keksa-5ca5f0a7-a7c8-4403-86b0-b05dfd4b92f1",
+   "izvor": "Coolinarika",
+   "kat": "  ",
+   "datum": "2026-12-10T15:08:55Z",
+   "dodano": "2026-12-12T06:18:29Z",
    "vrsta": "kolaci",
    "oznake": []
   },
