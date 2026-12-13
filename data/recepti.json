@@ -17,7 +17,10 @@
    "datum": "2026-12-12T18:03:02Z",
    "dodano": "2026-12-13T06:55:42Z",
    "vrsta": "kolaci",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "de0a7747b50c",
+   "naslov_hr": "Sočni svinjski file s kremastim tortellinima",
+   "min": 90
   },
   {
    "naslov": "Brza čokoladna plazma torta",
@@ -31,7 +34,10 @@
    "vrsta": "kolaci",
    "oznake": [
     "brzo"
-   ]
+   ],
+   "cijeli": "01daadf5410d",
+   "naslov_hr": "Brza čokoladna torta od Plazma keksa",
+   "min": 30
   },
   {
    "naslov": "Posni kolač sa kruškama i orasima",
@@ -45,7 +51,10 @@
    "vrsta": "kolaci",
    "oznake": [
     "posno"
-   ]
+   ],
+   "cijeli": "2722a0744428",
+   "naslov_hr": "Posni preokrenuti kolač s kruškama i orasima",
+   "min": 60
   },
   {
    "naslov": "Proja sa sirom",
@@ -57,7 +66,10 @@
    "datum": "2026-12-12T06:18:29Z",
    "dodano": "2026-12-12T06:18:29Z",
    "vrsta": "predjela",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "047e8ea767fe",
+   "naslov_hr": "Proja sa sirom",
+   "min": 40
   },
   {
    "naslov": "Čokoladni raspučanci",
@@ -69,7 +81,10 @@
    "datum": "2026-12-12T06:18:29Z",
    "dodano": "2026-12-12T06:18:29Z",
    "vrsta": "kolaci",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "7cdf890be5e1",
+   "naslov_hr": "Čokoladni raspucanci",
+   "min": 50
   },
   {
    "naslov": "Čoko vanila keksi",
@@ -81,7 +96,10 @@
    "datum": "2026-12-12T06:18:29Z",
    "dodano": "2026-12-12T06:18:29Z",
    "vrsta": "kolaci",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "bd943e3b269e",
+   "naslov_hr": "Čoko-vanilija keksi",
+   "min": 30
   },
   {
    "naslov": "Hamburger pecivo",
@@ -93,7 +111,10 @@
    "datum": "2026-12-12T06:18:29Z",
    "dodano": "2026-12-12T06:18:29Z",
    "vrsta": "kruh",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "1803b83fa53f",
+   "naslov_hr": "Mekano pecivo za hamburgere",
+   "min": 150
   },
   {
    "naslov": "Vitaminska posna salata",
@@ -107,7 +128,10 @@
    "vrsta": "salate",
    "oznake": [
     "posno"
-   ]
+   ],
+   "cijeli": "56c0236596fa",
+   "naslov_hr": "Vitaminska posna salata s tunom i ciklom",
+   "min": 30
   },
   {
    "naslov": "Posna ruska salata",
@@ -121,7 +145,10 @@
    "vrsta": "predjela",
    "oznake": [
     "posno"
-   ]
+   ],
+   "cijeli": "2a92ae399f47",
+   "naslov_hr": "Posna francuska salata",
+   "min": 90
   },
   {
    "naslov": "Crockpot Lasagna",
@@ -132,7 +159,10 @@
    "datum": "2026-12-11T14:30:00Z",
    "dodano": "2026-12-12T06:18:29Z",
    "vrsta": "glavna",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "5127730f5b84",
+   "naslov_hr": "Lazanje iz sporog lonca",
+   "min": 290
   },
   {
    "naslov": "*URADI SAM* mješavina za kekse - suhe smokve, naranča, bijela čokolada",
@@ -144,7 +174,9 @@
    "datum": "2026-12-11T10:25:07Z",
    "dodano": "2026-12-12T06:18:29Z",
    "vrsta": "kolaci",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "0c91b884b8b9",
+   "naslov_hr": "Smjesa za kekse u staklenci: smokve, naranča i bijela čokolada"
   },
   {
    "naslov": "Božićni džem od naranče i jabuke",
@@ -156,7 +188,9 @@
    "datum": "2026-12-11T09:00:50Z",
    "dodano": "2026-12-12T06:18:29Z",
    "vrsta": "predjela",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "13ca3965d6cd",
+   "naslov_hr": "Božićni džem od naranče i jabuke"
   },
   {
    "naslov": "Rolat od mlevenog mesa",
@@ -168,7 +202,10 @@
    "datum": "2026-12-11T06:27:12Z",
    "dodano": "2026-12-11T06:27:12Z",
    "vrsta": "glavna",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "f7bb460a8186",
+   "naslov_hr": "Rolat od mljevenog mesa s jajima",
+   "min": 90
   },
   {
    "naslov": "Pihtije od boba",
@@ -180,7 +217,10 @@
    "datum": "2026-12-11T06:27:12Z",
    "dodano": "2026-12-11T06:27:12Z",
    "vrsta": "predjela",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "fbfc875e14d2",
+   "naslov_hr": "Posne hladetine od boba",
+   "min": 180
   },
   {
    "naslov": "Kuglof štrudla",
@@ -192,7 +232,10 @@
    "datum": "2026-12-11T06:27:12Z",
    "dodano": "2026-12-11T06:27:12Z",
    "vrsta": "kruh",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "141a344e1c9d",
+   "naslov_hr": "Štrudla s makom pečena u kalupu za kuglof",
+   "min": 120
   },
   {
    "naslov": "Potkovice sa orasima",
@@ -204,7 +247,10 @@
    "datum": "2026-12-11T06:27:12Z",
    "dodano": "2026-12-11T06:27:12Z",
    "vrsta": "kolaci",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "7171a6b48dba",
+   "naslov_hr": "Potkovice s orasima",
+   "min": 50
   },
   {
    "naslov": "Posni ćevapi od tunjevine i krompira",
@@ -218,7 +264,10 @@
    "vrsta": "glavna",
    "oznake": [
     "posno"
-   ]
+   ],
+   "cijeli": "acb76cbb75c3",
+   "naslov_hr": "Posni ćevapi od tune i krumpira",
+   "min": 90
   },
   {
    "naslov": "Supita",
@@ -230,7 +279,10 @@
    "datum": "2026-12-11T06:27:12Z",
    "dodano": "2026-12-11T06:27:12Z",
    "vrsta": "kruh",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "59b3b4387848",
+   "naslov_hr": "Supita (pečena palačinka u limu)",
+   "min": 25
   },
   {
    "naslov": "Posne prženice",
@@ -244,7 +296,10 @@
    "vrsta": "predjela",
    "oznake": [
     "posno"
-   ]
+   ],
+   "cijeli": "59b4925a5551",
+   "naslov_hr": "Posne prženice s paprikom i curryjem",
+   "min": 60
   },
   {
    "naslov": "Čokoladni kolač sa bananama i ovsenim pahuljicama",
@@ -256,7 +311,10 @@
    "datum": "2026-12-11T06:27:12Z",
    "dodano": "2026-12-11T06:27:12Z",
    "vrsta": "kolaci",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "5bfabbc50566",
+   "naslov_hr": "Čokoladni kolač s bananama i zobenim pahuljicama",
+   "min": 35
   },
   {
    "naslov": "Ruske kape sa pudingom od vanile",
@@ -268,7 +326,10 @@
    "datum": "2026-12-11T06:27:12Z",
    "dodano": "2026-12-11T06:27:12Z",
    "vrsta": "kolaci",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "256e606a8cc4",
+   "naslov_hr": "Ruske kape s pudingom od vanilije",
+   "min": 180
   },
   {
    "naslov": "Špric keksi – jedna smjesa za pet vrsta keksa",
@@ -280,7 +341,9 @@
    "datum": "2026-12-10T15:08:55Z",
    "dodano": "2026-12-12T06:18:29Z",
    "vrsta": "kolaci",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "a6a1f30c68e9",
+   "naslov_hr": "Špricani keksi: jedno tijesto za pet vrsta"
   },
   {
    "naslov": "Air Fryer Meatballs",
@@ -291,7 +354,10 @@
    "datum": "2026-12-10T14:30:00Z",
    "dodano": "2026-12-11T06:27:12Z",
    "vrsta": "glavna",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "4c8c30811fb0",
+   "naslov_hr": "Mesne okruglice iz air fryera",
+   "min": 60
   },
   {
    "naslov": "Crveni posni rolat",
