@@ -1,13 +1,24 @@
 {
- "osvjezeno": "2026-12-12T06:18:29Z",
+ "osvjezeno": "2026-12-13T06:55:42Z",
  "izvori": {
-  "Coolinarika": 3,
-  "Recepti.com": 8,
+  "Coolinarika": 1,
+  "Recepti.com": 0,
   "Kuhaj.hr": 0,
-  "Budget Bytes": 1,
+  "Budget Bytes": 0,
   "Prijedlozi": 0
  },
  "recepti": [
+  {
+   "naslov": "Sočni svinjeći file s umakom i cheesy kremaste tortelline",
+   "opis": "Odlična ugodna, bogata i zasitna kombinacija kojom ćete sigurno oduševiti ukućane ili goste!",
+   "url": "https://www.coolinarika.com/recept/socni-svinjeci-file-i-cheesy-kremaste-tortelline-668fe7cf-16dd-4045-83fb-a0553d336083",
+   "izvor": "Coolinarika",
+   "kat": "  ",
+   "datum": "2026-12-12T18:03:02Z",
+   "dodano": "2026-12-13T06:55:42Z",
+   "vrsta": "kolaci",
+   "oznake": []
+  },
   {
    "naslov": "Brza čokoladna plazma torta",
    "opis": "Recept za Brzu čokoladnu plazma tortu. Za spremanje poslastice neophodno je pripremiti plazmu, mleko, krem puding, fil za tortu, margarin, šlag.",
