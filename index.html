@@ -201,8 +201,11 @@ window.postaviSpremljene=(list,spoji)=>{const m=new Map();for(const r of list||[
  if(!isto||spoji)render();return [...fav.values()]};
 window.osvjeziPrikaz=()=>render();
 
+const NOVO_DANA=7;
+const nov=r=>{const d=new Date(r.dodano||r.datum);return !isNaN(d)&&Date.now()-d<NOVO_DANA*864e5};
 const ok=r=>{
- if(vrsta!=='sve'&&vrsta!=='spremljeno'&&r.vrsta!==vrsta)return false;
+ if(vrsta==='novo'){if(!nov(r))return false}
+ else if(vrsta!=='sve'&&vrsta!=='spremljeno'&&r.vrsta!==vrsta)return false;
  for(const t of tags)if(!(r.oznake||[]).includes(t))return false;
  const s=$('izv').value;if(s&&r.izvor!==s)return false;
  const q=norm($('q').value.trim());if(!q)return true;
@@ -223,7 +226,8 @@ const ime=g=>{const t=naziv([...g].sort((a,b)=>naziv(a).length-naziv(b).length)[
 const chips=()=>{
  const base=R.filter(r=>{for(const t of tags)if(!(r.oznake||[]).includes(t))return false;const s=$('izv').value;return !s||r.izvor===s});
  const n=k=>base.filter(r=>r.vrsta===k).length;
- $('chips').innerHTML=[`<button data-v="sve" aria-pressed="${vrsta==='sve'}">Sve<b>${base.length}</b></button>`,
+ const nn=base.filter(nov).length;
+ $('chips').innerHTML=[`<button data-v="novo" aria-pressed="${vrsta==='novo'}">✨ Najnovije<b>${nn}</b></button>`,`<button data-v="sve" aria-pressed="${vrsta==='sve'}">Sve<b>${base.length}</b></button>`,
   ...VRSTE.filter(([k])=>n(k)).map(([k])=>`<button data-v="${k}" aria-pressed="${vrsta===k}">${KRATKO[k]}<b>${n(k)}</b></button>`),
   '<span class="sep"></span>',
   `<button class="tg" data-t="brzo" aria-pressed="${tags.has('brzo')}">Brzo</button>`,
