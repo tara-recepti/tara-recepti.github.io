@@ -1,13 +1,133 @@
 {
- "osvjezeno": "2026-12-13T06:55:42Z",
+ "osvjezeno": "2026-12-14T06:55:39Z",
  "izvori": {
-  "Coolinarika": 1,
-  "Recepti.com": 0,
+  "Coolinarika": 2,
+  "Recepti.com": 8,
   "Kuhaj.hr": 0,
   "Budget Bytes": 0,
   "Prijedlozi": 0
  },
  "recepti": [
+  {
+   "naslov": "Lisnate pogacice",
+   "opis": "",
+   "url": "https://www.recepti.com/kuvar/pite-i-testa/63305-lisnate-pogacice",
+   "izvor": "Recepti.com",
+   "kat": "  pite i testa",
+   "kat_izvora": "kruh",
+   "datum": "2026-12-14T06:55:39Z",
+   "dodano": "2026-12-14T06:55:39Z",
+   "vrsta": "kruh",
+   "oznake": []
+  },
+  {
+   "naslov": "Vanila mak šnite",
+   "opis": "Recept za Vanila mak šnite. Za spremanje poslastice neophodno je pripremiti belanca, so, šećer, mak, brašno, prašak za pecivo, vanil šećer, mleko, margarin.",
+   "url": "https://www.recepti.com/kuvar/torte/63297-vanila-mak-snite",
+   "izvor": "Recepti.com",
+   "kat": "  torte",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-14T06:55:39Z",
+   "dodano": "2026-12-14T06:55:39Z",
+   "vrsta": "kolaci",
+   "oznake": []
+  },
+  {
+   "naslov": "Posne čokoladne praline",
+   "opis": "Recept za Posne čokoladne praline. Za spremanje poslastice neophodno je pripremiti čokoladu, kikiriki puter.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63296-posne-cokoladne-praline",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-14T06:55:39Z",
+   "dodano": "2026-12-14T06:55:39Z",
+   "vrsta": "kolaci",
+   "oznake": [
+    "posno"
+   ]
+  },
+  {
+   "naslov": "Preliveno povrće zapečeno u rerni",
+   "opis": "Recept za Preliveno povrće zapečeno u rerni. Za spremanje ovog jela neophodno je pripremiti tikvice, šargarepu, krompir, jaja, luk, pavlaku, kačkavalj, ulje, so, biber, začin.",
+   "url": "https://www.recepti.com/kuvar/glavna-jela/63295-preliveno-povrce-zapeceno-u-rerni",
+   "izvor": "Recepti.com",
+   "kat": "  glavna jela",
+   "kat_izvora": "glavna",
+   "datum": "2026-12-14T06:55:39Z",
+   "dodano": "2026-12-14T06:55:39Z",
+   "vrsta": "glavna",
+   "oznake": []
+  },
+  {
+   "naslov": "Pržene punjene lepinjice",
+   "opis": "Recept za Pržene punjene lepinjice. Za spremanje lepinjica neophodno je pripremiti brašno, kvasac, mleko, vodu, so, šećer, kačkavalj, ulje.",
+   "url": "https://www.recepti.com/kuvar/pite-i-testa/63294-przene-punjene-lepinjice",
+   "izvor": "Recepti.com",
+   "kat": "  pite i testa",
+   "kat_izvora": "kruh",
+   "datum": "2026-12-14T06:55:39Z",
+   "dodano": "2026-12-14T06:55:39Z",
+   "vrsta": "kruh",
+   "oznake": []
+  },
+  {
+   "naslov": "Čorba sa sočivom i povrćem",
+   "opis": "Recept za Čorbu sa sočivom i povrćem. Za spremanje čorbe neophodno je pripremiti sočivo, slaninu, luk, praziluk, šargarepu, krompir, beli luk, brašno, alevu papriku, ulje, so, biber, začin.",
+   "url": "https://www.recepti.com/kuvar/topla-predjela/63293-corba-sa-socivom-i-povrcem",
+   "izvor": "Recepti.com",
+   "kat": "  topla predjela",
+   "kat_izvora": "predjela",
+   "datum": "2026-12-14T06:55:39Z",
+   "dodano": "2026-12-14T06:55:39Z",
+   "vrsta": "predjela",
+   "oznake": []
+  },
+  {
+   "naslov": "Pileća džigerica sa crnim lukom",
+   "opis": "Recept za Pileću džigericu sa crnim lukom. Za spremanje ovog jela neophodno je pripremiti pileću džigericu, mast, alevu papriku, so, biber, začin, mleko.",
+   "url": "https://www.recepti.com/kuvar/glavna-jela/63292-pileca-dzigerica-sa-crnim-lukom",
+   "izvor": "Recepti.com",
+   "kat": "  glavna jela",
+   "kat_izvora": "glavna",
+   "datum": "2026-12-14T06:55:39Z",
+   "dodano": "2026-12-14T06:55:39Z",
+   "vrsta": "glavna",
+   "oznake": []
+  },
+  {
+   "naslov": "Proja sa sirom",
+   "opis": "Recept za Proju sa sirom. Za spremanje proju neophodno je pripremiti jaja, jogurt, margarin, sir, brašno, prašak za pecivo, so, kiselu vodu.",
+   "url": "https://www.recepti.com/kuvar/pite-i-testa/63289-proja-sa-sirom",
+   "izvor": "Recepti.com",
+   "kat": "  pite i testa",
+   "kat_izvora": "kruh",
+   "datum": "2026-12-14T06:55:39Z",
+   "dodano": "2026-12-14T06:55:39Z",
+   "vrsta": "kruh",
+   "oznake": []
+  },
+  {
+   "naslov": "Crumble od jabuka",
+   "opis": ".",
+   "url": "https://www.coolinarika.com/recept/crumble-od-jabuka-2-5e7871a7-4258-4be7-9d61-11a2363ca8ba",
+   "izvor": "Coolinarika",
+   "kat": "  ",
+   "datum": "2026-12-13T21:21:07Z",
+   "dodano": "2026-12-14T06:55:39Z",
+   "vrsta": "kolaci",
+   "oznake": []
+  },
+  {
+   "naslov": "Lungić u bogatom umaku (u osso buco stilu)",
+   "opis": ".",
+   "url": "https://www.coolinarika.com/recept/lungic-u-bogatom-umaku-u-osso-buco-stilu-cbdea8af-f5a1-48a9-93bd-4f3002529d0e",
+   "izvor": "Coolinarika",
+   "kat": "  ",
+   "datum": "2026-12-13T16:22:21Z",
+   "dodano": "2026-12-14T06:55:39Z",
+   "vrsta": "predjela",
+   "oznake": []
+  },
   {
    "naslov": "Sočni svinjeći file s umakom i cheesy kremaste tortelline",
    "opis": "Odlična ugodna, bogata i zasitna kombinacija kojom ćete sigurno oduševiti ukućane ili goste!",
@@ -96,7 +216,9 @@
    "datum": "2026-12-12T06:18:29Z",
    "dodano": "2026-12-12T06:18:29Z",
    "vrsta": "kolaci",
-   "oznake": [],
+   "oznake": [
+    "brzo"
+   ],
    "cijeli": "bd943e3b269e",
    "naslov_hr": "Čoko-vanilija keksi",
    "min": 30
@@ -127,6 +249,7 @@
    "dodano": "2026-12-12T06:18:29Z",
    "vrsta": "salate",
    "oznake": [
+    "brzo",
     "posno"
    ],
    "cijeli": "56c0236596fa",
@@ -279,7 +402,9 @@
    "datum": "2026-12-11T06:27:12Z",
    "dodano": "2026-12-11T06:27:12Z",
    "vrsta": "kruh",
-   "oznake": [],
+   "oznake": [
+    "brzo"
+   ],
    "cijeli": "59b3b4387848",
    "naslov_hr": "Supita (pečena palačinka u limu)",
    "min": 25
