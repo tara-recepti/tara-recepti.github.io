@@ -19,18 +19,39 @@ a{color:inherit}
 button{font:inherit;color:inherit;cursor:pointer}
 button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
 .wrap{max-width:1240px;margin:0 auto}
-.top{--leaf:#2f6b45;background:radial-gradient(120% 140% at 85% 30%,#2f5e40 0%,#1f3f2b 55%,#173222 100%);color:#fff8ec;padding:30px max(5vw,16px) 30px;position:relative;overflow:hidden}
-.hgrid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px 40px;align-items:center}
-.brand{display:flex;align-items:center;gap:14px}
-.brand svg{flex:none;width:58px;height:58px}
-.top h1{font-size:clamp(40px,6vw,66px);line-height:1;letter-spacing:-.015em;text-wrap:balance}
-.top p{margin:12px 0 0;max-width:46ch;color:#e9dcc6;font-size:17px}
-.hbtns{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
-.login{border:2px solid rgba(255,248,236,.7);background:none;color:#fff8ec;font-weight:700;border-radius:12px;padding:8px 16px;min-height:44px}
-.login:hover{background:rgba(255,248,236,.1)}
-.mine{display:inline-flex;align-items:center;gap:8px;background:var(--sun);color:#2a1a14;text-decoration:none;font-weight:700;border-radius:12px;padding:10px 16px;min-height:44px}
-.plates{width:100%;max-width:520px;justify-self:end;filter:drop-shadow(0 18px 24px rgba(0,0,0,.28))}
-.tools{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:12px;margin-top:22px}
+.top{background:#163021;background-image:radial-gradient(90% 120% at 100% 0%,#24503a 0%,transparent 60%),radial-gradient(60% 90% at 0% 100%,#1c3a29 0%,transparent 70%);color:#fff8ec;padding:0 max(5vw,16px) 34px;position:relative}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:12px 20px;flex-wrap:wrap;padding:16px 0;border-bottom:1px solid rgba(255,248,236,.14)}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:#fff8ec}
+.brand svg{flex:none;width:40px;height:40px}
+.brand b{font:400 26px/1 "Bree Serif",Georgia,serif;letter-spacing:-.01em}
+.hbtns{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.login{border:0;background:none;color:#fff8ec;font-weight:600;border-radius:10px;padding:8px 14px;min-height:44px;opacity:.88}
+.login:hover{background:rgba(255,248,236,.1);opacity:1}
+.mine{display:inline-flex;align-items:center;gap:8px;background:var(--sun);color:#2a1a14;text-decoration:none;font-weight:700;border-radius:10px;padding:10px 16px;min-height:44px;margin-left:6px}
+.mine:hover{background:#f7c45c}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px 56px;align-items:center;padding-top:44px}
+.kick{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#f3cf86}
+.kick::before{content:"";width:22px;height:2px;background:currentColor}
+.top h1{font-size:clamp(36px,4.6vw,58px);line-height:1.04;letter-spacing:-.02em;margin-top:14px;text-wrap:balance}
+.top h1 em{font-style:normal;color:#f3cf86}
+.top .lead{margin:16px 0 0;max-width:48ch;color:#e3d8c4;font-size:18px}
+.stats{display:flex;flex-wrap:wrap;gap:8px 26px;margin:24px 0 0;padding:0;list-style:none}
+.stats li{display:flex;flex-direction:column}
+.stats b{font:400 30px/1.05 "Bree Serif",Georgia,serif;color:#fff8ec}
+.stats span{font-size:13px;color:#cbbfa9;margin-top:3px}
+.dan{background:#fbf6ec;color:#2a1a14;border-radius:20px;padding:24px 24px 22px;box-shadow:0 24px 50px -20px rgba(0,0,0,.55);position:relative;display:flex;flex-direction:column;min-height:250px}
+.dan .lbl{display:flex;justify-content:space-between;gap:10px;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#a3523c}
+.dan .lbl span{color:#7a6a5f;letter-spacing:.04em;text-transform:none;font-weight:600;font-size:13px}
+.dan h2{font-size:clamp(26px,2.6vw,32px);margin:12px 0 8px;line-height:1.1}
+.dan h2 a{text-decoration:none}
+.dan h2 a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.dan p{margin:0;color:#6d5a51;font-size:15px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.dan .dm{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:16px;align-items:center}
+.dan .tag{background:#f1e6d4}
+.dan .go{margin-left:auto;display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:10px;background:#1f3f2b;color:#fff8ec;font-weight:700;text-decoration:none}
+.dan .go:hover{background:#2c5a3d}
+.dan.prazno{visibility:hidden}
+.tools{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:12px;margin-top:34px}
 .field{display:flex;align-items:center;gap:8px;background:#fff;color:#2a1a14;border-radius:14px;padding:0 14px;min-height:52px}
 .field input,.field select{flex:1;border:0;background:none;font:16px Figtree,sans-serif;color:inherit;padding:12px 0;outline:none}
 .field svg{flex:none;opacity:.55}
@@ -103,27 +124,25 @@ dialog textarea{min-height:80px;resize:vertical}
 .st-odobreno{background:color-mix(in srgb,var(--green) 22%,transparent)}
 .st-odbijeno{background:var(--line)}
 .plist{max-height:60vh;overflow:auto}
-@media (max-width:760px){.tools{grid-template-columns:1fr}.top{padding-top:22px}.hgrid{grid-template-columns:1fr}.plates{max-width:340px;justify-self:center;margin:-6px 0 -4px}}
+@media (max-width:860px){.hgrid{grid-template-columns:1fr;padding-top:30px}.dan{min-height:0}}
+@media (max-width:760px){.tools{grid-template-columns:1fr;margin-top:26px}.nav{padding:12px 0}.brand b{font-size:23px}.brand svg{width:34px;height:34px}.hbtns{gap:2px}.login{padding:8px 10px}.mine{margin-left:4px;padding:10px 13px}.top .lead{font-size:17px}.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.stats b{font-size:24px}.stats span{font-size:12px;line-height:1.25}.kick{font-size:12px;letter-spacing:.08em}.dan{padding:20px}}
 @media (prefers-reduced-motion:reduce){.toast{transition:none}}
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap">
+ <div class="nav">
+  <a class="brand" href="./"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#fff8ec"/><circle cx="32" cy="32" r="22" fill="#f1efe9"/><path d="M22 34c0-8 20-8 20 0s-16 7-16 0 12-5 12 0" stroke="#d8402a" stroke-width="3.5" fill="none" stroke-linecap="round"/><ellipse cx="40" cy="24" rx="6" ry="3" fill="#5f9e3f" transform="rotate(-30 40 24)"/></svg><b>Tara recepti</b></a>
+  <div class="hbtns"><button class="login hide" id="login" type="button">Prijava</button><button class="login" id="predlozi" type="button">Predloži recept</button><button class="login hide" id="prijedlozi" type="button">Prijedlozi</button><a class="mine" id="mine" href="https://claude.ai/artifact/9Tjx3GnYHiQWUVzcQHy5UV" target="_blank" rel="noopener">Moji recepti ↗</a></div>
+ </div>
  <div class="hgrid">
   <div>
-   <div class="brand"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#fff8ec"/><circle cx="32" cy="32" r="22" fill="#f1efe9"/><path d="M22 34c0-8 20-8 20 0s-16 7-16 0 12-5 12 0" stroke="#d8402a" stroke-width="3.5" fill="none" stroke-linecap="round"/><ellipse cx="40" cy="24" rx="6" ry="3" fill="#5f9e3f" transform="rotate(-30 40 24)"/></svg><h1>Tara recepti</h1></div>
-   <p id="sub">Svako jutro novi recepti s omiljenih stranica, napisani na jednom mjestu i složeni po vrsti jela.</p>
-   <div class="hbtns"><button class="login hide" id="login" type="button">Prijava</button><button class="login" id="predlozi" type="button">Predloži recept</button><button class="login hide" id="prijedlozi" type="button">Prijedlozi</button><a class="mine" id="mine" href="https://claude.ai/artifact/9Tjx3GnYHiQWUVzcQHy5UV" target="_blank" rel="noopener">Moji recepti ↗</a></div>
+   <span class="kick" id="kick">Domaća kuhinja</span>
+   <h1>Svako jutro novi recepti, <em>napisani na jednom mjestu.</em></h1>
+   <p class="lead" id="sub">Biramo s omiljenih kuharskih stranica, pišemo ih iznova i slažemo po vrsti jela, da ne moraš skakati s jedne stranice na drugu.</p>
+   <ul class="stats" id="stats"></ul>
   </div>
-  <svg class="plates" viewBox="0 0 560 345" aria-hidden="true">
-<g opacity=".18" fill="#fff8ec"><circle cx="60" cy="40" r="3"/><circle cx="520" cy="300" r="3"/><circle cx="500" cy="30" r="2"/><circle cx="30" cy="280" r="2"/></g>
-<g transform="translate(410 120) scale(.78)"><g><circle r="118" fill="#fbfbf9"/><circle r="96" fill="#f1efe9"/><circle r="118" fill="none" stroke="#e2ddd2" stroke-width="2"/><g transform="translate(-200 -150)"><path d="M200 150 L290 105 A100 100 0 0 1 300 160 Z" fill="#5a2f1f"/><path d="M110 120 A100 100 0 0 1 285 95 L200 150Z" fill="#6b3a26"/><circle cx="160" cy="118" r="7" fill="#c98b4e"/><circle cx="200" cy="110" r="6" fill="#c98b4e"/><circle cx="235" cy="118" r="7" fill="#c98b4e"/><circle cx="185" cy="132" r="5" fill="#c98b4e"/></g></g></g>
-<g transform="translate(160 205) scale(.82)"><g><circle r="118" fill="#fbfbf9"/><circle r="96" fill="#f1efe9"/><circle r="118" fill="none" stroke="#e2ddd2" stroke-width="2"/><g transform="translate(-200 -150)"><g fill="#e24b35"><circle cx="175" cy="125" r="11"/><circle cx="240" cy="175" r="11"/><circle cx="225" cy="118" r="11"/></g><g fill="#fbfaf2"><rect x="188" y="168" width="16" height="14" rx="2"/><rect x="150" y="140" width="14" height="13" rx="2"/><rect x="245" y="135" width="15" height="13" rx="2"/></g><g fill="#4d9a3b"><ellipse cx="205" cy="120" rx="8" ry="4"/><ellipse cx="160" cy="160" rx="8" ry="4"/><ellipse cx="200" cy="150" rx="14" ry="7"/><ellipse cx="225" cy="150" rx="10" ry="5"/></g></g></g></g>
-<g transform="translate(330 225) scale(.9)"><g><circle r="118" fill="#fbfbf9"/><circle r="96" fill="#f1efe9"/><circle r="118" fill="none" stroke="#e2ddd2" stroke-width="2"/><g transform="translate(-200 -150)"><circle cx="200" cy="150" r="70" fill="#e98a2b"/><circle cx="200" cy="150" r="70" fill="none" stroke="#c96d17" stroke-width="4"/><path d="M176 156c-4-22 18-36 36-28s20 30 2 34-20-14-6-16" stroke="#fff3d9" stroke-width="5" fill="none" stroke-linecap="round" opacity=".9"/><g fill="#3f6b2f"><ellipse cx="166" cy="168" rx="7" ry="4" transform="rotate(40 166 168)"/><ellipse cx="178" cy="176" rx="6" ry="3.5" transform="rotate(-20 178 176)"/><ellipse cx="232" cy="178" rx="7" ry="4" transform="rotate(15 232 178)"/></g><g fill="#f6e7c8"><circle cx="210" cy="160" r="3"/><circle cx="196" cy="182" r="2.5"/><circle cx="244" cy="150" r="2.5"/></g></g></g></g>
-<g transform="translate(262 108) rotate(-30)"><rect x="-6" y="-70" width="12" height="120" rx="6" fill="#c98b4e"/><ellipse cx="0" cy="-86" rx="22" ry="30" fill="#d9a066"/><ellipse cx="0" cy="-86" rx="14" ry="20" fill="#c98b4e"/></g>
-<g transform="translate(70 120) rotate(-20)"><path d="M0 0c14-20 40-22 52-14C44 6 18 14 0 0z" fill="#5f9e3f"/><path d="M0 0C18-3 34-8 50-13" stroke="#3f6b2f" stroke-width="2" fill="none"/></g><g transform="translate(92 98) rotate(-70)"><path d="M0 0c14-20 40-22 52-14C44 6 18 14 0 0z" fill="#5f9e3f"/><path d="M0 0C18-3 34-8 50-13" stroke="#3f6b2f" stroke-width="2" fill="none"/></g><g transform="translate(500 250) rotate(150)"><path d="M0 0c14-20 40-22 52-14C44 6 18 14 0 0z" fill="#5f9e3f"/><path d="M0 0C18-3 34-8 50-13" stroke="#3f6b2f" stroke-width="2" fill="none"/></g>
-<circle cx="520" cy="110" r="22" fill="#f3b43b"/><circle cx="514" cy="104" r="7" fill="#ffd77a"/><path d="M520 88c3-8 10-10 14-8" stroke="#5f9e3f" stroke-width="4" fill="none" stroke-linecap="round"/>
-<circle cx="120" cy="60" r="17" fill="#d8402a"/><circle cx="114" cy="55" r="5" fill="#f07a62"/><circle cx="96" cy="300" r="14" fill="#d8402a"/></svg>
+  <article class="dan prazno" id="dan" aria-label="Recept dana"></article>
  </div>
  <div class="tools">
   <label class="field" for="q"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="q" type="search" placeholder="Traži, npr. tikvice ili piletina" autocomplete="off"></label>
@@ -191,7 +210,7 @@ const kljuc=u=>{let h=2166136261;for(const c of u){h^=c.codePointAt(0);h=Math.im
 // Redoslijed: preporuka, pa ocjene i komentari s izvorne stranice, pa koliko je ljudi spremilo.
 const bod=r=>(IZBOR.has(r.url)?1000:0)+(r.ocjena&&r.glasova?(r.ocjena*r.glasova+3.5*5)/(r.glasova+5):0)+.3*Math.log2(1+(r.komentara||0))+.5*Math.log2(1+(SRCA[kljuc(r.url)]||0));
 const poBodu=(a,b)=>bod(b)-bod(a)||String(b.datum).localeCompare(String(a.datum));
-window.postaviBrojace=(srca,izbor,jeUrednik)=>{if(srca)SRCA=srca;if(izbor)IZBOR=new Set(izbor);if(jeUrednik!==undefined)urednik=jeUrednik;if(R.length)render()};
+window.postaviBrojace=(srca,izbor,jeUrednik)=>{if(srca)SRCA=srca;if(izbor)IZBOR=new Set(izbor);if(jeUrednik!==undefined)urednik=jeUrednik;if(R.length){render();receptDana()}};
 try{fav=new Map(JSON.parse(localStorage.getItem('novi-recepti-spremljeno')||'[]'))}catch(e){}
 const saveFav=()=>{try{localStorage.setItem('novi-recepti-spremljeno',JSON.stringify([...fav]))}catch(e){}window.oblak?.spremi([...fav.values()])};
 // Prijava (firebase.js) poziva ovo kad stignu spremljeni s drugih uređaja.
@@ -240,6 +259,23 @@ const savedView=()=>{
  if(!list.length)return `<div class="empty">Još nema spremljenih recepata. Klikni srce na receptu koji ti se sviđa.</div>`;
  return `<div class="saved"><h2>Spremljeno</h2>${window.oblak?.korisnik?`<p>Prijavljena si kao <b>${esc(window.oblak.korisnik)}</b>, pa su spremljeni recepti isti na svim tvojim uređajima.</p>`:window.oblak?'<p>Spremljeni su zasad samo na ovom uređaju. <button class="btn lt" id="login2">Prijavi se</button> da budu na svim uređajima.</p>':''}<p>Recept prebaciš u svoju zbirku ovako: klikni „Dodaj u Moji recepti”, link se kopira i otvori se tvoja zbirka. Tamo ga zalijepi u polje „Zalijepi link recepta” i klikni „Dodaj recept”.</p>
  ${list.map(r=>`<div class="row"><a class="t" href="${esc(link(r))}"${tab(r)}>${esc(r.naslov)}</a><span class="tag">${esc(r.izvor)}</span><button class="btn" data-add="${esc(r.url)}">Dodaj u Moji recepti</button><button class="btn lt" data-f="${esc(r.url)}">Makni</button></div>`).join('')}</div>`;
+};
+// Recept dana: Tarina preporuka među novima, inače najbolji od najnovije napisanih.
+const dan0=r=>{const d=new Date(r.dodano||r.datum);d.setHours(0,0,0,0);return d.getTime()||0};
+const receptDana=()=>{
+ const c=R.filter(r=>r.cijeli);if(!c.length)return;
+ const r=[...c].sort((a,b)=>(IZBOR.has(b.url)&&nov(b))-(IZBOR.has(a.url)&&nov(a))||dan0(b)-dan0(a)||bod(b)-bod(a))[0];
+ const o=r.oznake||[];
+ $('dan').innerHTML=`<div class="lbl">${IZBOR.has(r.url)?'Tarina preporuka':'Recept dana'}<span>${esc(KRATKO[r.vrsta]||'')}${KRATKO[r.vrsta]?' · ':''}${esc(r.izvor)}</span></div>
+ <h2><a href="${esc(link(r))}">${esc(naziv(r))}</a></h2>${r.opis?`<p>${esc(r.opis)}</p>`:''}
+ <div class="dm">${r.min?`<span class="tag">⏱ ${esc(r.min)} min</span>`:''}${o.includes('brzo')?'<span class="tag">Brzo</span>':''}${o.includes('posno')?'<span class="tag">Posno</span>':''}<a class="go" href="${esc(link(r))}">Pogledaj recept →</a></div>`;
+ $('dan').classList.remove('prazno');
+ const id=r.cijeli;fetch(`data/r/${encodeURIComponent(id)}.json`).then(x=>x.json()).then(d=>{
+  if(r.cijeli!==id||!d)return;const h=$('dan').querySelector('h2');if(!h)return;
+  const m=$('dan').querySelector('.dm');
+  if(d.porcije)m.insertAdjacentHTML('afterbegin',`<span class="tag">${esc(d.porcije)} ${plural(+d.porcije||0,'porcija','porcije','porcija')}</span>`);
+  if(d.uvod){$('dan').querySelector('p')?.remove();h.insertAdjacentHTML('afterend',`<p>${esc(d.uvod)}</p>`)}
+ }).catch(()=>{});
 };
 const render=()=>{
  chips();
@@ -303,7 +339,10 @@ fetch('data/recepti.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
  const o=new Date(d.osvjezeno);
  const danas=R.filter(r=>kada(r.dodano)==='danas').length;
  $('info').textContent=`${R.length} ${plural(R.length,'recept','recepta','recepata')} iz zadnjih tjedana`+(danas?`, ${danas} ${plural(danas,'novi','nova','novih')} jutros`:'')+(isNaN(o)?'':`. Osvježeno ${o.toLocaleString('hr-HR',{weekday:'long',day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})}.`);
- render();
+ const tj=R.filter(nov).length,ci=R.filter(r=>r.cijeli).length;
+ $('stats').innerHTML=[[R.length,plural(R.length,'recept','recepta','recepata')],[tj,'novih ovaj tjedan'],[ci,'napisano ovdje'],[izv.length,plural(izv.length,'kuharska stranica','kuharske stranice','kuharskih stranica')]].map(([n,t])=>`<li><b>${n}</b><span>${t}</span></li>`).join('');
+ const dt=new Date().toLocaleDateString('hr-HR',{weekday:'long',day:'numeric',month:'long'});$('kick').textContent=danas?`${dt} · ${danas} ${plural(danas,'novi recept','nova recepta','novih recepata')}`:dt;
+ render();receptDana();
 }).catch(()=>{$('info').textContent='Recepti se trenutno ne mogu učitati. Pokušaj osvježiti stranicu.'});
 }
 </script>
