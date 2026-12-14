@@ -18,7 +18,10 @@
    "datum": "2026-12-14T06:55:39Z",
    "dodano": "2026-12-14T06:55:39Z",
    "vrsta": "kruh",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "352598f63523",
+   "naslov_hr": "Lisnate pogačice sa sezamom i chiom",
+   "min": 130
   },
   {
    "naslov": "Vanila mak šnite",
@@ -30,7 +33,10 @@
    "datum": "2026-12-14T06:55:39Z",
    "dodano": "2026-12-14T06:55:39Z",
    "vrsta": "kolaci",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "aa2f44edd785",
+   "naslov_hr": "Vanilija-mak šnite",
+   "min": 90
   },
   {
    "naslov": "Posne čokoladne praline",
@@ -44,7 +50,10 @@
    "vrsta": "kolaci",
    "oznake": [
     "posno"
-   ]
+   ],
+   "cijeli": "d45ada05d5b4",
+   "naslov_hr": "Posne čokoladne praline s maslacem od kikirikija",
+   "min": 240
   },
   {
    "naslov": "Preliveno povrće zapečeno u rerni",
@@ -56,7 +65,10 @@
    "datum": "2026-12-14T06:55:39Z",
    "dodano": "2026-12-14T06:55:39Z",
    "vrsta": "glavna",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "048b74929a89",
+   "naslov_hr": "Zapečeno povrće preliveno jajima i vrhnjem",
+   "min": 70
   },
   {
    "naslov": "Pržene punjene lepinjice",
@@ -68,7 +80,10 @@
    "datum": "2026-12-14T06:55:39Z",
    "dodano": "2026-12-14T06:55:39Z",
    "vrsta": "kruh",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "0c57bbfbc8af",
+   "naslov_hr": "Pržene lepinjice punjene sirom",
+   "min": 90
   },
   {
    "naslov": "Čorba sa sočivom i povrćem",
@@ -80,7 +95,10 @@
    "datum": "2026-12-14T06:55:39Z",
    "dodano": "2026-12-14T06:55:39Z",
    "vrsta": "predjela",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "7fd8826dc0f2",
+   "naslov_hr": "Čorba od leće sa slaninom i povrćem",
+   "min": 70
   },
   {
    "naslov": "Pileća džigerica sa crnim lukom",
@@ -92,7 +110,10 @@
    "datum": "2026-12-14T06:55:39Z",
    "dodano": "2026-12-14T06:55:39Z",
    "vrsta": "glavna",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "b2e8dd54ef56",
+   "naslov_hr": "Pileća jetrica s lukom",
+   "min": 40
   },
   {
    "naslov": "Proja sa sirom",
@@ -104,7 +125,10 @@
    "datum": "2026-12-14T06:55:39Z",
    "dodano": "2026-12-14T06:55:39Z",
    "vrsta": "kruh",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "88986bb41c48",
+   "naslov_hr": "Proja sa sirom",
+   "min": 40
   },
   {
    "naslov": "Crumble od jabuka",
@@ -115,7 +139,10 @@
    "datum": "2026-12-13T21:21:07Z",
    "dodano": "2026-12-14T06:55:39Z",
    "vrsta": "kolaci",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "b92e00684f54",
+   "naslov_hr": "Crumble od jabuka u zdjelicama",
+   "min": 40
   },
   {
    "naslov": "Lungić u bogatom umaku (u osso buco stilu)",
@@ -126,7 +153,10 @@
    "datum": "2026-12-13T16:22:21Z",
    "dodano": "2026-12-14T06:55:39Z",
    "vrsta": "predjela",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "193f0d4e1af5",
+   "naslov_hr": "Lungić u bogatom umaku (na način osso buca)",
+   "min": 75
   },
   {
    "naslov": "Sočni svinjeći file s umakom i cheesy kremaste tortelline",
