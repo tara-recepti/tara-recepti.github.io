@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Recept · Tara recepti</title>
+<meta name="description" content="Recept s Tara recepti: sastojci i koraci na jednom mjestu.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><circle cx='32' cy='32' r='30' fill='%23d8402a'/><circle cx='32' cy='32' r='18' fill='%23fff'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
@@ -69,6 +70,7 @@ const id=(new URLSearchParams(location.search).get('r')||'').replace(/[^a-f0-9]/
 const nema=()=>{$('out').innerHTML='<p class="empty">Ovaj recept više nije na stranici. <a href="./">Pogledaj nove recepte</a>.</p>'};
 if(!id)nema();else fetch(`data/r/${id}.json`,{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(r=>{
  document.title=`${r.naslov} · Tara recepti`;
+ if(r.uvod)document.querySelector('meta[name=description]')?.setAttribute('content',r.uvod);
  $('out').innerHTML=`<section class="hero wrap">${crtez(r.crtez)}<div><span class="kat">${esc(VRSTE[r.vrsta]||'Recept')}</span><h1>${esc(r.naslov)}</h1>${r.uvod?`<p class="uvod">${esc(r.uvod)}</p>`:''}
  <div class="facts"><div><b>${r.min?esc(r.min)+' min':'–'}</b><small>ukupno</small></div><div><b>${esc(r.porcije||'–')}</b><small>porcija</small></div><div><b>${esc(r.tezina||'–')}</b><small>težina</small></div></div></div></section>
  <main class="wrap"><div class="cols"><div><h2>Sastojci</h2><ul class="ing">${(r.sastojci||[]).map((s,i)=>`<li><label><input type="checkbox" id="s${i}"><span>${esc(s)}</span></label></li>`).join('')}</ul></div>
