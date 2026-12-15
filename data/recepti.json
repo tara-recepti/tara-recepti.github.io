@@ -1,13 +1,141 @@
 {
- "osvjezeno": "2026-12-14T06:55:39Z",
+ "osvjezeno": "2026-12-15T06:28:36Z",
  "izvori": {
-  "Coolinarika": 2,
-  "Recepti.com": 8,
+  "Coolinarika": 0,
+  "Recepti.com": 9,
   "Kuhaj.hr": 0,
-  "Budget Bytes": 0,
+  "Budget Bytes": 1,
   "Prijedlozi": 0
  },
  "recepti": [
+  {
+   "naslov": "Pogača sa jogurtom",
+   "opis": "Recept za Pogaču sa jogurtom. Za spremanje pogače neophodno je pripremiti brašno, jogurt, ulje, prašak za pecivo, so, šećer.",
+   "url": "https://www.recepti.com/kuvar/pite-i-testa/63307-pogaca-sa-jogurtom",
+   "izvor": "Recepti.com",
+   "kat": "  pite i testa",
+   "kat_izvora": "kruh",
+   "datum": "2026-12-15T06:28:36Z",
+   "dodano": "2026-12-15T06:28:36Z",
+   "vrsta": "kruh",
+   "oznake": []
+  },
+  {
+   "naslov": "Potkovice",
+   "opis": "Recept za Potkovice. Za spremanje poslastice neophodno je pripremiti margarin, šećer, vanil šećer, kokos, jaja.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63306-potkovice",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-15T06:28:36Z",
+   "dodano": "2026-12-15T06:28:36Z",
+   "vrsta": "kolaci",
+   "oznake": []
+  },
+  {
+   "naslov": "Slane bombice-posno",
+   "opis": "Recept za Slane bombice-posno. Za spremanje bombica neophodno je pripremiti lisnato testo, tunjevinu, papriku, susam, vodu.",
+   "url": "https://www.recepti.com/kuvar/pite-i-testa/63304-slane-bombice-posno",
+   "izvor": "Recepti.com",
+   "kat": "  pite i testa",
+   "kat_izvora": "kruh",
+   "datum": "2026-12-15T06:28:36Z",
+   "dodano": "2026-12-15T06:28:36Z",
+   "vrsta": "kruh",
+   "oznake": [
+    "posno"
+   ]
+  },
+  {
+   "naslov": "Posni krompir na 3 načina",
+   "opis": "Recept za Posni krompir na 3 načina. Za spremanje ovog jela neophodno je pripremiti krompir, začin, griz, ulje, so, griz, biber.",
+   "url": "https://www.recepti.com/kuvar/glavna-jela/63303-posni-krompir-na-3-nacina",
+   "izvor": "Recepti.com",
+   "kat": "  glavna jela",
+   "kat_izvora": "glavna",
+   "datum": "2026-12-15T06:28:36Z",
+   "dodano": "2026-12-15T06:28:36Z",
+   "vrsta": "glavna",
+   "oznake": [
+    "posno"
+   ]
+  },
+  {
+   "naslov": "Brzi kremasti kolač bez pečenja",
+   "opis": "Recept za Brzi kremasti kolač bez pečenja. Za spremanje poslastice neophodno je pripremiti plazmu, keks, maragrin, mleko, vanil šećer, šlag, sir.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63302-brzi-kremasti-kolac-bez-pecenja",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-15T06:28:36Z",
+   "dodano": "2026-12-15T06:28:36Z",
+   "vrsta": "kolaci",
+   "oznake": [
+    "brzo"
+   ]
+  },
+  {
+   "naslov": "Čokoladni trouglovi sa ekspandiranim pirinčom",
+   "opis": "Recept za Čokoladne trouglove sa ekspandiranim pirinčom. Za spremanje poslastice neophodno je pripremiti čokoladu, margarin, pirinač, vanil šećer, rum.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63301-cokoladni-trouglovi-sa-ekspandiranim-pirincom",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-15T06:28:36Z",
+   "dodano": "2026-12-15T06:28:36Z",
+   "vrsta": "kolaci",
+   "oznake": []
+  },
+  {
+   "naslov": "Domaće kiflice",
+   "opis": "Recept za Domaće kiflice. Za spremanje peciva neophodno je pripremiti brašno, mleko, kvasac, šećer, so.",
+   "url": "https://www.recepti.com/kuvar/pite-i-testa/63300-domace-kiflice",
+   "izvor": "Recepti.com",
+   "kat": "  pite i testa",
+   "kat_izvora": "kruh",
+   "datum": "2026-12-15T06:28:36Z",
+   "dodano": "2026-12-15T06:28:36Z",
+   "vrsta": "kruh",
+   "oznake": []
+  },
+  {
+   "naslov": "Slavski kolač",
+   "opis": "Recept za Slavski kolač. Za spremanje peciva neophodno je pripremiti brašno, so, kvasac, vodu.",
+   "url": "https://www.recepti.com/kuvar/pite-i-testa/63299-slavski-kolac",
+   "izvor": "Recepti.com",
+   "kat": "  pite i testa",
+   "kat_izvora": "kruh",
+   "datum": "2026-12-15T06:28:36Z",
+   "dodano": "2026-12-15T06:28:36Z",
+   "vrsta": "kruh",
+   "oznake": []
+  },
+  {
+   "naslov": "Posno varivo sa pečurkama i povrćem",
+   "opis": "Recept za Posno varivo sa pečurkama i povrćem. Za spremanje ovog jela neophodno je pripremiti luk, praziluk, šampinjone, beli luk, ulje, krompir, papriku, dunje, biber, so, šargarepu.",
+   "url": "https://www.recepti.com/kuvar/glavna-jela/63298-posno-varivo-sa-pecurkama-i-povrcem",
+   "izvor": "Recepti.com",
+   "kat": "  glavna jela",
+   "kat_izvora": "glavna",
+   "datum": "2026-12-15T06:28:36Z",
+   "dodano": "2026-12-15T06:28:36Z",
+   "vrsta": "juhe",
+   "oznake": [
+    "posno"
+   ]
+  },
+  {
+   "komentara": 1,
+   "naslov": "Bacon-Wrapped Air Fryer Pork Tenderloin",
+   "url": "https://www.budgetbytes.com/bacon-wrapped-air-fryer-pork-tenderloin/",
+   "izvor": "Budget Bytes",
+   "opis": "This Bacon-Wrapped Air Fryer Pork Tenderloin is juicy, smoky, and budget-friendly. An easy main dish for weeknight dinners or holiday gatherings.",
+   "kat": "Air Fryer Recipes Budget Friendly Meal Prep Ideas Christmas Recipes Dairy Free Recipes Easter Recipes Egg Free Recipes Gluten free Recipes Holiday Recipes Main Dish Recipes Meat Recipes Pork Meal Prep",
+   "datum": "2026-12-14T14:30:00Z",
+   "dodano": "2026-12-15T06:28:36Z",
+   "vrsta": "glavna",
+   "oznake": []
+  },
   {
    "naslov": "Lisnate pogacice",
    "opis": "",
