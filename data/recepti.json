@@ -19,7 +19,10 @@
    "dodano": "2026-12-16T05:29:41Z",
    "vrsta": "kruh",
    "oznake": [],
-   "naslov_hr": "Domaće taljatele"
+   "naslov_hr": "Domaće taljatele",
+   "cijeli": "d7b201b3272c",
+   "opis_hr": "Jaja, brašno i sol. Ništa više ne treba za domaću tjesteninu koja se reže nožem i kuha za par minuta.",
+   "min": 90
   },
   {
    "naslov": "Cimet rolnice",
@@ -45,7 +48,10 @@
    "dodano": "2026-12-16T05:29:41Z",
    "vrsta": "kruh",
    "oznake": [],
-   "naslov_hr": "Tijanin savršen kruh"
+   "naslov_hr": "Domaći kruh iz lonca s poklopcem",
+   "cijeli": "f1caf9a9300e",
+   "opis_hr": "Tijesto se mijesi navečer i polako diže u hladnjaku preko noći, a ujutro se peče u loncu s poklopcem. Kora ispadne hrskava, a sredina mekana.",
+   "min": 100
   },
   {
    "naslov": "Lisnate ružice sa džemom",
@@ -58,7 +64,10 @@
    "dodano": "2026-12-16T05:29:41Z",
    "vrsta": "kruh",
    "oznake": [],
-   "naslov_hr": "Lisnate ružice s džemom"
+   "naslov_hr": "Lisnate ružice s pekmezom",
+   "cijeli": "56ba923132f1",
+   "opis_hr": "Dizano tijesto preklopljeno s margarinom, namazano pekmezom, smotano i prerezano po dužini, pa pečeno u kalupima za muffine da se otvori kao ruža.",
+   "min": 90
   },
   {
    "naslov": "Vafli sa bundevom",
@@ -71,7 +80,10 @@
    "dodano": "2026-12-16T05:29:41Z",
    "vrsta": "kolaci",
    "oznake": [],
-   "naslov_hr": "Vafli s bundevom"
+   "naslov_hr": "Vafli s bundevom",
+   "cijeli": "294c38c92881",
+   "opis_hr": "Mekani vafli s pečenom bundevom i cimetom, gotovi za pola sata.",
+   "min": 30
   },
   {
    "naslov": "Krem potaž od šargarepe i celera sa *krutonima* od sira",
@@ -84,7 +96,10 @@
    "dodano": "2026-12-16T05:29:41Z",
    "vrsta": "juhe",
    "oznake": [],
-   "naslov_hr": "Krem potaž od mrkve i celera s krutonima od sira"
+   "naslov_hr": "Krem juha od mrkve i celera s hrskavim sirom",
+   "cijeli": "6aa4e45baeac",
+   "opis_hr": "Gusta, glatka juha od mrkve, celera i krumpira, a na vrh ide šaka hrskavog sušenog sira.",
+   "min": 40
   },
   {
    "naslov": "Pogača sa jogurtom",
@@ -97,7 +112,10 @@
    "dodano": "2026-12-15T06:28:36Z",
    "vrsta": "kruh",
    "oznake": [],
-   "naslov_hr": "Pogača s jogurtom"
+   "naslov_hr": "Pogača s jogurtom",
+   "cijeli": "001f7f4afb21",
+   "opis_hr": "Brza pogača bez kvasca: jogurt, ulje i prašak za pecivo, i za sat vremena je na stolu.",
+   "min": 60
   },
   {
    "naslov": "Potkovice",
@@ -110,7 +128,10 @@
    "dodano": "2026-12-15T06:28:36Z",
    "vrsta": "kolaci",
    "oznake": [],
-   "naslov_hr": "Potkovice"
+   "naslov_hr": "Kokos potkovice",
+   "cijeli": "7ec65ac08140",
+   "opis_hr": "Prhki kolačići od margarina i kokosovog brašna, oblikovani u potkovice i uvaljani u šećer u prahu. Najbolji su sutradan, kad omekšaju.",
+   "min": 60
   },
   {
    "naslov": "Slane bombice-posno",
@@ -125,7 +146,10 @@
    "oznake": [
     "posno"
    ],
-   "naslov_hr": "Slane bombice-posno"
+   "naslov_hr": "Posne slane bombice s tunjevinom",
+   "cijeli": "3966a107a707",
+   "opis_hr": "Kuglice od lisnatog tijesta punjene dimljenom tunjevinom, paprikom i maslinom s bademom, uvaljane u sezam.",
+   "min": 30
   },
   {
    "naslov": "Posni krompir na 3 načina",
@@ -140,7 +164,10 @@
    "oznake": [
     "posno"
    ],
-   "naslov_hr": "Posni krumpir na 3 načina"
+   "naslov_hr": "Posni krumpir na 3 načina",
+   "cijeli": "2c55cebdb69f",
+   "opis_hr": "Tri jednostavna posna krumpira iz pećnice: hrskavi s paprikom, uvaljani u griz i pečeni kolutovi s korom.",
+   "min": 60
   },
   {
    "naslov": "Brzi kremasti kolač bez pečenja",
@@ -155,7 +182,10 @@
    "oznake": [
     "brzo"
    ],
-   "naslov_hr": "Brzi kremasti kolač bez pečenja"
+   "naslov_hr": "Brzi kremasti kolač bez pečenja",
+   "cijeli": "7f9e011a4c1c",
+   "opis_hr": "Podloga od mljevenih keksa i krema od mascarponea s namazom od karamel keksa (Biscoff). Bez pećnice, samo se ohladi.",
+   "min": 45
   },
   {
    "naslov": "Čokoladni trouglovi sa ekspandiranim pirinčom",
@@ -168,7 +198,10 @@
    "dodano": "2026-12-15T06:28:36Z",
    "vrsta": "kolaci",
    "oznake": [],
-   "naslov_hr": "Čokoladni trokuti s napuhanom rižom"
+   "naslov_hr": "Čokoladni trokuti s napuhanom rižom",
+   "cijeli": "5821c6235909",
+   "opis_hr": "Otopljena čokolada i napuhana riža, stisnuto u kalup i izrezano. Gotovo za četvrt sata, bez pečenja.",
+   "min": 15
   },
   {
    "naslov": "Domaće kiflice",
@@ -181,7 +214,10 @@
    "dodano": "2026-12-15T06:28:36Z",
    "vrsta": "kruh",
    "oznake": [],
-   "naslov_hr": "Domaće kiflice"
+   "naslov_hr": "Domaće kiflice",
+   "cijeli": "d35db6050570",
+   "opis_hr": "Mekane dizane kiflice od samo pet sastojaka, koje možeš puniti čime želiš.",
+   "min": 100
   },
   {
    "naslov": "Slavski kolač",
@@ -194,7 +230,10 @@
    "dodano": "2026-12-15T06:28:36Z",
    "vrsta": "kruh",
    "oznake": [],
-   "naslov_hr": "Slavski kolač"
+   "naslov_hr": "Slavski kolač",
+   "cijeli": "39ca93c30fd0",
+   "opis_hr": "Svečani okrugli kruh s pletenicom po rubu i ukrasima od tijesta: grozdom, golubicom, križem.",
+   "min": 150
   },
   {
    "naslov": "Posno varivo sa pečurkama i povrćem",
@@ -209,7 +248,10 @@
    "oznake": [
     "posno"
    ],
-   "naslov_hr": "Posno varivo s gljivama i povrćem"
+   "naslov_hr": "Posno varivo s gljivama i dunjom",
+   "cijeli": "5606825d2c5a",
+   "opis_hr": "Šampinjoni, krumpir i paprika s neobičnim dodatkom: kockicama dunje, koje varivu daju blagu kiselkasto-slatku notu.",
+   "min": 60
   },
   {
    "komentara": 1,
@@ -221,7 +263,11 @@
    "datum": "2026-12-14T14:30:00Z",
    "dodano": "2026-12-15T06:28:36Z",
    "vrsta": "glavna",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "5e1103807291",
+   "naslov_hr": "Svinjski file u slanini iz air fryera",
+   "opis_hr": "Svinjski file premazan senfom i začinima, omotan slaninom i pečen u air fryeru 20 minuta. Slanina postane hrskava, a meso ostane sočno.",
+   "min": 30
   },
   {
    "naslov": "Lisnate pogacice",

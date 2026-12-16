@@ -1,0 +1,29 @@
+{
+ "id": "5e1103807291",
+ "naslov": "Svinjski file u slanini iz air fryera",
+ "uvod": "Svinjski file premazan senfom i začinima, omotan slaninom i pečen u air fryeru 20 minuta. Slanina postane hrskava, a meso ostane sočno.",
+ "porcije": 4,
+ "min": 30,
+ "tezina": "Lako",
+ "sastojci": [
+  "1 svinjski file (oko 450 g)",
+  "1/2 žličice češnjaka u prahu",
+  "1/4 žličice sušenog timijana",
+  "1/2 žlice svijetlog smeđeg šećera",
+  "1 žlica Dijon senfa",
+  "8 ploški slanine"
+ ],
+ "koraci": [
+  "Zagrij air fryer na 190 °C oko 4 minute.",
+  "File osuši papirnatim ručnikom i premaži Dijon senfom.",
+  "Pomiješaj češnjak u prahu, timijan i smeđi šećer pa utrljaj u meso.",
+  "Omotaj file slaninom ukoso, tako da se ploške preklapaju oko 1 cm.",
+  "Peci na 190 °C ukupno 20 minuta, a na pola vremena, nakon 10 minuta, okreni ga.",
+  "Meso je gotovo kad toplomjer u sredini pokaže 63 °C. Za hrskaviju slaninu pojačaj na 200 °C još minutu.",
+  "Ostavi 5 do 10 minuta da odmori pa nareži."
+ ],
+ "crtez": "chicken",
+ "izvor": "Budget Bytes",
+ "url": "https://www.budgetbytes.com/bacon-wrapped-air-fryer-pork-tenderloin/",
+ "vrsta": "glavna"
+}
