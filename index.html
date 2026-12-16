@@ -191,6 +191,8 @@ const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const norm=s=>String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/đ/g,'d');
 const safe=u=>/^https:\/\//i.test(u||'')?u:'#';
 const naziv=r=>r.naslov_hr||r.naslov;
+// Opis: naš uvod za napisane recepte; izvorni opis samo ako nije na srpskom.
+const opis=r=>r.opis_hr||(r.izvor==='Recepti.com'?'':r.opis||'');
 const link=r=>r.cijeli?`recept.html?r=${encodeURIComponent(r.cijeli)}`:safe(r.url);
 const tab=r=>r.cijeli?'':' target="_blank" rel="noopener"';
 const heart='<svg viewBox="0 0 24 24"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg>';
@@ -243,7 +245,7 @@ const zvijezda=r=>urednik?`<button class="star" data-izbor="${esc(r.url)}" aria-
 const card=(r,ost=[])=>`<article class="card">${ost.length?`<div class="grp">${esc(ime([r,...ost]))} · ${ost.length+1} ${plural(ost.length+1,'recept','recepta','recepata')}</div>`:''}<div class="src"><span class="dot" style="background:${BOJE[r.izvor]||'#999'}"></span>${esc(r.izvor)}</div>
  <button class="fav" data-f="${esc(r.url)}" aria-pressed="${fav.has(r.url)}" aria-label="${fav.has(r.url)?'Makni iz spremljenih':'Spremi'}">${heart}</button>
  <h3><a href="${esc(link(r))}"${tab(r)}>${esc(naziv(r))}${r.cijeli?'':' ↗'}</a></h3>
- ${r.opis?`<p>${esc(r.opis)}</p>`:''}
+ ${opis(r)?`<p>${esc(opis(r))}</p>`:''}
  <div class="meta">${(r.oznake||[]).includes('brzo')?'<span class="tag brzo">Brzo</span>':''}${(r.oznake||[]).includes('posno')?'<span class="tag posno">Posno</span>':''}${r.min?`<span class="tag">⏱ ${esc(r.min)} min</span>`:''}<span class="when">${kada(r.datum)}</span></div>
  ${IZBOR.has(r.url)||stat(r)||urednik?`<div class="meta">${IZBOR.has(r.url)&&!urednik?'<span class="pick">★ Preporuka</span>':''}${zvijezda(r)}<span class="stat">${stat(r)}</span></div>`:''}
  ${ost.length?`<details class="alts"><summary>Još ${ost.length} ${plural(ost.length,'recept','recepta','recepata')} za isto jelo</summary><ol start="2">${ost.map(o=>`<li><a href="${esc(link(o))}"${tab(o)}>${esc(naziv(o))}</a> <span>· ${esc(o.izvor)}${stat(o)?' · '+stat(o):''}</span> ${zvijezda(o)}</li>`).join('')}</ol></details>`:''}</article>`;
@@ -274,7 +276,7 @@ const receptDana=()=>{
  const r=[...c].sort((a,b)=>(IZBOR.has(b.url)&&nov(b))-(IZBOR.has(a.url)&&nov(a))||dan0(b)-dan0(a)||bod(b)-bod(a))[0];
  const o=r.oznake||[];
  $('dan').innerHTML=`<div class="lbl">${IZBOR.has(r.url)?'Tarina preporuka':'Recept dana'}<span>${esc(KRATKO[r.vrsta]||'')}${KRATKO[r.vrsta]?' · ':''}${esc(r.izvor)}</span></div>
- <h2><a href="${esc(link(r))}">${esc(naziv(r))}</a></h2>${r.opis?`<p>${esc(r.opis)}</p>`:''}
+ <h2><a href="${esc(link(r))}">${esc(naziv(r))}</a></h2>${opis(r)?`<p>${esc(opis(r))}</p>`:''}
  <div class="dm">${r.min?`<span class="tag">⏱ ${esc(r.min)} min</span>`:''}${o.includes('brzo')?'<span class="tag">Brzo</span>':''}${o.includes('posno')?'<span class="tag">Posno</span>':''}<a class="go" href="${esc(link(r))}">Pogledaj recept →</a></div>`;
  $('dan').classList.remove('prazno');
  const id=r.cijeli;fetch(`data/r/${encodeURIComponent(id)}.json`).then(x=>x.json()).then(d=>{

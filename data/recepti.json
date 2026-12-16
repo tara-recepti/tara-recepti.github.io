@@ -18,7 +18,8 @@
    "datum": "2026-12-16T05:29:41Z",
    "dodano": "2026-12-16T05:29:41Z",
    "vrsta": "kruh",
-   "oznake": []
+   "oznake": [],
+   "naslov_hr": "Domaće taljatele"
   },
   {
    "naslov": "Cimet rolnice",
@@ -30,7 +31,8 @@
    "datum": "2026-12-16T05:29:41Z",
    "dodano": "2026-12-16T05:29:41Z",
    "vrsta": "kolaci",
-   "oznake": []
+   "oznake": [],
+   "naslov_hr": "Cimet rolice"
   },
   {
    "naslov": "Tijanin savršen hleb",
@@ -42,7 +44,8 @@
    "datum": "2026-12-16T05:29:41Z",
    "dodano": "2026-12-16T05:29:41Z",
    "vrsta": "kruh",
-   "oznake": []
+   "oznake": [],
+   "naslov_hr": "Tijanin savršen kruh"
   },
   {
    "naslov": "Lisnate ružice sa džemom",
@@ -54,7 +57,8 @@
    "datum": "2026-12-16T05:29:41Z",
    "dodano": "2026-12-16T05:29:41Z",
    "vrsta": "kruh",
-   "oznake": []
+   "oznake": [],
+   "naslov_hr": "Lisnate ružice s džemom"
   },
   {
    "naslov": "Vafli sa bundevom",
@@ -66,7 +70,8 @@
    "datum": "2026-12-16T05:29:41Z",
    "dodano": "2026-12-16T05:29:41Z",
    "vrsta": "kolaci",
-   "oznake": []
+   "oznake": [],
+   "naslov_hr": "Vafli s bundevom"
   },
   {
    "naslov": "Krem potaž od šargarepe i celera sa *krutonima* od sira",
@@ -78,7 +83,8 @@
    "datum": "2026-12-16T05:29:41Z",
    "dodano": "2026-12-16T05:29:41Z",
    "vrsta": "juhe",
-   "oznake": []
+   "oznake": [],
+   "naslov_hr": "Krem potaž od mrkve i celera s krutonima od sira"
   },
   {
    "naslov": "Pogača sa jogurtom",
@@ -90,7 +96,8 @@
    "datum": "2026-12-15T06:28:36Z",
    "dodano": "2026-12-15T06:28:36Z",
    "vrsta": "kruh",
-   "oznake": []
+   "oznake": [],
+   "naslov_hr": "Pogača s jogurtom"
   },
   {
    "naslov": "Potkovice",
@@ -102,7 +109,8 @@
    "datum": "2026-12-15T06:28:36Z",
    "dodano": "2026-12-15T06:28:36Z",
    "vrsta": "kolaci",
-   "oznake": []
+   "oznake": [],
+   "naslov_hr": "Potkovice"
   },
   {
    "naslov": "Slane bombice-posno",
@@ -116,7 +124,8 @@
    "vrsta": "kruh",
    "oznake": [
     "posno"
-   ]
+   ],
+   "naslov_hr": "Slane bombice-posno"
   },
   {
    "naslov": "Posni krompir na 3 načina",
@@ -130,7 +139,8 @@
    "vrsta": "glavna",
    "oznake": [
     "posno"
-   ]
+   ],
+   "naslov_hr": "Posni krumpir na 3 načina"
   },
   {
    "naslov": "Brzi kremasti kolač bez pečenja",
@@ -144,7 +154,8 @@
    "vrsta": "kolaci",
    "oznake": [
     "brzo"
-   ]
+   ],
+   "naslov_hr": "Brzi kremasti kolač bez pečenja"
   },
   {
    "naslov": "Čokoladni trouglovi sa ekspandiranim pirinčom",
@@ -156,7 +167,8 @@
    "datum": "2026-12-15T06:28:36Z",
    "dodano": "2026-12-15T06:28:36Z",
    "vrsta": "kolaci",
-   "oznake": []
+   "oznake": [],
+   "naslov_hr": "Čokoladni trokuti s napuhanom rižom"
   },
   {
    "naslov": "Domaće kiflice",
@@ -168,7 +180,8 @@
    "datum": "2026-12-15T06:28:36Z",
    "dodano": "2026-12-15T06:28:36Z",
    "vrsta": "kruh",
-   "oznake": []
+   "oznake": [],
+   "naslov_hr": "Domaće kiflice"
   },
   {
    "naslov": "Slavski kolač",
@@ -180,7 +193,8 @@
    "datum": "2026-12-15T06:28:36Z",
    "dodano": "2026-12-15T06:28:36Z",
    "vrsta": "kruh",
-   "oznake": []
+   "oznake": [],
+   "naslov_hr": "Slavski kolač"
   },
   {
    "naslov": "Posno varivo sa pečurkama i povrćem",
@@ -194,7 +208,8 @@
    "vrsta": "juhe",
    "oznake": [
     "posno"
-   ]
+   ],
+   "naslov_hr": "Posno varivo s gljivama i povrćem"
   },
   {
    "komentara": 1,
@@ -221,7 +236,8 @@
    "oznake": [],
    "cijeli": "352598f63523",
    "naslov_hr": "Lisnate pogačice sa sezamom i chiom",
-   "min": 130
+   "min": 130,
+   "opis_hr": "Dizano tijesto tri puta premazano margarinom i preklopljeno, pa izrezano u pogačice. Od ove količine ispadne 24 komada."
   },
   {
    "naslov": "Vanila mak šnite",
@@ -236,7 +252,8 @@
    "oznake": [],
    "cijeli": "aa2f44edd785",
    "naslov_hr": "Vanilija-mak šnite",
-   "min": 90
+   "min": 90,
+   "opis_hr": "Tri sloja prozračne kore s makom bez žumanjaka, spojena kuhanom kremom od vanilije. Žumanjci idu u kremu, pa se ništa ne baca."
   },
   {
    "naslov": "Posne čokoladne praline",
@@ -253,7 +270,8 @@
    ],
    "cijeli": "d45ada05d5b4",
    "naslov_hr": "Posne čokoladne praline s maslacem od kikirikija",
-   "min": 240
+   "min": 240,
+   "opis_hr": "Dvoslojne praline od tamne i bijele veganske čokolade s maslacem od kikirikija, bez pečenja. Od ove količine ispadne 15 komada."
   },
   {
    "naslov": "Preliveno povrće zapečeno u rerni",
@@ -268,7 +286,8 @@
    "oznake": [],
    "cijeli": "048b74929a89",
    "naslov_hr": "Zapečeno povrće preliveno jajima i vrhnjem",
-   "min": 70
+   "min": 70,
+   "opis_hr": "Naribana mrkva i krumpir s tikvicama i lukom, preliveni jajima i kiselim vrhnjem i zapečeni sa sirom."
   },
   {
    "naslov": "Pržene punjene lepinjice",
@@ -283,7 +302,8 @@
    "oznake": [],
    "cijeli": "0c57bbfbc8af",
    "naslov_hr": "Pržene lepinjice punjene sirom",
-   "min": 90
+   "min": 90,
+   "opis_hr": "Tanko razvaljano dizano tijesto preklopljeno preko naribanog sira i prženo dok ne porumeni. Najbolje tople."
   },
   {
    "naslov": "Čorba sa sočivom i povrćem",
@@ -298,7 +318,8 @@
    "oznake": [],
    "cijeli": "7fd8826dc0f2",
    "naslov_hr": "Čorba od leće sa slaninom i povrćem",
-   "min": 70
+   "min": 70,
+   "opis_hr": "Gusta čorba od namočene leće s dimljenom slaninom, krumpirom, mrkvom i porilukom, začinjena paprikom."
   },
   {
    "naslov": "Pileća džigerica sa crnim lukom",
@@ -313,7 +334,8 @@
    "oznake": [],
    "cijeli": "b2e8dd54ef56",
    "naslov_hr": "Pileća jetrica s lukom",
-   "min": 40
+   "min": 40,
+   "opis_hr": "Jetrica namočena u mlijeku pa kratko pržena, s karameliziranim lukom i paprikom. Uz pire i salatu."
   },
   {
    "naslov": "Proja sa sirom",
@@ -328,7 +350,8 @@
    "oznake": [],
    "cijeli": "88986bb41c48",
    "naslov_hr": "Proja sa sirom",
-   "min": 40
+   "min": 40,
+   "opis_hr": "Brza proja od kukuruznog brašna, jogurta i sira, sve izmiješano u jednoj zdjeli i pečeno 20 minuta."
   },
   {
    "naslov": "Crumble od jabuka",
@@ -342,7 +365,8 @@
    "oznake": [],
    "cijeli": "b92e00684f54",
    "naslov_hr": "Crumble od jabuka u zdjelicama",
-   "min": 40
+   "min": 40,
+   "opis_hr": "Jabuke s cimetom i narančom ispod hrskavih mrvica od maslaca, pečene u šest malih zdjelica. Može se složiti unaprijed."
   },
   {
    "naslov": "Lungić u bogatom umaku (u osso buco stilu)",
@@ -356,7 +380,8 @@
    "oznake": [],
    "cijeli": "193f0d4e1af5",
    "naslov_hr": "Lungić u bogatom umaku (na način osso buca)",
-   "min": 75
+   "min": 75,
+   "opis_hr": "Medaljoni svinjskog lungića zapečeni pa polako dinstani u umaku od povrća, bijelog vina i rajčice dok ne postanu mekani."
   },
   {
    "naslov": "Sočni svinjeći file s umakom i cheesy kremaste tortelline",
@@ -370,7 +395,8 @@
    "oznake": [],
    "cijeli": "de0a7747b50c",
    "naslov_hr": "Sočni svinjski file s kremastim tortellinima",
-   "min": 90
+   "min": 90,
+   "opis_hr": "Začinjeni svinjski file zapečen na tavi i dovršen u pećnici, uz umak od ljutike i topljenog sira te tortelline u vrhnju s gljivama."
   },
   {
    "naslov": "Brza čokoladna plazma torta",
@@ -387,7 +413,8 @@
    ],
    "cijeli": "01daadf5410d",
    "naslov_hr": "Brza čokoladna torta od Plazma keksa",
-   "min": 30
+   "min": 30,
+   "opis_hr": "Torta bez pečenja: keks umočen u mlijeko, slagan u četiri sloja s čokoladnom kremom i prekriven šlagom. Najbolja je preko noći."
   },
   {
    "naslov": "Posni kolač sa kruškama i orasima",
@@ -404,7 +431,8 @@
    ],
    "cijeli": "2722a0744428",
    "naslov_hr": "Posni preokrenuti kolač s kruškama i orasima",
-   "min": 60
+   "min": 60,
+   "opis_hr": "Kruške pečene s cimetom i orasima, prelivene posnim tijestom i nakon pečenja preokrenute da budu na vrhu."
   },
   {
    "naslov": "Proja sa sirom",
@@ -419,7 +447,8 @@
    "oznake": [],
    "cijeli": "047e8ea767fe",
    "naslov_hr": "Proja sa sirom",
-   "min": 40
+   "min": 40,
+   "opis_hr": "Brza proja od kukuruznog brašna, jogurta i sira, sve izmiješano u jednoj zdjeli i pečeno 20 minuta."
   },
   {
    "naslov": "Čokoladni raspučanci",
@@ -434,7 +463,8 @@
    "oznake": [],
    "cijeli": "7cdf890be5e1",
    "naslov_hr": "Čokoladni raspucanci",
-   "min": 50
+   "min": 50,
+   "opis_hr": "Mekani čokoladni keksići uvaljani u šećer, koji u pećnici popucaju i dobiju bijelu mramornu koricu. Idealni za blagdane."
   },
   {
    "naslov": "Čoko vanila keksi",
@@ -451,7 +481,8 @@
    ],
    "cijeli": "bd943e3b269e",
    "naslov_hr": "Čoko-vanilija keksi",
-   "min": 30
+   "min": 30,
+   "opis_hr": "Mekani keksi s pudingom od vanilije i čokoladnim kapljicama, gotovi za pola sata."
   },
   {
    "naslov": "Hamburger pecivo",
@@ -466,7 +497,8 @@
    "oznake": [],
    "cijeli": "1803b83fa53f",
    "naslov_hr": "Mekano pecivo za hamburgere",
-   "min": 150
+   "min": 150,
+   "opis_hr": "Domaće pecivo za burgere, mekano zahvaljujući tangzhongu (kuhanoj smjesi brašna i mlijeka). Od ove količine ispadne 8 komada."
   },
   {
    "naslov": "Vitaminska posna salata",
@@ -484,7 +516,8 @@
    ],
    "cijeli": "56c0236596fa",
    "naslov_hr": "Vitaminska posna salata s tunom i ciklom",
-   "min": 30
+   "min": 30,
+   "opis_hr": "Šarena salata od tune, cikle, poriluka, maslina i naribanog korijenskog povrća s malo octa i maslinovog ulja."
   },
   {
    "naslov": "Posna ruska salata",
@@ -501,7 +534,8 @@
    ],
    "cijeli": "2a92ae399f47",
    "naslov_hr": "Posna francuska salata",
-   "min": 90
+   "min": 90,
+   "opis_hr": "Klasična salata od kuhanog povrća, kiselih krastavaca i posne majoneze, prikladna za post."
   },
   {
    "naslov": "Crockpot Lasagna",
@@ -515,7 +549,8 @@
    "oznake": [],
    "cijeli": "5127730f5b84",
    "naslov_hr": "Lazanje iz sporog lonca",
-   "min": 290
+   "min": 290,
+   "opis_hr": "Lazanje s talijanskom kobasicom i tri vrste sira, slagane u sporom loncu bez prethodnog kuhanja listova."
   },
   {
    "naslov": "*URADI SAM* mješavina za kekse - suhe smokve, naranča, bijela čokolada",
@@ -529,7 +564,8 @@
    "vrsta": "kolaci",
    "oznake": [],
    "cijeli": "0c91b884b8b9",
-   "naslov_hr": "Smjesa za kekse u staklenci: smokve, naranča i bijela čokolada"
+   "naslov_hr": "Smjesa za kekse u staklenci: smokve, naranča i bijela čokolada",
+   "opis_hr": "Suhi sastojci za kekse složeni u staklenku, kao poklon za blagdane. Kad se peče, dodaju se samo jaje i hladan maslac."
   },
   {
    "naslov": "Božićni džem od naranče i jabuke",
@@ -543,7 +579,8 @@
    "vrsta": "predjela",
    "oznake": [],
    "cijeli": "13ca3965d6cd",
-   "naslov_hr": "Božićni džem od naranče i jabuke"
+   "naslov_hr": "Božićni džem od naranče i jabuke",
+   "opis_hr": "Mirisni zimski džem od naranči i jabuka s medom, cimetom, klinčićima, đumbirom i zvjezdastim anisom. Oko 5 staklenki od 300 ml."
   },
   {
    "naslov": "Rolat od mlevenog mesa",
@@ -558,7 +595,8 @@
    "oznake": [],
    "cijeli": "f7bb460a8186",
    "naslov_hr": "Rolat od mljevenog mesa s jajima",
-   "min": 90
+   "min": 90,
+   "opis_hr": "Mljeveno meso s lukom i češnjakom razvučeno u pravokutnik, punjeno kuhanim jajima i pečeno u pećnici."
   },
   {
    "naslov": "Pihtije od boba",
@@ -573,7 +611,8 @@
    "oznake": [],
    "cijeli": "fbfc875e14d2",
    "naslov_hr": "Posne hladetine od boba",
-   "min": 180
+   "min": 180,
+   "opis_hr": "Gusti pire od suhog boba s češnjakom, ohlađen dok se ne stegne, narezan na kocke i preliven vrućim uljem s paprikom."
   },
   {
    "naslov": "Kuglof štrudla",
@@ -588,7 +627,8 @@
    "oznake": [],
    "cijeli": "141a344e1c9d",
    "naslov_hr": "Štrudla s makom pečena u kalupu za kuglof",
-   "min": 120
+   "min": 120,
+   "opis_hr": "Mekano dizano tijesto zarolano s nadjevom od maka i pečeno u kalupu za kuglof, posuto šećerom u prahu."
   },
   {
    "naslov": "Potkovice sa orasima",
@@ -603,7 +643,8 @@
    "oznake": [],
    "cijeli": "7171a6b48dba",
    "naslov_hr": "Potkovice s orasima",
-   "min": 50
+   "min": 50,
+   "opis_hr": "Prhki keksići od margarina i mljevenih oraha oblikovani u potkovice i još topli uvaljani u šećer u prahu."
   },
   {
    "naslov": "Posni ćevapi od tunjevine i krompira",
@@ -620,7 +661,8 @@
    ],
    "cijeli": "acb76cbb75c3",
    "naslov_hr": "Posni ćevapi od tune i krumpira",
-   "min": 90
+   "min": 90,
+   "opis_hr": "Ćevapi od pire krumpira i dimljene tune s lukom, senfom i peršinom, uvaljani u mrvice i pečeni u pećnici."
   },
   {
    "naslov": "Supita",
@@ -637,7 +679,8 @@
    ],
    "cijeli": "59b3b4387848",
    "naslov_hr": "Supita (pečena palačinka u limu)",
-   "min": 25
+   "min": 25,
+   "opis_hr": "Stari domaći recept: rijetko tijesto od jaja, brašna i mlijeka izliveno u vrući masni lim i pečeno dok ne napuhne. Za dva lima."
   },
   {
    "naslov": "Posne prženice",
@@ -654,7 +697,8 @@
    ],
    "cijeli": "59b4925a5551",
    "naslov_hr": "Posne prženice s paprikom i curryjem",
-   "min": 60
+   "min": 60,
+   "opis_hr": "Kruh umočen u začinjenu smjesu od mineralne vode i dvije vrste brašna, pa pržen dok ne porumeni. Bez jaja i mlijeka."
   },
   {
    "naslov": "Čokoladni kolač sa bananama i ovsenim pahuljicama",
@@ -669,7 +713,8 @@
    "oznake": [],
    "cijeli": "5bfabbc50566",
    "naslov_hr": "Čokoladni kolač s bananama i zobenim pahuljicama",
-   "min": 35
+   "min": 35,
+   "opis_hr": "Kolač bez brašna, šećera i maslaca: zrele banane, zob, mljeveni orašasti plodovi i malo čokolade."
   },
   {
    "naslov": "Ruske kape sa pudingom od vanile",
@@ -684,7 +729,8 @@
    "oznake": [],
    "cijeli": "256e606a8cc4",
    "naslov_hr": "Ruske kape s pudingom od vanilije",
-   "min": 180
+   "min": 180,
+   "opis_hr": "Mali kolačići od dva kruga čokoladnog biskvita spojena kremom od vanilije, uvaljani u kokos i preliveni čokoladom. Od ove količine ispadne 20 komada."
   },
   {
    "naslov": "Špric keksi – jedna smjesa za pet vrsta keksa",
@@ -698,7 +744,8 @@
    "vrsta": "kolaci",
    "oznake": [],
    "cijeli": "a6a1f30c68e9",
-   "naslov_hr": "Špricani keksi: jedno tijesto za pet vrsta"
+   "naslov_hr": "Špricani keksi: jedno tijesto za pet vrsta",
+   "opis_hr": "Blagdanski pladanj iz jedne smjese maslaca: tijesto se podijeli na pet dijelova i od svakog nastane druga vrsta keksa, od kolutića s džemom do matcha borića."
   },
   {
    "naslov": "Air Fryer Meatballs",
@@ -712,7 +759,8 @@
    "oznake": [],
    "cijeli": "4c8c30811fb0",
    "naslov_hr": "Mesne okruglice iz air fryera",
-   "min": 60
+   "min": 60,
+   "opis_hr": "Sočne okruglice od junetine i talijanske kobasice s ricottom, pečene u air fryeru u turama. Od ove količine ispadne četrdesetak komada."
   },
   {
    "naslov": "Crveni posni rolat",
@@ -729,7 +777,8 @@
    ],
    "cijeli": "9d311af89a06",
    "naslov_hr": "Crveni posni rolat s tunom",
-   "min": 90
+   "min": 90,
+   "opis_hr": "Tanka kora s ajvarom zarolana s nadjevom od tune, posne majoneze, kiselih krastavaca i veganskog sira. Hladno predjelo za post."
   },
   {
    "naslov": "Cufte u paradajz sosu",
@@ -743,7 +792,8 @@
    "vrsta": "glavna",
    "oznake": [],
    "cijeli": "70581c660e6d",
-   "naslov_hr": "Ćufte u umaku od rajčice"
+   "naslov_hr": "Ćufte u umaku od rajčice",
+   "opis_hr": "Domaće mesne okruglice ispržene pa krčkane u gustom umaku od pasirane rajčice. Najbolje uz pire krumpir."
   },
   {
    "naslov": "Homemade Pasta",
@@ -757,7 +807,8 @@
    "oznake": [],
    "cijeli": "d0550e4c0e72",
    "naslov_hr": "Domaća tjestenina od jaja",
-   "min": 65
+   "min": 65,
+   "opis_hr": "Svježi rezanci od samo četiri sastojka, razvaljani i narezani ručno, bez stroja. Kuhaju se svega pet minuta."
   },
   {
    "naslov": "Zimska granola",
@@ -771,7 +822,8 @@
    "vrsta": "dorucak",
    "oznake": [],
    "cijeli": "6e1e6b4dc5ac",
-   "naslov_hr": "Zimska granola s narančom, brusnicama i čokoladom"
+   "naslov_hr": "Zimska granola s narančom, brusnicama i čokoladom",
+   "opis_hr": "Hrskava granola od zobi, badema i indijskih oraščića s cimetom i koricom naranče, a nakon pečenja s brusnicama i čokoladom."
   },
   {
    "naslov": "Baklava sa plazmom i orasima",
@@ -786,7 +838,8 @@
    "oznake": [],
    "cijeli": "9423c0f4448a",
    "naslov_hr": "Baklava s Plazma keksom i orasima",
-   "min": 60
+   "min": 60,
+   "opis_hr": "Hrskavi trokutići od kora s nadjevom od oraha i keksa, natopljeni slatkim sirupom."
   },
   {
    "naslov": "Posne projice",
@@ -803,7 +856,8 @@
    ],
    "cijeli": "b7b9323a13b7",
    "naslov_hr": "Posne projice",
-   "min": 45
+   "min": 45,
+   "opis_hr": "Male slane kukuruzne pogačice iz kalupa za muffine, bez jaja i mlijeka."
   },
   {
    "naslov": "Bajadere sa kikiriki puterom",
@@ -818,7 +872,8 @@
    "oznake": [],
    "cijeli": "3edf4e4a2fbb",
    "naslov_hr": "Bajadere s kikiriki maslacem",
-   "min": 50
+   "min": 50,
+   "opis_hr": "Dvoslojni slatkiši od tamne i bijele čokolade s kikiriki maslacem, bez pečenja."
   },
   {
    "naslov": "Posne projice sa ajvrom",
@@ -836,7 +891,8 @@
    ],
    "cijeli": "ecddd3b9f73b",
    "naslov_hr": "Posne projice s ajvarom",
-   "min": 30
+   "min": 30,
+   "opis_hr": "Slane kukuruzne pogačice s ajvarom i sjemenkama, gotove za pola sata."
   },
   {
    "naslov": "Kiflice sa kremom - bez čekanja da testo naraste",
@@ -851,7 +907,8 @@
    "oznake": [],
    "cijeli": "576dddfa6d0f",
    "naslov_hr": "Kiflice s čokoladnom kremom bez dizanja tijesta",
-   "min": 45
+   "min": 45,
+   "opis_hr": "Mekane kiflice s jogurtom i kvascem koje idu ravno u pećnicu, bez čekanja da tijesto naraste."
   },
   {
    "naslov": "Torta u zdjeli",
@@ -865,7 +922,8 @@
    "vrsta": "kolaci",
    "oznake": [],
    "cijeli": "37773d0d4d00",
-   "naslov_hr": "Torta u zdjeli"
+   "naslov_hr": "Torta u zdjeli",
+   "opis_hr": "Slojeviti desert od kockica browniesa, čokoladne kreme, višanja i šlaga, složen u veliku zdjelu."
   },
   {
    "naslov": "Churro keksi",
@@ -881,7 +939,8 @@
     "brzo"
    ],
    "cijeli": "2c03e4cdf012",
-   "naslov_hr": "Churro keksi"
+   "naslov_hr": "Churro keksi",
+   "opis_hr": "Hrskavi prženi keksi u obliku spirale, preliveni čokoladom i posuti krupnom soli."
   },
   {
    "naslov": "Pita sa sirom i pavlakom",
@@ -896,7 +955,8 @@
    "oznake": [],
    "cijeli": "670b995d7488",
    "naslov_hr": "Savijača sa sirom i kiselim vrhnjem",
-   "min": 90
+   "min": 90,
+   "opis_hr": "Domaće razvučeno tijesto punjeno sirom, savijeno u puža i pečeno do zlatne boje."
   },
   {
    "naslov": "Lenja višnjopita",
@@ -911,7 +971,8 @@
    "oznake": [],
    "cijeli": "a51b077ecb9e",
    "naslov_hr": "Lijena pita s višnjama",
-   "min": 90
+   "min": 90,
+   "opis_hr": "Dva sloja prhkog tijesta s nadjevom od višanja, jednostavna za napraviti i lijepa za rezanje na kocke."
   },
   {
    "naslov": "Desert u čaši s aromom kuhanog vina",
@@ -925,7 +986,8 @@
    "oznake": [],
    "cijeli": "06337c8f4a42",
    "naslov_hr": "Desert u čaši s aromom kuhanog vina",
-   "min": 240
+   "min": 240,
+   "opis_hr": "Blagdanski desert u slojevima: žele od brusnice sa začinima, krema od vanilije i naranče te biskvit, ukrašen medenjacima."
   },
   {
    "naslov": "S'mores brownies",
@@ -939,7 +1001,8 @@
    "oznake": [],
    "cijeli": "dfd73109bbce",
    "naslov_hr": "S'mores brownies",
-   "min": 40
+   "min": 40,
+   "opis_hr": "Brownies na podlozi od keksa, prekriveni napuhanim marshmallowima."
   },
   {
    "naslov": "Spiced Winter Pear Crumble and Food Photography Notes (7 December 2026)",
@@ -968,7 +1031,8 @@
    ],
    "cijeli": "d589662e736f",
    "naslov_hr": "Posni namaz od graha, pečene paprike i kikiriki maslaca",
-   "min": 30
+   "min": 30,
+   "opis_hr": "Kremasti namaz bez mesa i mliječnih proizvoda, dobar uz tost, kruh ili svježe povrće."
   },
   {
    "naslov": "Grašak iz konzerve",
@@ -983,7 +1047,8 @@
    "oznake": [],
    "cijeli": "ac3c3aca3407",
    "naslov_hr": "Brzi grašak iz konzerve",
-   "min": 45
+   "min": 45,
+   "opis_hr": "Varivo od graška iz konzerve s mrkvom i, po želji, hrenovkama. Gotovo za manje od sat vremena."
   },
   {
    "naslov": "Posna sarma sa orasima",
@@ -1000,7 +1065,8 @@
    ],
    "cijeli": "fa29a50415ea",
    "naslov_hr": "Posna sarma s orasima",
-   "min": 90
+   "min": 90,
+   "opis_hr": "Sarma od kiselog kupusa punjena rižom, povrćem i orasima, bez mesa."
   },
   {
    "naslov": "Pekan pita-posno",
@@ -1017,7 +1083,8 @@
    ],
    "cijeli": "831dee9afb6b",
    "naslov_hr": "Posna pita s pekan orasima",
-   "min": 60
+   "min": 60,
+   "opis_hr": "Prhko tijesto bez jaja i maslaca, s pekmezom od šljiva i posnom čokoladnom kremom s pekanima. Svaki dan je sve bolja."
   },
   {
    "naslov": "Ćufte sa mesom i pirinčem u sosu",
@@ -1032,7 +1099,8 @@
    "oznake": [],
    "cijeli": "804e6304fce5",
    "naslov_hr": "Ćufte s mesom i rižom u umaku od rajčice",
-   "min": 90
+   "min": 90,
+   "opis_hr": "Mesne okruglice s rižom pečene u gustom umaku od rajčice. Najbolje uz pire krumpir."
   },
   {
    "naslov": "Banini",
@@ -1047,7 +1115,8 @@
    "oznake": [],
    "cijeli": "dc77d58ddb45",
    "naslov_hr": "Banini (keksi s marmeladom)",
-   "min": 50
+   "min": 50,
+   "opis_hr": "Prhki keksi s udubinom punjenom marmeladom od marelica. Što duže stoje, to su bolji."
   },
   {
    "naslov": "Novogodišnji kuglof",
@@ -1062,7 +1131,8 @@
    "oznake": [],
    "cijeli": "1faddd1fe558",
    "naslov_hr": "Novogodišnji kuglof",
-   "min": 50
+   "min": 50,
+   "opis_hr": "Mramorni kuglof od svijetlog i kakao tijesta s orasima u sredini, mjeren žlicama."
   },
   {
    "naslov": "Hleb sa integralnim brašnom",
@@ -1077,7 +1147,8 @@
    "oznake": [],
    "cijeli": "2742c1bb911b",
    "naslov_hr": "Kruh s integralnim brašnom bez mijesenja",
-   "min": 120
+   "min": 120,
+   "opis_hr": "Mekan kruh s hrskavom koricom. Tijesto se samo miješa kuhačom između kratkih odmora, bez mijesenja rukama."
   },
   {
    "naslov": "Posne lisnate kiflice sa margarinom",
@@ -1094,7 +1165,8 @@
    ],
    "cijeli": "35674f616643",
    "naslov_hr": "Posne lisnate kiflice",
-   "min": 120
+   "min": 120,
+   "opis_hr": "Kiflice od dizanog tijesta složenog u slojeve s margarinom, bez jaja i mlijeka. Fine su i tople i hladne."
   },
   {
    "naslov": "Posni kiseli kupus i proja",
@@ -1111,7 +1183,8 @@
    ],
    "cijeli": "e80f8a46d1ca",
    "naslov_hr": "Posni kiseli kupus s projom",
-   "min": 120
+   "min": 120,
+   "opis_hr": "Pirjani kiseli kupus s povrćem i male kukuruzne proje iz kalupa za muffine. Topli zimski ručak za post."
   },
   {
    "naslov": "Posni kolač sa jabukama, pomorandžom i lešnicima",
@@ -1128,7 +1201,8 @@
    ],
    "cijeli": "5e198f0f4dcd",
    "naslov_hr": "Posni kolač s jabukama, narančom i lješnjacima",
-   "min": 55
+   "min": 55,
+   "opis_hr": "Sočan kolač od integralnog brašna, bez jaja i mlijeka, zaslađen medom."
   },
   {
    "naslov": "Najlon torta sa krem bananicama",
@@ -1143,7 +1217,8 @@
    "oznake": [],
    "cijeli": "64e56156cb9d",
    "naslov_hr": "Najlon torta s krem bananicama",
-   "min": 240
+   "min": 240,
+   "opis_hr": "Torta od dvije kore od bjelanjaka, s kremom od čokolade i kremom s bananicama, prekrivena šlagom."
   },
   {
    "naslov": "Vanila keksi sa pudingom",
@@ -1158,7 +1233,8 @@
    "oznake": [],
    "cijeli": "570cb2072bb3",
    "naslov_hr": "Vanilin kiflice s pudingom",
-   "min": 60
+   "min": 60,
+   "opis_hr": "Nježne kiflice s bademima i pudingom od vanilije, uvaljane u vanilin šećer. U zatvorenoj kutiji traju i do četiri tjedna."
   },
   {
    "naslov": "Dinstana pileća džigerica, uz pire krompir sa spanaćem",
@@ -1175,7 +1251,8 @@
    ],
    "cijeli": "7164cb51a017",
    "naslov_hr": "Pirjana pileća jetrica uz pire krumpir sa špinatom",
-   "min": 25
+   "min": 25,
+   "opis_hr": "Brzo jelo od pilećih jetrica s puno luka, odlično uz pire krumpir sa špinatom i salatu."
   },
   {
    "naslov": "Grašak sa piletinom",
@@ -1190,7 +1267,8 @@
    "oznake": [],
    "cijeli": "97ad94daeaee",
    "naslov_hr": "Grašak s piletinom",
-   "min": 60
+   "min": 60,
+   "opis_hr": "Jednostavno varivo od graška, mrkve i pilećih prsa u umaku od rajčice."
   },
   {
    "naslov": "Nešto od predjela za slavu....",
@@ -1205,7 +1283,8 @@
    "oznake": [],
    "cijeli": "cca4f10bddca",
    "naslov_hr": "Pladanj predjela za slavlje",
-   "min": 120
+   "min": 120,
+   "opis_hr": "Šest malih predjela za svečani stol: punjena jaja na dva načina, dvije kremaste salate i dvije vrste kuglica."
   },
   {
    "naslov": "🥯 Domaći vazdušasti uštipci",
@@ -1219,7 +1298,8 @@
    "oznake": [],
    "cijeli": "1d4c121e65eb",
    "naslov_hr": "Domaći prozračni uštipci",
-   "min": 50
+   "min": 50,
+   "opis_hr": "Mekani prženi uštipci od integralnog brašna s kvascem, gotovi za manje od sat vremena."
   },
   {
    "naslov": "Piletina s krompirom iz rerne",
@@ -1234,7 +1314,8 @@
    "oznake": [],
    "cijeli": "4c40616ce34f",
    "naslov_hr": "Piletina s krumpirom iz pećnice",
-   "min": 100
+   "min": 100,
+   "opis_hr": "Batci sa zabatcima glazirani medom i pečeni na krumpiru u jednoj posudi."
   },
   {
    "naslov": "Slaviš sa kupusom",
@@ -1249,7 +1330,8 @@
    "oznake": [],
    "cijeli": "a5f7616ebbb1",
    "naslov_hr": "Zapečeni kupus s jajima i vrhnjem",
-   "min": 60
+   "min": 60,
+   "opis_hr": "Jednostavna slana pita bez kore: nasjeckani kupus povezan jajima, vrhnjem i brašnom, zapečen u pećnici."
   },
   {
    "naslov": "Desert u čaši",
@@ -1264,7 +1346,8 @@
    "oznake": [],
    "cijeli": "a0c3effd6896",
    "naslov_hr": "Desert u čaši s keksom, kremom i voćem",
-   "min": 45
+   "min": 45,
+   "opis_hr": "Tri sloja u čaši: hrskava podloga od keksa, bijela krema od dvije vrste vrhnja i voćni žele od smrznutog voća."
   },
   {
    "naslov": "Kiflice",
@@ -1278,7 +1361,8 @@
    "vrsta": "kruh",
    "oznake": [],
    "cijeli": "d942c123e322",
-   "naslov_hr": "Domaće kiflice sa sezamom"
+   "naslov_hr": "Domaće kiflice sa sezamom",
+   "opis_hr": "Mekane kiflice od dizanog tijesta s mašću i kiselim mlijekom. Od ove količine ispadne tridesetak komada."
   },
   {
    "naslov": "Proja ali ne svakidašnja",
@@ -1293,7 +1377,8 @@
    "oznake": [],
    "cijeli": "0941eaa20a5e",
    "naslov_hr": "Proja sa sirom i bundevom",
-   "min": 50
+   "min": 50,
+   "opis_hr": "Sočna proja od kukuruzne krupice, jogurta i mineralne vode, obogaćena sirom i malo naribane bundeve."
   },
   {
    "naslov": "Popara",
@@ -1310,7 +1395,8 @@
    ],
    "cijeli": "82adba97dc5a",
    "naslov_hr": "Popara sa sirom",
-   "min": 20
+   "min": 20,
+   "opis_hr": "Stari kruh prokuhan u vodi s mašću i sirom. Skroman, topao doručak koji iskoristi kruh od jučer."
   },
   {
    "naslov": "Pljeskavice od oslića (POSNO)",
@@ -1327,7 +1413,8 @@
    ],
    "cijeli": "7c3f6024772d",
    "naslov_hr": "Posne pljeskavice od oslića",
-   "min": 60
+   "min": 60,
+   "opis_hr": "Pljeskavice od kuhanog oslića s povrćem i posnim kačkavaljem, pečene u pećnici. Prikladne za post."
   },
   {
    "naslov": "Mirisne štanglice",
@@ -1342,7 +1429,8 @@
    "oznake": [],
    "cijeli": "47ab001d9352",
    "naslov_hr": "Mirisne štanglice s cimetom i džemom",
-   "min": 40
+   "min": 40,
+   "opis_hr": "Sočan kolač s cimetom i slojem džema u sredini, preliven čokoladnom glazurom i narezan na štanglice."
   },
   {
    "naslov": "Mediteranska pita",
@@ -1357,7 +1445,8 @@
    "oznake": [],
    "cijeli": "c3ae45c70269",
    "naslov_hr": "Mediteranska pita s fetom i maslinama",
-   "min": 60
+   "min": 60,
+   "opis_hr": "Brza slana pita od pirovog brašna s fetom, maslinama, ružmarinom i cherry rajčicama."
   },
   {
    "naslov": "Posni slani rolat",
@@ -1375,7 +1464,8 @@
    ],
    "cijeli": "c60c6526d7bd",
    "naslov_hr": "Posni slani rolat sa špinatom, ajvarom i lososom",
-   "min": 30
+   "min": 30,
+   "opis_hr": "Zelena biskvitna kora od špinata zarolana s ajvarom, dimljenim lososom i biljnim sirom. Hladno predjelo za post."
   },
   {
    "naslov": "Kremasta posna torta - čokolada, vanila i kokos",
@@ -1392,7 +1482,8 @@
    ],
    "cijeli": "a756c5be4755",
    "naslov_hr": "Posna torta s čokoladom, vanilijom i kokosom",
-   "min": 80
+   "min": 80,
+   "opis_hr": "Velika veganska torta: kakao biskvit, čokoladna i vanilija-kokos krema te čokoladni ganache. Najbolja je kad odstoji preko noći."
   },
   {
    "naslov": "Hleb sa tri vrste brašna",
@@ -1407,7 +1498,8 @@
    "oznake": [],
    "cijeli": "b313fc4fefa0",
    "naslov_hr": "Kruh od tri vrste brašna",
-   "min": 90
+   "min": 90,
+   "opis_hr": "Domaći kruh od pšeničnog, raženog i kukuruznog brašna, s malo ulja i suhim kvascem."
   },
   {
    "naslov": "Posna slana pita sa prosom i muskatnom tikvom",
@@ -1424,7 +1516,8 @@
    ],
    "cijeli": "11a55f3ee251",
    "naslov_hr": "Posna pita s prosom i muškatnom bundevom",
-   "min": 90
+   "min": 90,
+   "opis_hr": "Zavijena pita od gotovih kora punjena prosom, crvenim lukom i naribanom muškatnom bundevom."
   },
   {
    "naslov": "Posna pita sa paprikom i ovsenim pahuljicama",
@@ -1441,7 +1534,8 @@
    ],
    "cijeli": "3b5261c1acff",
    "naslov_hr": "Posna pita s paprikom i zobenim pahuljicama",
-   "min": 90
+   "min": 90,
+   "opis_hr": "Rolice od kora punjene pirjanom paprikom, lukom i zobenim pahuljicama, posute sezamom."
   },
   {
    "naslov": "Posna kisela pita sa spanaćem",
@@ -1458,7 +1552,8 @@
    ],
    "cijeli": "00f31312d455",
    "naslov_hr": "Posna pita sa špinatom od domaćeg tijesta",
-   "min": 120
+   "min": 120,
+   "opis_hr": "Tanko razvučeno dizano tijesto punjeno špinatom i složeno u puževe. Posna i jednostavna."
   },
   {
    "naslov": "Baklava sa domaćim makom",
@@ -1473,7 +1568,8 @@
    "oznake": [],
    "cijeli": "11f9267a5f15",
    "naslov_hr": "Baklava s makom",
-   "min": 90
+   "min": 90,
+   "opis_hr": "Kore za pitu slagane s nadjevom od maka i jogurta, pečene pa prelivene hladnim limunovim sirupom."
   },
   {
    "naslov": "Kiflice sa sirom",
@@ -1488,7 +1584,8 @@
    "oznake": [],
    "cijeli": "d59cedf46873",
    "naslov_hr": "Kiflice sa sirom",
-   "min": 180
+   "min": 180,
+   "opis_hr": "Mekane kiflice od manitoba brašna punjene sirom, premazane žumanjkom i vrhnjem pa zapečene s komadićem maslaca."
   },
   {
    "naslov": "Mafini",
@@ -1503,7 +1600,8 @@
    "oznake": [],
    "cijeli": "7d8550453216",
    "naslov_hr": "Jednostavni mafini s jogurtom",
-   "min": 45
+   "min": 45,
+   "opis_hr": "Osnovni mafini od jogurta i ulja, bez vage za maslac. Gotovi za manje od sat vremena."
   },
   {
    "naslov": "Osvežavajuća poslastica sa borovnicama",
@@ -1520,7 +1618,8 @@
    ],
    "cijeli": "d06d4a801cd9",
    "naslov_hr": "Krema od grčkog jogurta i borovnica",
-   "min": 10
+   "min": 10,
+   "opis_hr": "Brza osvježavajuća poslastica od četiri sastojka, izmiksana za deset minuta."
   },
   {
    "naslov": "Rolat sa džemom od smokava sa čokoladom",
@@ -1537,7 +1636,8 @@
    ],
    "cijeli": "7b578c17a856",
    "naslov_hr": "Rolat s džemom od smokava i čokolade",
-   "min": 30
+   "min": 30,
+   "opis_hr": "Tanki biskvit s orasima, punjen džemom od smokava s čokoladom i ukrašen bijelom čokoladom. Peče se manje od četvrt sata."
   },
   {
    "naslov": "Slane bombice sa brusnicom",
@@ -1554,7 +1654,8 @@
    ],
    "cijeli": "242d8d252dad",
    "naslov_hr": "Slane kuglice sa sirom, brusnicama i orasima",
-   "min": 20
+   "min": 20,
+   "opis_hr": "Hladno predjelo bez pečenja: krem sir i gouda s brusnicama i orasima, oblikovani u male kuglice."
   },
   {
    "naslov": "Brzi grah",
@@ -1571,7 +1672,8 @@
    ],
    "cijeli": "d870354b25c5",
    "naslov_hr": "Brzi grah s kobasicom i krumpirom",
-   "min": 80
+   "min": 80,
+   "opis_hr": "Gusto varivo od graha iz konzerve s povrćem, krumpirom, kobasicom i slaninom. Gotovo za manje od sat i pol."
   },
   {
    "naslov": "Slatko od kivija",
@@ -1586,7 +1688,8 @@
    "oznake": [],
    "cijeli": "15ba025d9091",
    "naslov_hr": "Slatko od kivija",
-   "min": 180
+   "min": 180,
+   "opis_hr": "Komadi kivija ukuhani u gustom sirupu s limunom i vanilijom. Zimnica za čašicu uz kavu ili za kolače."
   },
   {
    "naslov": "Slatka jesenja pita",
@@ -1598,7 +1701,8 @@
    "datum": "2026-12-06T15:56:01Z",
    "dodano": "2026-12-06T15:56:01Z",
    "vrsta": "kruh",
-   "oznake": []
+   "oznake": [],
+   "naslov_hr": "Slatka jesenja pita"
   },
   {
    "naslov": "Kolač sa višnjama, posni na vodi",
@@ -1612,7 +1716,8 @@
    "vrsta": "kolaci",
    "oznake": [
     "posno"
-   ]
+   ],
+   "naslov_hr": "Kolač s višnjama, posni na vodi"
   },
   {
    "naslov": "Posna musaka sa krompirom i sojinim ljuspicama",
@@ -1629,7 +1734,8 @@
    ],
    "cijeli": "d4a13643da18",
    "naslov_hr": "Posna musaka s krumpirom i sojinim ljuskicama",
-   "min": 75
+   "min": 75,
+   "opis_hr": "Slojevi krumpira i nadjeva od soje, poriluka i mrkve, preliveni posnim bešamelom od sojinog mlijeka i zapečeni."
   },
   {
    "naslov": "Pita sa jabukama i keksom",
@@ -1644,7 +1750,8 @@
    "oznake": [],
    "cijeli": "6d9b75bead70",
    "naslov_hr": "Pita od jabuka s mljevenim keksom",
-   "min": 60
+   "min": 60,
+   "opis_hr": "Savijača od kora s naribanim jabukama, šećerom i mljevenim keksom koji upija sok. Posna ako koristiš posni keks."
   },
   {
    "naslov": "Urnebes trouglići",
@@ -1661,7 +1768,8 @@
    ],
    "cijeli": "a81d9b75623c",
    "naslov_hr": "Trokutići od tosta s ljutim sirnim namazom",
-   "min": 20
+   "min": 20,
+   "opis_hr": "Sendviči od tosta s namazom od sira, češnjaka i paprike, uvaljani u bijeli i crni sezam. Brzo predjelo za goste."
   },
   {
    "naslov": "Savijača sa sirom",
@@ -1676,7 +1784,8 @@
    "oznake": [],
    "cijeli": "ded06b1988cb",
    "naslov_hr": "Savijača sa sirom u puževima",
-   "min": 60
+   "min": 60,
+   "opis_hr": "Kore premazane smjesom od jaja i jogurta, punjene sirom i složene u puževe. Mala pita za dvoje."
   },
   {
    "naslov": "Proteinski smuti",
@@ -1693,7 +1802,8 @@
    ],
    "cijeli": "536a3bcd3844",
    "naslov_hr": "Proteinski smoothie s bananom i crvenim voćem",
-   "min": 5
+   "min": 5,
+   "opis_hr": "Gusti smoothie od mlijeka, proteina u prahu, banane i smrznutog voća, gotov za pet minuta."
   },
   {
    "naslov": "Posna čorba od sočiva",
@@ -1710,7 +1820,8 @@
    ],
    "cijeli": "6c2bf83e44a5",
    "naslov_hr": "Posna čorba od leće",
-   "min": 60
+   "min": 60,
+   "opis_hr": "Gusta čorba od smeđe leće s lukom i mrkvom, malo zgusnuta brašnom. Poslužuje se uz salatu ili turšiju."
   },
   {
    "naslov": "Posni čorbast grašak",
@@ -1727,7 +1838,8 @@
    ],
    "cijeli": "0574565fa417",
    "naslov_hr": "Posni grašak varivo s krumpirom",
-   "min": 60
+   "min": 60,
+   "opis_hr": "Rijetko varivo od graška, mrkve i krumpira, na kraju zgusnuto zaprškom s paprikom."
   },
   {
    "naslov": "Posna boranija",
@@ -1744,7 +1856,8 @@
    ],
    "cijeli": "34ab09d1742f",
    "naslov_hr": "Posno varivo od mahuna",
-   "min": 75
+   "min": 75,
+   "opis_hr": "Mahune kuhane s rajčicom, krumpirom i paprikom, bez zaprške: krumpir sam zgusne varivo."
   },
   {
    "naslov": "Rozen sa makom i plazmom",
@@ -1761,7 +1874,8 @@
    ],
    "cijeli": "727d2f8ab0f0",
    "naslov_hr": "Kolač od oblatni s makom i Plazma keksom",
-   "min": 30
+   "min": 30,
+   "opis_hr": "Kolač bez pečenja: tanke slatke kore slagane naizmjence s kremom od maka i kremom od vrhnja i mljevenog keksa."
   },
   {
    "naslov": "Kocke od plazma keksa, kikiriki putera i čokolade",
@@ -1778,7 +1892,8 @@
    ],
    "cijeli": "9bb6f5b14c33",
    "naslov_hr": "Kocke od keksa, maslaca od kikirikija i čokolade",
-   "min": 30
+   "min": 30,
+   "opis_hr": "Posni slatkiš bez pečenja od tri sastojka: mljeveni keks, tamna čokolada i maslac od kikirikija."
   },
   {
    "naslov": "Rolat sa makom i džemom",
@@ -1793,7 +1908,8 @@
    "oznake": [],
    "cijeli": "468b34972ead",
    "naslov_hr": "Rolat s makom i džemom od malina",
-   "min": 40
+   "min": 40,
+   "opis_hr": "Lagani biskvit s makom punjen džemom od malina i kremom od šlaga, kiselog vrhnja i mljevenog keksa."
   },
   {
    "naslov": "Slani rolat sa punjenim štapićima i mimoza kuglice",
@@ -1808,7 +1924,8 @@
    "oznake": [],
    "cijeli": "82829000f035",
    "naslov_hr": "Slani rolat s punjenim štapićima i mimoza kuglice",
-   "min": 180
+   "min": 180,
+   "opis_hr": "Dva hladna predjela za slavlje: rolat od jogurtnog biskvita sa sirnim nadjevom i slanim štapićima te kuglice od krumpira, salame i sira uvaljane u jaje."
   },
   {
    "naslov": "Posni rolat sa spanaćem",
@@ -1825,7 +1942,8 @@
    ],
    "cijeli": "975c6129b12d",
    "naslov_hr": "Posni slani rolat sa špinatom, porilukom i gljivama",
-   "min": 60
+   "min": 60,
+   "opis_hr": "Kore pečene s preljevom od špinata i ajvarom, zarolane s gljivama i porilukom i ostavljene preko noći u hladnjaku."
   },
   {
    "naslov": "Kolač sa višnjama",
@@ -1840,7 +1958,8 @@
    "oznake": [],
    "cijeli": "0218b5ea8a04",
    "naslov_hr": "Brzi kolač s višnjama",
-   "min": 60
+   "min": 60,
+   "opis_hr": "Prozračni biskvit s jogurtom, posut višnjama i pečen u manjem limu. Jednostavan kolač za svaki dan."
   },
   {
    "naslov": "Mesni rolat sa šampinjonima",
@@ -1855,7 +1974,8 @@
    "oznake": [],
    "cijeli": "b9b2827c9cd4",
    "naslov_hr": "Rolat od mljevenog mesa sa šampinjonima i špinatom",
-   "min": 100
+   "min": 100,
+   "opis_hr": "Mljeveno meso razvaljano kao tijesto, punjeno kačkavaljem, gljivama i špinatom, pa pečeno u foliji. Odlično uz pire."
   },
   {
    "naslov": "Pogača",
@@ -1870,7 +1990,8 @@
    "oznake": [],
    "cijeli": "35867295c32b",
    "naslov_hr": "Pogača s kolutićima, sezamom i lanom",
-   "min": 90
+   "min": 90,
+   "opis_hr": "Svečana pogača od krugova tijesta složenih u vijenac oko kuglice u sredini, posuta sezamom i lanom."
   },
   {
    "naslov": "Slatke palačinke iz rerne",
@@ -1885,7 +2006,8 @@
    "oznake": [],
    "cijeli": "aaae085675b8",
    "naslov_hr": "Palačinke iz pećnice s čokoladnim namazom",
-   "min": 40
+   "min": 40,
+   "opis_hr": "Umjesto pečenja jedne po jedne, tijesto se ispeče u limu, premaže čokoladnim namazom i nareže na rolice."
   },
   {
    "naslov": "Posni ovseni keksići sa kokosom",
@@ -1903,7 +2025,8 @@
    ],
    "cijeli": "1fb869fb344b",
    "naslov_hr": "Posni zobeni keksići s kokosom",
-   "min": 20
+   "min": 20,
+   "opis_hr": "Hrskavi keksići od zobenih pahuljica, kokosa i ulja, zaslađeni medom. Gotovi za dvadesetak minuta."
   },
   {
    "naslov": "Fil pita sa višnjama",
@@ -1918,7 +2041,8 @@
    "oznake": [],
    "cijeli": "8e62dfa7704f",
    "naslov_hr": "Savijača s višnjama i jogurtom",
-   "min": 60
+   "min": 60,
+   "opis_hr": "Rolice od kora premazanih slatkom smjesom od jaja i jogurta, punjene višnjama i pečene dok ne porumene."
   },
   {
    "naslov": "Posna salata sa pasuljem, kukuruzom, lukom...",
@@ -1936,7 +2060,8 @@
    ],
    "cijeli": "df71530d94fb",
    "naslov_hr": "Posna salata od graha i kukuruza",
-   "min": 30
+   "min": 30,
+   "opis_hr": "Šarena salata od crvenog graha, kukuruza, crvenog luka i paprike s jednostavnim preljevom od ulja i octa."
   },
   {
    "naslov": "Dinstano svinjsko meso",
@@ -1951,7 +2076,8 @@
    "oznake": [],
    "cijeli": "13751dd7f417",
    "naslov_hr": "Pirjana svinjetina s paprikom",
-   "min": 120
+   "min": 120,
+   "opis_hr": "Svinjski vrat ili plećka polako pirjani dok ne postanu mekani kao maslac, na kraju kratko prženi i začinjeni paprikom."
   },
   {
    "naslov": "Hleb sa više vrsta brašna",
@@ -1966,7 +2092,8 @@
    "oznake": [],
    "cijeli": "cc14cc98b1f1",
    "naslov_hr": "Kruh od pet vrsta brašna",
-   "min": 90
+   "min": 90,
+   "opis_hr": "Domaći kruh od pšeničnog, ječmenog, heljdinog, raženog i kukuruznog brašna, s hrskavom koricom zapečenom na kraju."
   },
   {
    "naslov": "Bajadera torta",
@@ -1981,7 +2108,8 @@
    "oznake": [],
    "cijeli": "7a635fd52dbe",
    "naslov_hr": "Bajadera torta",
-   "min": 60
+   "min": 60,
+   "opis_hr": "Torta bez pečenja po uzoru na poznatu bombonijeru: podloga od keksa, krema s orasima i lješnjacima, čokoladna krema i ganache."
   },
   {
    "naslov": "Vazdušaste posne kiflice",
@@ -1998,7 +2126,8 @@
    ],
    "cijeli": "fcf7a6f41baf",
    "naslov_hr": "Prozračne posne kiflice s ajvarom",
-   "min": 60
+   "min": 60,
+   "opis_hr": "Mekane dizane kiflice bez jaja i mlijeka, punjene ajvarom i veganskim sirom, premazane uljem s malo kurkume."
   },
   {
    "naslov": "Jednostavan rolat sa bananom",
@@ -2010,7 +2139,8 @@
    "datum": "2026-12-06T15:33:25Z",
    "dodano": "2026-12-06T15:33:25Z",
    "vrsta": "kolaci",
-   "oznake": []
+   "oznake": [],
+   "naslov_hr": "Jednostavan rolat s bananom"
   },
   {
    "naslov": "Pileće šnicle u kremastom sosu od pečene bundeve, šampinjona i parmezana",
@@ -2026,7 +2156,8 @@
     "brzo"
    ],
    "cijeli": "0e8a72dbb542",
-   "naslov_hr": "Piletina u kremastom umaku od bundeve, gljiva i parmezana"
+   "naslov_hr": "Piletina u kremastom umaku od bundeve, gljiva i parmezana",
+   "opis_hr": "Pileći odresci iz air fryera u gustom umaku od pečene bundeve, šampinjona i parmezana. Bundevu je dobro ispeći unaprijed."
   },
   {
    "komentara": 2,
@@ -2041,7 +2172,8 @@
    "oznake": [],
    "cijeli": "71d8598f73af",
    "naslov_hr": "Latkes (hrskave pogačice od krumpira)",
-   "min": 70
+   "min": 70,
+   "opis_hr": "Hrskave pržene pogačice od naribanog krumpira i luka. Tajna je u dobro iscijeđenom krumpiru i sačuvanom škrobu."
   },
   {
    "naslov": "Čokoladne štangice",
@@ -2055,7 +2187,8 @@
    "vrsta": "kolaci",
    "oznake": [],
    "cijeli": "2ff264a9f98c",
-   "naslov_hr": "Čokoladne štanglice s orašastim plodovima i suhim voćem"
+   "naslov_hr": "Čokoladne štanglice s orašastim plodovima i suhim voćem",
+   "opis_hr": "Gusto, žvakavo pecivo puno orašastih plodova, suhog voća i čokolade, povezano medenim sirupom. Podsjeća na panforte."
   },
   {
    "naslov": "Ušećereni bademi s cimetom",
@@ -2069,7 +2202,8 @@
    "vrsta": "kolaci",
    "oznake": [],
    "cijeli": "36fee290bbad",
-   "naslov_hr": "Ušećereni bademi s cimetom"
+   "naslov_hr": "Ušećereni bademi s cimetom",
+   "opis_hr": "Bademi karamelizirani u šećeru s cimetom i vanilijom, kao sa sajma. Od ove količine ispadnu dvije staklenke od 350 ml."
   },
   {
    "naslov": "Honey Dijon Slow Cooker Meatballs",
@@ -2083,7 +2217,8 @@
    "oznake": [],
    "cijeli": "8d569f6515ef",
    "naslov_hr": "Pureće ćufte u umaku od meda i senfa (spori lonac)",
-   "min": 200
+   "min": 200,
+   "opis_hr": "Mekane pureće ćufte s posnim sirom, kuhane u sporom loncu u slatko-ljutom umaku od dijon senfa i meda."
   },
   {
    "naslov": "Posna sarma na Marinin način 😀",
@@ -2099,7 +2234,8 @@
    ],
    "cijeli": "a5b5f20ba3d4",
    "naslov_hr": "Posna sarma s tunom, pšenicom i rižom",
-   "min": 420
+   "min": 420,
+   "opis_hr": "Sarma za post punjena rižom, pšenicom, tunom i povrćem, kuhana polako 6–7 sati. Od ove količine ispadne 27 srednjih sarmi."
   },
   {
    "komentara": 64,
@@ -2116,7 +2252,8 @@
    ],
    "cijeli": "4f1eb454b347",
    "naslov_hr": "Piletina u umaku od meda i češnjaka",
-   "min": 30
+   "min": 30,
+   "opis_hr": "Komadići piletine u ljepljivom slatko-slanom umaku, gotovi za pola sata. Odlično uz rižu."
   },
   {
    "komentara": 1,
@@ -2131,7 +2268,8 @@
    "oznake": [],
    "cijeli": "a0a746cca985",
    "naslov_hr": "Juha od puretine s tjesteninom",
-   "min": 120
+   "min": 120,
+   "opis_hr": "Juha od ostataka pečene puretine: kosti se zapeku za jači okus, a u juhu idu povrće, začinsko bilje i tjestenina."
   },
   {
    "naslov": "Kornfleks hrpice",
@@ -2147,7 +2285,8 @@
     "brzo"
    ],
    "cijeli": "7b0dbae155d1",
-   "naslov_hr": "Čokoladne hrpice s kornfleksom i bademima"
+   "naslov_hr": "Čokoladne hrpice s kornfleksom i bademima",
+   "opis_hr": "Slatkiš bez pečenja od četiri sastojka: otopljena čokolada, kornfleks, bademi i kokos, gotovo za četvrt sata."
   },
   {
    "komentara": 62,
@@ -2162,7 +2301,8 @@
    "oznake": [],
    "cijeli": "17732720fd15",
    "naslov_hr": "Pita od batata",
-   "min": 220
+   "min": 220,
+   "opis_hr": "Američka jesenska pita: gotova kora punjena glatkom kremom od pečenog batata s cimetom i muškatnim oraščićem."
   },
   {
    "komentara": 161,
@@ -2179,7 +2319,8 @@
    ],
    "cijeli": "e642a46c4e92",
    "naslov_hr": "Domaći makaroni sa sirom",
-   "min": 25
+   "min": 25,
+   "opis_hr": "Makaroni u gustom umaku od cheddara, napravljeni u jednom loncu za dvadesetak minuta. Može se i zapeći."
   },
   {
    "naslov": "Banana bred",
@@ -2193,7 +2334,8 @@
    "vrsta": "kolaci",
    "oznake": [],
    "cijeli": "6a887b984e23",
-   "naslov_hr": "Banana kruh s čokoladom (po banani)"
+   "naslov_hr": "Banana kruh s čokoladom (po banani)",
+   "opis_hr": "Banana kruh čije su mjere zadane po jednoj banani, pa ga lako prilagodiš koliko god prezrelih banana imaš. Navedeno je za 4 banane."
   },
   {
    "naslov": "Studentski wok",
@@ -2207,7 +2349,8 @@
    "vrsta": "glavna",
    "oznake": [],
    "cijeli": "c170c86daa64",
-   "naslov_hr": "Studentski wok s povrćem i kikirikijem"
+   "naslov_hr": "Studentski wok s povrćem i kikirikijem",
+   "opis_hr": "Brzo prženo povrće s kikirikijem, đumbirom i slatko-kiselim umakom, uz basmati rižu. Po želji s piletinom ili ananasom."
   },
   {
    "komentara": 48,
@@ -2222,7 +2365,8 @@
    "oznake": [],
    "cijeli": "f8a771c6e252",
    "naslov_hr": "Dvaput pečeni krumpiri sa slaninom i cheddarom",
-   "min": 90
+   "min": 90,
+   "opis_hr": "Pečeni krumpiri izdubljeni, punjeni kremastim pireom sa slaninom, mladim lukom i sirom, pa ponovno zapečeni."
   },
   {
    "komentara": 12,
@@ -2237,7 +2381,8 @@
    "oznake": [],
    "cijeli": "6cfda0513e84",
    "naslov_hr": "Slojevita salata s kukuruznim kruhom",
-   "min": 40
+   "min": 40,
+   "opis_hr": "Američka salata u slojevima: kockice domaćeg kukuruznog kruha, povrće, grah i cheddar, prelivene ranch umakom od majoneze i jogurta."
   },
   {
    "naslov": "Bijeli pašta fažol",
@@ -2251,7 +2396,8 @@
    "vrsta": "glavna",
    "oznake": [],
    "cijeli": "7a867f131387",
-   "naslov_hr": "Bijeli pasta fažol sa špinatom"
+   "naslov_hr": "Bijeli pasta fažol sa špinatom",
+   "opis_hr": "Gusta juha od bijelog graha, tjestenine i špinata, zaobljena vrhnjem za kuhanje. Gotova za pola sata."
   },
   {
    "naslov": "Cimet rolice s višnjama i Lino Ladom White Chocolate",
@@ -2277,7 +2423,8 @@
    "vrsta": "juhe",
    "oznake": [],
    "cijeli": "b1d8747d3211",
-   "naslov_hr": "Krumpir paprikaš s piletinom"
+   "naslov_hr": "Krumpir paprikaš s piletinom",
+   "opis_hr": "Rijetki paprikaš od krumpira, mrkve i piletine, zgusnut zaprškom s paprikom. Domaće jelo na žlicu."
   },
   {
    "naslov": "Mini pica",
@@ -2293,7 +2440,8 @@
     "brzo"
    ],
    "cijeli": "1e0b8c1a2dc7",
-   "naslov_hr": "Mini pizze od jogurtnog tijesta"
+   "naslov_hr": "Mini pizze od jogurtnog tijesta",
+   "opis_hr": "Brze male pizze bez kvasca: tijesto od jogurta i brašna, kečap, parizer i kačkavalj. Za 10 minuta u pećnici."
   },
   {
    "naslov": "Buhtle",
@@ -2307,7 +2455,8 @@
    "vrsta": "kolaci",
    "oznake": [],
    "cijeli": "943cd49546c4",
-   "naslov_hr": "Buhtle s pekmezom"
+   "naslov_hr": "Buhtle s pekmezom",
+   "opis_hr": "Mekane dizane buhtle punjene pekmezom ili džemom, pečene jedna uz drugu u limu."
   },
   {
    "naslov": "Marmelada od dunja",
@@ -2321,7 +2470,8 @@
    "oznake": [],
    "cijeli": "f945059b92c9",
    "naslov_hr": "Marmelada od dunja",
-   "min": 150
+   "min": 150,
+   "opis_hr": "Glatka marmelada od dunja bez dodanog želirnog sredstva: pektin se izvuče iz kora i koštica. Od ove količine ispadnu oko 3 staklenke od 580 ml."
   },
   {
    "naslov": "Pica sa domacim pelat sosom",
@@ -2373,7 +2523,8 @@
    "vrsta": "kolaci",
    "oznake": [],
    "cijeli": "d4847dca4ab6",
-   "naslov_hr": "Čokoladne krafne punjene ganacheom"
+   "naslov_hr": "Čokoladne krafne punjene ganacheom",
+   "opis_hr": "Kakao tijesto prženo u kvadratićima (kao beignets), punjeno kremom od čokolade s malo kave. Tijesto i krema mogu se pripremiti dan ranije."
   },
   {
    "naslov": "Bezglutenski hleb (pirinač, heljda, proso)",
@@ -2387,7 +2538,8 @@
    "vrsta": "kruh",
    "oznake": [],
    "cijeli": "a5d8c80e1cd3",
-   "naslov_hr": "Bezglutenski kruh od riže, heljde i prosa"
+   "naslov_hr": "Bezglutenski kruh od riže, heljde i prosa",
+   "opis_hr": "Mali kruh bez glutena od tri vrste brašna, povezan psyllium ljuskicama. Stane u kalup od oko 28 × 7 cm."
   },
   {
    "naslov": "Cimet rolice",
@@ -2401,7 +2553,8 @@
    "oznake": [],
    "cijeli": "990f94c9865e",
    "naslov_hr": "Cimet rolice s kiselim tijestom",
-   "min": 480
+   "min": 480,
+   "opis_hr": "Bogate rolice od tijesta s maslacem, dignute prirodnim kvasom (starterom) i prelivene kremom od krem sira. Planiraj dva dana."
   },
   {
    "naslov": "Mekane aromatične i sočne kremenadle",
@@ -2415,7 +2568,8 @@
    "oznake": [],
    "cijeli": "d312ec687bb8",
    "naslov_hr": "Mekane i sočne krmenadle iz pećnice",
-   "min": 75
+   "min": 75,
+   "opis_hr": "Krmenadle najprije zapečene na tavi, a zatim pečene pod folijom s paprikom i ružmarinom, da ostanu sočne."
   },
   {
    "naslov": "Vazdušasti slani mafini",
@@ -2431,7 +2585,8 @@
    ],
    "cijeli": "e0bf0d93522c",
    "naslov_hr": "Prozračni slani mafini sa suhomesnatim",
-   "min": 30
+   "min": 30,
+   "opis_hr": "Brzi slani mafini od jaja, jogurta i brašna s komadićima suhomesnatog po želji. Za doručak ili užinu."
   },
   {
    "naslov": "Hrskave pržene sipice (bobići)",
@@ -2447,7 +2602,8 @@
    ],
    "cijeli": "0dcdf2fe2d1a",
    "naslov_hr": "Hrskave pržene sipice (bobići)",
-   "min": 20
+   "min": 20,
+   "opis_hr": "Male sipice ili lignjice uvaljane u brašno i kratko pržene, posute solju tek nakon prženja i poslužene s limunom."
   },
   {
    "naslov": "Sočni kolač s jabukama i jogurtom",
@@ -2461,7 +2617,8 @@
    "vrsta": "kolaci",
    "oznake": [],
    "cijeli": "ec932ebe3d75",
-   "naslov_hr": "Sočni kolač s jabukama i jogurtom"
+   "naslov_hr": "Sočni kolač s jabukama i jogurtom",
+   "opis_hr": "Jednostavan kolač od jogurta s kockicama jabuke i cimetom, u tijestu i na vrhu. Peče se manje od sat vremena."
   },
   {
    "naslov": "Stracciatella kocke",
@@ -2475,7 +2632,8 @@
    "vrsta": "glavna",
    "oznake": [],
    "cijeli": "6377b03d4e4c",
-   "naslov_hr": "Stracciatella kocke"
+   "naslov_hr": "Stracciatella kocke",
+   "opis_hr": "Kakao biskvit, bijela krema od mascarponea, čokoladna krema od pudinga i šlag s ribanom čokoladom. Najbolje odstoji preko noći."
   },
   {
    "naslov": "Sočni čokoladni brownies s lješnjacima",
@@ -2503,7 +2661,8 @@
     "brzo"
    ],
    "cijeli": "609f611bc925",
-   "naslov_hr": "Vegetarijanske punjene paprike iz air fryera"
+   "naslov_hr": "Vegetarijanske punjene paprike iz air fryera",
+   "opis_hr": "Paprike punjene lećom, rižom, kukuruzom, tikvicama i sirom, zapečene u air fryeru za pola sata."
   },
   {
    "naslov": "Ražnjići s mesnim okruglicama",
@@ -2519,7 +2678,8 @@
     "brzo"
    ],
    "cijeli": "12d11721814d",
-   "naslov_hr": "Ražnjići od mesnih okruglica u lisnatom tijestu"
+   "naslov_hr": "Ražnjići od mesnih okruglica u lisnatom tijestu",
+   "opis_hr": "Okruglice od junetine s kockicom cheddara u sredini, isprepletene trakom lisnatog tijesta na ražnjiću i pečene u air fryeru."
   },
   {
    "naslov": "Hrskavi štapići od ramen rezanaca",
@@ -2535,7 +2695,8 @@
     "brzo"
    ],
    "cijeli": "47124e106146",
-   "naslov_hr": "Hrskavi štapići od instant rezanaca"
+   "naslov_hr": "Hrskavi štapići od instant rezanaca",
+   "opis_hr": "Grickalica od tri sastojka: zdrobljeni instant rezanci povezani jajetom i začinom, ispečeni u air fryeru kao pomfrit."
   },
   {
    "naslov": "Hrskavi čips od tjestenine",
@@ -2551,7 +2712,8 @@
     "brzo"
    ],
    "cijeli": "9b943b8bf4fc",
-   "naslov_hr": "Hrskavi čips od tjestenine"
+   "naslov_hr": "Hrskavi čips od tjestenine",
+   "opis_hr": "Kuhana kratka tjestenina s parmezanom i začinom, zapečena u air fryeru dok ne postane hrskava grickalica."
   },
   {
    "naslov": "Air fryer döner kebab",
@@ -2567,7 +2729,8 @@
     "brzo"
    ],
    "cijeli": "4346e5c14d84",
-   "naslov_hr": "Domaći döner kebab iz air fryera"
+   "naslov_hr": "Domaći döner kebab iz air fryera",
+   "opis_hr": "Mljevena puretina ili piletina razvaljana u tanke listove, pečena u air fryeru i natrgana kao meso s ražnja. Za tortilje ili lepinje."
   },
   {
    "naslov": "Tandoori pileći ražnjići iz air fryera",
@@ -2583,7 +2746,8 @@
     "brzo"
    ],
    "cijeli": "fa0c114f3b05",
-   "naslov_hr": "Tandoori pileći ražnjići iz air fryera"
+   "naslov_hr": "Tandoori pileći ražnjići iz air fryera",
+   "opis_hr": "Piletina marinirana u grčkom jogurtu s đumbirom i začinima, pečena na ražnjićima u air fryeru i poslužena uz rižu."
   },
   {
    "naslov": "Zamotuljci od srdela na brusketama",
@@ -2597,7 +2761,8 @@
    "vrsta": "glavna",
    "oznake": [],
    "cijeli": "7e865d256de8",
-   "naslov_hr": "Smotuljci od srdela na bruschettama s tapenadom"
+   "naslov_hr": "Smotuljci od srdela na bruschettama s tapenadom",
+   "opis_hr": "Fileti srdela punjeni mrvicama s češnjakom i limunom, zarolani s rikolom i zapečeni, posluženi na fokači s tapenadom od sušenih rajčica."
   },
   {
    "naslov": "Hrskavi čips od tikvica iz air fryera",
@@ -2611,7 +2776,8 @@
    "vrsta": "predjela",
    "oznake": [],
    "cijeli": "5b3da80420d6",
-   "naslov_hr": "Hrskavi čips od tikvica iz air fryera"
+   "naslov_hr": "Hrskavi čips od tikvica iz air fryera",
+   "opis_hr": "Tanki kolutići tikvice pohani u panko mrvicama s parmezanom i pečeni u air fryeru. Grickalica uz umak po izboru."
   },
   {
    "naslov": "Pečene mahune s gljivama i crvenim lukom",
@@ -2627,7 +2793,8 @@
     "brzo"
    ],
    "cijeli": "cedaf4589c84",
-   "naslov_hr": "Pečene mahune s gljivama i crvenim lukom"
+   "naslov_hr": "Pečene mahune s gljivama i crvenim lukom",
+   "opis_hr": "Brzi topli prilog iz air fryera: mahune, šampinjoni i crveni luk s malo maslinovog ulja i začina."
   },
   {
    "naslov": "Složenac od tune",
@@ -2643,7 +2810,8 @@
     "brzo"
    ],
    "cijeli": "898eb77d4184",
-   "naslov_hr": "Složenac od tune i tjestenine"
+   "naslov_hr": "Složenac od tune i tjestenine",
+   "opis_hr": "Kuhana tjestenina s tunom, kukuruzom, rajčicom, kaparima i maslinama, zapečena sa sirom u air fryeru."
   },
   {
    "naslov": "Mac & cheese s povrćem",
@@ -2659,7 +2827,8 @@
     "brzo"
    ],
    "cijeli": "e61aa924bfef",
-   "naslov_hr": "Tjestenina sa sirom i povrćem iz air fryera"
+   "naslov_hr": "Tjestenina sa sirom i povrćem iz air fryera",
+   "opis_hr": "Mac & cheese u jednoj posudi: tjestenina se peče izravno u mlijeku i vrhnju zajedno s brokulom, graškom i mrkvom."
   },
   {
    "naslov": "Hrskava pikantna piletina",
@@ -2675,7 +2844,8 @@
     "brzo"
    ],
    "cijeli": "9716bbda9a41",
-   "naslov_hr": "Hrskava pikantna piletina iz air fryera"
+   "naslov_hr": "Hrskava pikantna piletina iz air fryera",
+   "opis_hr": "Komadi pilećeg filea u tankoj ljutoj panadi od mrvica i začina, pečeni u air fryeru za desetak minuta."
   },
   {
    "naslov": "Pileća krilca s medom i sezamom",
@@ -2689,7 +2859,8 @@
    "vrsta": "glavna",
    "oznake": [],
    "cijeli": "f580d4d10342",
-   "naslov_hr": "Pileća krilca s medom i sezamom"
+   "naslov_hr": "Pileća krilca s medom i sezamom",
+   "opis_hr": "Hrskava ljuta krilca iz air fryera, premazana ljepljivim umakom od meda, soje i sezamovog ulja."
   },
   {
    "naslov": "Losos i tris grahorica",
@@ -2703,7 +2874,8 @@
    "vrsta": "predjela",
    "oznake": [],
    "cijeli": "aa44c5f15ea8",
-   "naslov_hr": "Losos s tri vrste mahunarki"
+   "naslov_hr": "Losos s tri vrste mahunarki",
+   "opis_hr": "Losos s hrskavom kožicom na kremi od bijelog graha s curryjem, uz bob u umaku od soje i meda i tanke trake mahuna."
   },
   {
    "naslov": "Artičoke s graškom",
@@ -2719,7 +2891,8 @@
    ],
    "cijeli": "073089e6ab84",
    "naslov_hr": "Artičoke s graškom",
-   "min": 60
+   "min": 60,
+   "opis_hr": "Dalmatinsko proljetno jelo: artičoke punjene mrvicama, češnjakom i peršinom, polako kuhane na podlozi od graška."
   },
   {
    "naslov": "Ratatuj",
@@ -2736,7 +2909,8 @@
    ],
    "cijeli": "09ad38d8e661",
    "naslov_hr": "Ratatouille od ljetnog povrća",
-   "min": 25
+   "min": 25,
+   "opis_hr": "Pirjano povrće na maslinovom ulju: patlidžan, tikvice, paprika i rajčica s bosiljkom. Gotovo za 25 minuta."
   },
   {
    "naslov": "Juha od cikle",
@@ -2750,7 +2924,8 @@
    "oznake": [],
    "cijeli": "d1f2e484dd08",
    "naslov_hr": "Krem juha od cikle",
-   "min": 60
+   "min": 60,
+   "opis_hr": "Jarko crvena juha od cikle, krumpira i mrkve s koprom, izmiksana u glatku kremu."
   },
   {
    "naslov": "Usoljena crvena paprika",
@@ -2764,7 +2939,8 @@
    "oznake": [],
    "cijeli": "cdfbc905fcf6",
    "naslov_hr": "Usoljena mljevena crvena paprika",
-   "min": 60
+   "min": 60,
+   "opis_hr": "Najjednostavnija zimnica od dva sastojka: mljevena crvena paprika sa solju, za umake, variva i gulaše preko zime."
   },
   {
    "naslov": "Pirjano povrće za đuveč",
@@ -2778,7 +2954,8 @@
    "oznake": [],
    "cijeli": "e3dfe797353f",
    "naslov_hr": "Pirjano povrće za đuveč (zimnica)",
-   "min": 60
+   "min": 60,
+   "opis_hr": "Rajčica, paprika i tikvice ili patlidžan pirjani i spremljeni u staklenke, kao gotova osnova za đuveč preko zime."
   }
  ]
 }

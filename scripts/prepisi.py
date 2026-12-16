@@ -162,6 +162,7 @@ def main():
         (DIR / f"{r_id}.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), "utf-8")
         r["cijeli"] = r_id
         r["naslov_hr"] = out["naslov"]
+        r["opis_hr"] = out.get("uvod", "")
         if out["min"] and not r.get("min"):
             r["min"] = out["min"]
 

@@ -18,6 +18,10 @@ import unicodedata
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
+from pathlib import Path as _P
+
+sys.path.insert(0, str(_P(__file__).resolve().parent))
+from hrvatski import hrvatski  # noqa: E402
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -342,6 +346,7 @@ def budget_bytes(seen):
 
 
 FIREBASE_PROJEKT = "recepti-50ad5"
+SRPSKI = {"Recepti.com"}  # stranice na srpskom
 POZNATI = {"coolinarika.com": "Coolinarika", "recepti.com": "Recepti.com", "kuhaj.hr": "Kuhaj.hr", "budgetbytes.com": "Budget Bytes"}
 
 
@@ -465,6 +470,17 @@ def main():
 
     granica = NOW - dt.timedelta(days=KEEP_DAYS)
     # Napisani recepti i odobreni prijedlozi ostaju trajno; ostali nestaju nakon KEEP_DAYS.
+    # Hrvatski na karticama: napisani recepti dobiju opis iz uvoda,
+    # a nenapisani sa srpskih stranica naslov s hrvatskim riječima.
+    for r in recepti.values():
+        if r.get("cijeli") and not r.get("opis_hr"):
+            try:
+                r["opis_hr"] = json.loads((DATA.parent / "r" / f"{r['cijeli']}.json").read_text("utf-8")).get("uvod", "")
+            except (OSError, ValueError):
+                pass
+        if not r.get("cijeli") and r.get("izvor") in SRPSKI and not r.get("naslov_hr"):
+            r["naslov_hr"] = hrvatski(r["naslov"])
+
     trajni = [r for r in recepti.values() if r.get("cijeli") or r.get("predlozeno")]
     ostali = [r for r in recepti.values() if not (r.get("cijeli") or r.get("predlozeno"))
               and (parse_date(r.get("dodano")) or NOW) >= granica]
