@@ -1,13 +1,85 @@
 {
- "osvjezeno": "2026-12-15T06:28:36Z",
+ "osvjezeno": "2026-12-16T05:29:41Z",
  "izvori": {
   "Coolinarika": 0,
-  "Recepti.com": 9,
+  "Recepti.com": 6,
   "Kuhaj.hr": 0,
-  "Budget Bytes": 1,
+  "Budget Bytes": 0,
   "Prijedlozi": 0
  },
  "recepti": [
+  {
+   "naslov": "Domaće taljatele",
+   "opis": "Recept za Domaće taljatele. Za spremanje peciva neophodno je pripremiti jaja, brašno, so.",
+   "url": "https://www.recepti.com/kuvar/pite-i-testa/63313-domace-taljatele",
+   "izvor": "Recepti.com",
+   "kat": "  pite i testa",
+   "kat_izvora": "kruh",
+   "datum": "2026-12-16T05:29:41Z",
+   "dodano": "2026-12-16T05:29:41Z",
+   "vrsta": "kruh",
+   "oznake": []
+  },
+  {
+   "naslov": "Cimet rolnice",
+   "opis": "Recept za Cimet rolnice. Za spremanje peciva neophodno je pripremiti brašno, mleko, vodu, maslac, jaja.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63312-cimet-rolnice",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-16T05:29:41Z",
+   "dodano": "2026-12-16T05:29:41Z",
+   "vrsta": "kolaci",
+   "oznake": []
+  },
+  {
+   "naslov": "Tijanin savršen hleb",
+   "opis": "Recept za Tijanin savršen hleb. Za spremanje peciva neophodno je pripremiti brašno, vodu, kvasac, so.",
+   "url": "https://www.recepti.com/kuvar/pite-i-testa/63311-tijanin-savrsen-hleb",
+   "izvor": "Recepti.com",
+   "kat": "  pite i testa",
+   "kat_izvora": "kruh",
+   "datum": "2026-12-16T05:29:41Z",
+   "dodano": "2026-12-16T05:29:41Z",
+   "vrsta": "kruh",
+   "oznake": []
+  },
+  {
+   "naslov": "Lisnate ružice sa džemom",
+   "opis": "Recept za Lisnate ružice sa džemom. Za spremanje peciva neophodno je pripremiti jaja, mleko, brašno, ulje, šećer, so, kvasac, margarin, džem.",
+   "url": "https://www.recepti.com/kuvar/pite-i-testa/63310-lisnate-ruzice-sa-dzemom",
+   "izvor": "Recepti.com",
+   "kat": "  pite i testa",
+   "kat_izvora": "kruh",
+   "datum": "2026-12-16T05:29:41Z",
+   "dodano": "2026-12-16T05:29:41Z",
+   "vrsta": "kruh",
+   "oznake": []
+  },
+  {
+   "naslov": "Vafli sa bundevom",
+   "opis": "Recept za Vafli sa bundevom. Za spremanje poslastice neophodno je pripremiti jaja, bundevu, šećer, vanil šećer, ulje, mleko, brašno, prašak za peciva, cimet.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63309-vafli-sa-bundevom",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-16T05:29:41Z",
+   "dodano": "2026-12-16T05:29:41Z",
+   "vrsta": "kolaci",
+   "oznake": []
+  },
+  {
+   "naslov": "Krem potaž od šargarepe i celera sa *krutonima* od sira",
+   "opis": "Recept za Krem potaž od šargarepe i celera sa *krutonima* od sira. Za spremanje potaža neophodno je pripremiti šargarepu, celer, krompir, luk, vodu, začin, so, biber, ulje, sir.",
+   "url": "https://www.recepti.com/kuvar/supe-i-corbe/63308-krem-potaz-od-sargarepe-i-celera-sa-krutonima-od-sira",
+   "izvor": "Recepti.com",
+   "kat": "  supe i corbe",
+   "kat_izvora": "juhe",
+   "datum": "2026-12-16T05:29:41Z",
+   "dodano": "2026-12-16T05:29:41Z",
+   "vrsta": "juhe",
+   "oznake": []
+  },
   {
    "naslov": "Pogača sa jogurtom",
    "opis": "Recept za Pogaču sa jogurtom. Za spremanje pogače neophodno je pripremiti brašno, jogurt, ulje, prašak za pecivo, so, šećer.",
