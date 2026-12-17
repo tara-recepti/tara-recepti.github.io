@@ -1,13 +1,24 @@
 {
- "osvjezeno": "2026-12-16T05:29:41Z",
+ "osvjezeno": "2026-12-17T05:31:24Z",
  "izvori": {
   "Coolinarika": 0,
-  "Recepti.com": 6,
+  "Recepti.com": 0,
   "Kuhaj.hr": 0,
-  "Budget Bytes": 0,
+  "Budget Bytes": 1,
   "Prijedlozi": 0
  },
  "recepti": [
+  {
+   "naslov": "Grape Jelly Meatballs",
+   "url": "https://www.budgetbytes.com/grape-jelly-meatballs/",
+   "izvor": "Budget Bytes",
+   "opis": "These easy Grape Jelly Meatballs are coated in a sweet and tangy three-ingredient sauce. Make them in the slow cooker or on the stovetop!",
+   "kat": "Appetizer Recipes Beef Recipes Beef Slow Cooker Recipes Budget Friendly Meal Prep Ideas Christmas Recipes Dairy Free Recipes Fall Recipes Holiday Recipes Meat Recipes New Year's Eve Pork Recipes Pork ",
+   "datum": "2026-12-16T14:30:00Z",
+   "dodano": "2026-12-17T05:31:24Z",
+   "vrsta": "predjela",
+   "oznake": []
+  },
   {
    "naslov": "Domaće taljatele",
    "opis": "Recept za Domaće taljatele. Za spremanje peciva neophodno je pripremiti jaja, brašno, so.",
@@ -23,19 +34,6 @@
    "cijeli": "d7b201b3272c",
    "opis_hr": "Jaja, brašno i sol. Ništa više ne treba za domaću tjesteninu koja se reže nožem i kuha za par minuta.",
    "min": 90
-  },
-  {
-   "naslov": "Cimet rolnice",
-   "opis": "Recept za Cimet rolnice. Za spremanje peciva neophodno je pripremiti brašno, mleko, vodu, maslac, jaja.",
-   "url": "https://www.recepti.com/kuvar/kolaci/63312-cimet-rolnice",
-   "izvor": "Recepti.com",
-   "kat": "  kolaci",
-   "kat_izvora": "kolaci",
-   "datum": "2026-12-16T05:29:41Z",
-   "dodano": "2026-12-16T05:29:41Z",
-   "vrsta": "kolaci",
-   "oznake": [],
-   "naslov_hr": "Cimet rolice"
   },
   {
    "naslov": "Tijanin savršen hleb",
@@ -79,7 +77,9 @@
    "datum": "2026-12-16T05:29:41Z",
    "dodano": "2026-12-16T05:29:41Z",
    "vrsta": "kolaci",
-   "oznake": [],
+   "oznake": [
+    "brzo"
+   ],
    "naslov_hr": "Vafli s bundevom",
    "cijeli": "294c38c92881",
    "opis_hr": "Mekani vafli s pečenom bundevom i cimetom, gotovi za pola sata.",
@@ -100,6 +100,19 @@
    "cijeli": "6aa4e45baeac",
    "opis_hr": "Gusta, glatka juha od mrkve, celera i krumpira, a na vrh ide šaka hrskavog sušenog sira.",
    "min": 40
+  },
+  {
+   "naslov": "Cimet rolnice",
+   "opis": "Recept za Cimet rolnice. Za spremanje peciva neophodno je pripremiti brašno, mleko, vodu, maslac, jaja.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63312-cimet-rolnice",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-16T05:29:41Z",
+   "dodano": "2026-12-16T05:29:41Z",
+   "vrsta": "kolaci",
+   "oznake": [],
+   "naslov_hr": "Cimet rolice"
   },
   {
    "naslov": "Pogača sa jogurtom",
@@ -144,6 +157,7 @@
    "dodano": "2026-12-15T06:28:36Z",
    "vrsta": "kruh",
    "oznake": [
+    "brzo",
     "posno"
    ],
    "naslov_hr": "Posne slane bombice s tunjevinom",
@@ -197,7 +211,9 @@
    "datum": "2026-12-15T06:28:36Z",
    "dodano": "2026-12-15T06:28:36Z",
    "vrsta": "kolaci",
-   "oznake": [],
+   "oznake": [
+    "brzo"
+   ],
    "naslov_hr": "Čokoladni trokuti s napuhanom rižom",
    "cijeli": "5821c6235909",
    "opis_hr": "Otopljena čokolada i napuhana riža, stisnuto u kalup i izrezano. Gotovo za četvrt sata, bez pečenja.",
@@ -263,7 +279,9 @@
    "datum": "2026-12-14T14:30:00Z",
    "dodano": "2026-12-15T06:28:36Z",
    "vrsta": "glavna",
-   "oznake": [],
+   "oznake": [
+    "brzo"
+   ],
    "cijeli": "5e1103807291",
    "naslov_hr": "Svinjski file u slanini iz air fryera",
    "opis_hr": "Svinjski file premazan senfom i začinima, omotan slaninom i pečen u air fryeru 20 minuta. Slanina postane hrskava, a meso ostane sočno.",
