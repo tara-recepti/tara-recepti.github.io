@@ -1,13 +1,146 @@
 {
- "osvjezeno": "2026-12-17T05:31:24Z",
+ "osvjezeno": "2026-12-18T05:29:29Z",
  "izvori": {
-  "Coolinarika": 0,
-  "Recepti.com": 0,
+  "Coolinarika": 1,
+  "Recepti.com": 9,
   "Kuhaj.hr": 0,
-  "Budget Bytes": 1,
+  "Budget Bytes": 0,
   "Prijedlozi": 0
  },
  "recepti": [
+  {
+   "naslov": "Posne kiflice sa majonezom",
+   "opis": "Recept za Posne kiflice sa majonezom. Za spremanje kiflice neophodno je pripremiti brašno, so, vodu, šećer, kvasac, majonez, ulje, ajvar, biljni kačkavalj.",
+   "url": "https://www.recepti.com/kuvar/pite-i-testa/63322-posne-kiflice-sa-majonezom",
+   "izvor": "Recepti.com",
+   "kat": "  pite i testa",
+   "kat_izvora": "kruh",
+   "datum": "2026-12-18T05:29:29Z",
+   "dodano": "2026-12-18T05:29:29Z",
+   "vrsta": "kruh",
+   "oznake": [
+    "posno"
+   ],
+   "naslov_hr": "Posne kiflice s majonezom"
+  },
+  {
+   "naslov": "Posne pitice sa tikvicama",
+   "opis": "Recept za Posne pitice sa tikvicama. Za spremanje peciva neophodno je pripremiti kore, tikvice, praziluk, so, biber, ulje, kiselu vodu, prašak za pecivo.",
+   "url": "https://www.recepti.com/kuvar/pite-i-testa/63321-posne-pitice-sa-tikvicama",
+   "izvor": "Recepti.com",
+   "kat": "  pite i testa",
+   "kat_izvora": "kruh",
+   "datum": "2026-12-18T05:29:29Z",
+   "dodano": "2026-12-18T05:29:29Z",
+   "vrsta": "kruh",
+   "oznake": [
+    "posno"
+   ],
+   "naslov_hr": "Posne pitice s tikvicama"
+  },
+  {
+   "naslov": "Prelivena pita sa jabukama i orasima",
+   "opis": "Recept za Prelivenu pitu sa jabukama i orasima. Za spremanje pite neophodno je pripremiti kore, jabuke, orah, cimet, margarin, ulje, šećer, vodu, sok.",
+   "url": "https://www.recepti.com/kuvar/pite-i-testa/63320-prelivena-pita-sa-jabukama-i-orasima",
+   "izvor": "Recepti.com",
+   "kat": "  pite i testa",
+   "kat_izvora": "kruh",
+   "datum": "2026-12-18T05:29:29Z",
+   "dodano": "2026-12-18T05:29:29Z",
+   "vrsta": "kruh",
+   "oznake": [],
+   "naslov_hr": "Prelivena pita s jabukama i orasima"
+  },
+  {
+   "naslov": "Jelo od mesa i povrća iz rerne",
+   "opis": "Recept za Jelo od mesa i povrća iz rerne. Za spremanje ovog jela neophodno je pripremiti meso, krompir, papriku, paradajz, šargarepu, beli luk, ulje, so, biber, začin, papriku.",
+   "url": "https://www.recepti.com/kuvar/glavna-jela/63319-jelo-od-mesa-i-povrca-iz-rerne",
+   "izvor": "Recepti.com",
+   "kat": "  glavna jela",
+   "kat_izvora": "glavna",
+   "datum": "2026-12-18T05:29:29Z",
+   "dodano": "2026-12-18T05:29:29Z",
+   "vrsta": "glavna",
+   "oznake": [],
+   "naslov_hr": "Jelo od mesa i povrća iz rerne"
+  },
+  {
+   "naslov": "Moja zelena salata sa rotkvicama",
+   "opis": "Recept za Moja zelena salata sa rotkvicama. Za spremanje ovog jela neophodno je pripremiti zelenu salatu, rotkivce, prazilu, šargarepu, đumbir, ulje, sok, med, so, biber.",
+   "url": "https://www.recepti.com/kuvar/salate/63318-moja-zelena-salata-sa-rotkvicama",
+   "izvor": "Recepti.com",
+   "kat": "  salate",
+   "kat_izvora": "salate",
+   "datum": "2026-12-18T05:29:29Z",
+   "dodano": "2026-12-18T05:29:29Z",
+   "vrsta": "salate",
+   "oznake": [],
+   "naslov_hr": "Moja zelena salata s rotkvicama"
+  },
+  {
+   "naslov": "Keksi sa orasima",
+   "opis": "Recept za Keksi sa orasima. Za spremanje poslastice neophodno je pripremiti maslac, šećer, limun, brašno, jaja, pekmez, čokoladu.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63317-keksi-sa-orasima",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-18T05:29:29Z",
+   "dodano": "2026-12-18T05:29:29Z",
+   "vrsta": "kolaci",
+   "oznake": [],
+   "naslov_hr": "Keksi s orasima"
+  },
+  {
+   "naslov": "Cvjetovi keksi",
+   "opis": "Recept za Cvjetovi keksi. Za spremanje poslastice neophodno je pripremiti maslac, jaja, brašno, limun, marmeladu.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63316-cvjetovi-keksi",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-18T05:29:29Z",
+   "dodano": "2026-12-18T05:29:29Z",
+   "vrsta": "kolaci",
+   "oznake": [],
+   "naslov_hr": "Cvjetovi keksi"
+  },
+  {
+   "naslov": "Kolač pijani mozak",
+   "opis": "Recept za Kolač pijani mozak. Za spremanje poslastice neophodno je pripremiti jaja, šećer, vodu, prašak za pecivo, vanil šećer, rum, mleko, pekmez, suvo grožđe, mleko, puding, šlag.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63315-kolac-pijani-mozak",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-18T05:29:29Z",
+   "dodano": "2026-12-18T05:29:29Z",
+   "vrsta": "kolaci",
+   "oznake": [],
+   "naslov_hr": "Kolač pijani mozak"
+  },
+  {
+   "naslov": "Kuglof sa muskatnom tikvom i pomorandžom",
+   "opis": "Recept za Kuglof sa muskatnom tikvom i pomorandžom. Za spremanje poslastice neophodno je pripremiti tikva, jaja, šećer, vanil šećer, pomorandže, ulje, mleko, brašno, prašak za pecivo, sodu bikarbonu…",
+   "url": "https://www.recepti.com/kuvar/kolaci/63314-kuglof-sa-muskatnom-tikvom-i-pomorandzom",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-18T05:29:29Z",
+   "dodano": "2026-12-18T05:29:29Z",
+   "vrsta": "kolaci",
+   "oznake": [],
+   "naslov_hr": "Kuglof s muskatnom tikvom i narančom"
+  },
+  {
+   "naslov": "Vijenac od fritula",
+   "opis": "Ako tražite nešto drugačije i efektno za blagdanski stol, ovaj Vijenac od fritula mogao bi biti savršena ideja. Možete ga pripremiti za božićni doručak, blag...",
+   "min": 60,
+   "url": "https://www.coolinarika.com/recept/vijenac-od-fritula-7c1961eb-4582-460a-9c19-9b87999ab765",
+   "izvor": "Coolinarika",
+   "kat": "  ",
+   "datum": "2026-12-17T08:25:46Z",
+   "dodano": "2026-12-18T05:29:29Z",
+   "vrsta": "kolaci",
+   "oznake": []
+  },
   {
    "naslov": "Grape Jelly Meatballs",
    "url": "https://www.budgetbytes.com/grape-jelly-meatballs/",
