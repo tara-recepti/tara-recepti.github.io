@@ -1,13 +1,36 @@
 {
- "osvjezeno": "2026-12-19T05:21:52Z",
+ "osvjezeno": "2026-12-20T05:24:13Z",
  "izvori": {
-  "Coolinarika": 0,
+  "Coolinarika": 2,
   "Recepti.com": 0,
   "Kuhaj.hr": 0,
-  "Budget Bytes": 2,
+  "Budget Bytes": 0,
   "Prijedlozi": 0
  },
  "recepti": [
+  {
+   "naslov": "Nadjev od dunja za štrudel",
+   "opis": ".",
+   "url": "https://www.coolinarika.com/recept/nadjev-od-dunja-za-strudel-dcad139e-930d-483b-8bc8-8ce64b9315a8",
+   "izvor": "Coolinarika",
+   "kat": "  ",
+   "datum": "2026-12-19T16:58:18Z",
+   "dodano": "2026-12-20T05:24:13Z",
+   "vrsta": "glavna",
+   "oznake": []
+  },
+  {
+   "naslov": "Žarbo kocke",
+   "opis": "Prošlo je više od decenije kako ovaj kolač nisam ni jela a ni vidjela da je neko pravio. Ne bih ni ja da nisam dobila na poklon džem od drenjaka. Domaći. I b...",
+   "min": 120,
+   "url": "https://www.coolinarika.com/recept/zarbo-kocke-2-9696ec1f-fc8b-4441-bad1-d6be8b713344",
+   "izvor": "Coolinarika",
+   "kat": "  ",
+   "datum": "2026-12-19T07:49:04Z",
+   "dodano": "2026-12-20T05:24:13Z",
+   "vrsta": "glavna",
+   "oznake": []
+  },
   {
    "naslov": "Cream Cheese Cookies",
    "url": "https://www.budgetbytes.com/cream-cheese-cookies/",
