@@ -17,7 +17,11 @@
    "datum": "2026-12-19T16:58:18Z",
    "dodano": "2026-12-20T05:24:13Z",
    "vrsta": "glavna",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "b29683bd61e1",
+   "naslov_hr": "Nadjev od dunja za štrudlu",
+   "opis_hr": "Dunje kuhane sa šećerom, cimetom i limunom dok ne omekšaju, pa zamrznute u porcijama. Uz to i uputa za štrudlu od lisnatog tijesta s dunjama i jabukama.",
+   "min": 90
   },
   {
    "naslov": "Žarbo kocke",
@@ -29,7 +33,10 @@
    "datum": "2026-12-19T07:49:04Z",
    "dodano": "2026-12-20T05:24:13Z",
    "vrsta": "glavna",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "7b4535e22ad0",
+   "naslov_hr": "Žerbo kocke s pekmezom od drijenka",
+   "opis_hr": "Tri kore dizanog prhkog tijesta s orasima i pekmezom od drijenka, prelivene čokoladom. Najbolje su sutradan."
   },
   {
    "naslov": "Cream Cheese Cookies",
@@ -68,7 +75,10 @@
    "oznake": [
     "posno"
    ],
-   "naslov_hr": "Posne kiflice s majonezom"
+   "naslov_hr": "Posne kiflice s ajvarom",
+   "cijeli": "53934c1e60bc",
+   "opis_hr": "Mekane dizane kiflice s posnom majonezom u tijestu, punjene ajvarom i biljnim sirom.",
+   "min": 120
   },
   {
    "naslov": "Posne pitice sa tikvicama",
@@ -83,7 +93,10 @@
    "oznake": [
     "posno"
    ],
-   "naslov_hr": "Posne pitice s tikvicama"
+   "naslov_hr": "Posni puževi s tikvicama i porilukom",
+   "cijeli": "cf7b062e02ba",
+   "opis_hr": "Kore punjene pirjanim tikvicama i porilukom, smotane u puževe i premazane mješavinom mineralne vode i ulja.",
+   "min": 60
   },
   {
    "naslov": "Prelivena pita sa jabukama i orasima",
@@ -96,7 +109,10 @@
    "dodano": "2026-12-18T05:29:29Z",
    "vrsta": "kruh",
    "oznake": [],
-   "naslov_hr": "Prelivena pita s jabukama i orasima"
+   "naslov_hr": "Prelivena pita s jabukama i orasima",
+   "cijeli": "2c1774425d48",
+   "opis_hr": "Smotane kore punjene jabukama, orasima i cimetom, a nakon pečenja prelivene sirupom da budu sočne.",
+   "min": 80
   },
   {
    "naslov": "Jelo od mesa i povrća iz rerne",
@@ -109,7 +125,10 @@
    "dodano": "2026-12-18T05:29:29Z",
    "vrsta": "glavna",
    "oznake": [],
-   "naslov_hr": "Jelo od mesa i povrća iz rerne"
+   "naslov_hr": "Meso s povrćem iz pećnice",
+   "cijeli": "fe581a7eb82e",
+   "opis_hr": "Meso, krumpir i povrće izrezani u komade, začinjeni i pečeni u jednoj posudi. Jednostavan ručak bez puno posla.",
+   "min": 75
   },
   {
    "naslov": "Moja zelena salata sa rotkvicama",
@@ -135,7 +154,10 @@
    "dodano": "2026-12-18T05:29:29Z",
    "vrsta": "kolaci",
    "oznake": [],
-   "naslov_hr": "Keksi s orasima"
+   "naslov_hr": "Keksi s orasima i pekmezom",
+   "cijeli": "2bab2e01b3a8",
+   "opis_hr": "Prhki keksi s mljevenim orasima i limunom, slijepljeni pekmezom i ukrašeni čokoladom.",
+   "min": 100
   },
   {
    "naslov": "Cvjetovi keksi",
@@ -148,7 +170,10 @@
    "dodano": "2026-12-18T05:29:29Z",
    "vrsta": "kolaci",
    "oznake": [],
-   "naslov_hr": "Cvjetovi keksi"
+   "naslov_hr": "Keksi cvjetovi s pekmezom",
+   "cijeli": "cbf572c794f8",
+   "opis_hr": "Prhki keksi s bademima i limunovom koricom, izrezani u cvjetove i slijepljeni pekmezom od jagoda.",
+   "min": 80
   },
   {
    "naslov": "Kolač pijani mozak",
@@ -161,7 +186,10 @@
    "dodano": "2026-12-18T05:29:29Z",
    "vrsta": "kolaci",
    "oznake": [],
-   "naslov_hr": "Kolač pijani mozak"
+   "naslov_hr": "Kolač Pijani mozak",
+   "cijeli": "943011b5e3bc",
+   "opis_hr": "Biskvit natopljen rumom i mlijekom, s pekmezom od marelica i grožđicama, preliven čokoladnim pudingom i ukrašen šlagom.",
+   "min": 80
   },
   {
    "naslov": "Kuglof sa muskatnom tikvom i pomorandžom",
@@ -174,7 +202,10 @@
    "dodano": "2026-12-18T05:29:29Z",
    "vrsta": "kolaci",
    "oznake": [],
-   "naslov_hr": "Kuglof s muskatnom tikvom i narančom"
+   "naslov_hr": "Kuglof s bundevom i narančom",
+   "cijeli": "80475cb4c0cf",
+   "opis_hr": "Sočan kuglof s ribanom muškatnom bundevom, cijelom izmiksanom narančom, datuljama, čokoladom i lješnjacima.",
+   "min": 60
   },
   {
    "naslov": "Vijenac od fritula",
