@@ -1,13 +1,190 @@
 {
- "osvjezeno": "2026-12-20T05:24:13Z",
+ "osvjezeno": "2026-12-21T05:49:19Z",
  "izvori": {
-  "Coolinarika": 2,
-  "Recepti.com": 0,
+  "Coolinarika": 0,
+  "Recepti.com": 13,
   "Kuhaj.hr": 0,
   "Budget Bytes": 0,
   "Prijedlozi": 0
  },
  "recepti": [
+  {
+   "naslov": "Posni pica rolat",
+   "opis": "Recept za Posnu pica rolat. Za spremanje rolata neophodno je pripremiti kore, šampinjone, trapist, kečap, origano, ulje, prašak za pecivo, susam.",
+   "url": "https://www.recepti.com/kuvar/hladna-predjela/63336-posni-pica-rolat",
+   "izvor": "Recepti.com",
+   "kat": "  hladna predjela",
+   "kat_izvora": "predjela",
+   "datum": "2026-12-21T05:49:19Z",
+   "dodano": "2026-12-21T05:49:19Z",
+   "vrsta": "predjela",
+   "oznake": [
+    "posno"
+   ],
+   "naslov_hr": "Posni pica rolat"
+  },
+  {
+   "naslov": "Posna salata od praziluka i krompira",
+   "opis": "Recept za Posnu salatu od praziluka i krompira. Za spremanje salate neophodno je pripremiti krompir, praziluk, majonez, so, biber.",
+   "url": "https://www.recepti.com/kuvar/hladna-predjela/63335-posna-salata-od-praziluka-i-krompira",
+   "izvor": "Recepti.com",
+   "kat": "  hladna predjela",
+   "kat_izvora": "predjela",
+   "datum": "2026-12-21T05:49:19Z",
+   "dodano": "2026-12-21T05:49:19Z",
+   "vrsta": "predjela",
+   "oznake": [
+    "posno"
+   ],
+   "naslov_hr": "Posna salata od praziluka i krumpira"
+  },
+  {
+   "naslov": "Lažni čupavci sa grizom i mlevenim keksom",
+   "opis": "Recept za Lažne čupavce sa grizom i mlevenim keksom. Za spremanje poslastice neophodno je pripremiti mleko, griz, šećer, vanil šećer, kakao, čokoladu, keks.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63334-lazni-cupavci-sa-grizom-i-mlevenim-keksom",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-21T05:49:19Z",
+   "dodano": "2026-12-21T05:49:19Z",
+   "vrsta": "kolaci",
+   "oznake": [],
+   "naslov_hr": "Lažni čupavci s grizom i mlevenim keksom"
+  },
+  {
+   "naslov": "Španski omlet sa krompirom",
+   "opis": "Recept za Španski omlet sa krompirom. Za spremanje ovog predjela neophodno je pripremiti krompir, luk, ulje, jaja.",
+   "url": "https://www.recepti.com/kuvar/topla-predjela/63333-spanski-omlet-sa-krompirom",
+   "izvor": "Recepti.com",
+   "kat": "  topla predjela",
+   "kat_izvora": "predjela",
+   "datum": "2026-12-21T05:49:19Z",
+   "dodano": "2026-12-21T05:49:19Z",
+   "vrsta": "predjela",
+   "oznake": [],
+   "naslov_hr": "Španski omlet s krumpirom"
+  },
+  {
+   "naslov": "Keksi sa cimetom",
+   "opis": "Recept za Keksi sa cimetom. Za spremanje poslastice neophodno je pripremiti maslac, vanil šećer, badem, brašno, cimet, marmeladu.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63332-keksi-sa-cimetom",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-21T05:49:19Z",
+   "dodano": "2026-12-21T05:49:19Z",
+   "vrsta": "kolaci",
+   "oznake": [],
+   "naslov_hr": "Keksi s cimetom"
+  },
+  {
+   "naslov": "Mamina omiljena torta",
+   "opis": "Recept za Maminu omiljenu tortu. Za spremanje poslastice neophodno je pripremiti keks, slatku pavlaku, šećer, žele bombone, krem bananaice, belu čokoladu.",
+   "url": "https://www.recepti.com/kuvar/torte/63331-mamina-omiljena-torta",
+   "izvor": "Recepti.com",
+   "kat": "  torte",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-21T05:49:19Z",
+   "dodano": "2026-12-21T05:49:19Z",
+   "vrsta": "kolaci",
+   "oznake": [],
+   "naslov_hr": "Mamina omiljena torta"
+  },
+  {
+   "naslov": "Crvena torta",
+   "opis": "Recept za Crvena tortu. Za spremanje poslastice neophodno je pripremiti jaja, brašno, šećer, prašak za pecivo, krem sir, slatku pavlaku, belu čokoladu, maslac.",
+   "url": "https://www.recepti.com/kuvar/torte/63330-crvena-torta",
+   "izvor": "Recepti.com",
+   "kat": "  torte",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-21T05:49:19Z",
+   "dodano": "2026-12-21T05:49:19Z",
+   "vrsta": "kolaci",
+   "oznake": [],
+   "naslov_hr": "Crvena torta"
+  },
+  {
+   "naslov": "Posni desert sa pirinčem i voćem",
+   "opis": "Recept za Posni desert sa pirinčem i voćem. Za spremanje poslastice neophodno je pripremiti pirinač, banane, cimet, med, bobičasto voće.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63328-posni-desert-sa-pirincem-i-vocem",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-21T05:49:19Z",
+   "dodano": "2026-12-21T05:49:19Z",
+   "vrsta": "kolaci",
+   "oznake": [
+    "posno"
+   ],
+   "naslov_hr": "Posni desert s rižom i voćem"
+  },
+  {
+   "naslov": "Torta trio",
+   "opis": "Recept za Torta trio. Za spremanje poslastice neophodno je pripremiti kore, slatku pavlaku, mleko, margarin, plazmu, čokoladu, karamele.",
+   "url": "https://www.recepti.com/kuvar/torte/63327-torta-trio",
+   "izvor": "Recepti.com",
+   "kat": "  torte",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-21T05:49:19Z",
+   "dodano": "2026-12-21T05:49:19Z",
+   "vrsta": "kolaci",
+   "oznake": [],
+   "naslov_hr": "Torta trio"
+  },
+  {
+   "naslov": "Čoko oranž rozenka",
+   "opis": "Recept za Čoko oranž rozenka. Za spremanje poslastice neophodno je pripremiti keks, sok, šećer, margarin, čokoladu, vanil šećer, puding.",
+   "url": "https://www.recepti.com/kuvar/torte/63326-coko-oranz-rozenka",
+   "izvor": "Recepti.com",
+   "kat": "  torte",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-21T05:49:19Z",
+   "dodano": "2026-12-21T05:49:19Z",
+   "vrsta": "kolaci",
+   "oznake": [],
+   "naslov_hr": "Čoko oranž rozenka"
+  },
+  {
+   "naslov": "Griz poriluk čorba",
+   "opis": "Recept za Griz poriluk čorbu. Za spremanje čorbe neophodno je pripremiti ulje, griz, vodu, praziluk, so, začin, biber, peršun, pavlaku.",
+   "url": "https://www.recepti.com/kuvar/supe-i-corbe/63325-griz-poriluk-corba",
+   "izvor": "Recepti.com",
+   "kat": "  supe i corbe",
+   "kat_izvora": "juhe",
+   "datum": "2026-12-21T05:49:19Z",
+   "dodano": "2026-12-21T05:49:19Z",
+   "vrsta": "juhe",
+   "oznake": [],
+   "naslov_hr": "Griz poriluk čorba"
+  },
+  {
+   "naslov": "Mini palačinke sa ovsenim pahuljicama i bananama",
+   "opis": "Recept za Mini palačinke sa ovsenim pahuljicama i bananama. Za spremanje poslastice neophodno je pripremiti ovsene pahuljice, banane, mleko, prašak za pecivo, vanilu.",
+   "url": "https://www.recepti.com/kuvar/pite-i-testa/63324-mini-palacinke-sa-ovsenim-pahuljicama-i-bananama",
+   "izvor": "Recepti.com",
+   "kat": "  pite i testa",
+   "kat_izvora": "kruh",
+   "datum": "2026-12-21T05:49:19Z",
+   "dodano": "2026-12-21T05:49:19Z",
+   "vrsta": "kruh",
+   "oznake": [],
+   "naslov_hr": "Mini palačinke s ovsenim pahuljicama i bananama"
+  },
+  {
+   "naslov": "Posne kakao kuglice",
+   "opis": "Recept za Posne kakao kuglice. Za spremanje poslastice neophodno je pripremiti keks, šećer, kakao, sok, ulje, vanil šećer, keks, orah.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63323-posne-kakao-kuglice",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-21T05:49:19Z",
+   "dodano": "2026-12-21T05:49:19Z",
+   "vrsta": "kolaci",
+   "oznake": [
+    "posno"
+   ],
+   "naslov_hr": "Posne kakao kuglice"
+  },
   {
    "naslov": "Nadjev od dunja za štrudel",
    "opis": ".",
@@ -131,19 +308,6 @@
    "min": 75
   },
   {
-   "naslov": "Moja zelena salata sa rotkvicama",
-   "opis": "Recept za Moja zelena salata sa rotkvicama. Za spremanje ovog jela neophodno je pripremiti zelenu salatu, rotkivce, prazilu, šargarepu, đumbir, ulje, sok, med, so, biber.",
-   "url": "https://www.recepti.com/kuvar/salate/63318-moja-zelena-salata-sa-rotkvicama",
-   "izvor": "Recepti.com",
-   "kat": "  salate",
-   "kat_izvora": "salate",
-   "datum": "2026-12-18T05:29:29Z",
-   "dodano": "2026-12-18T05:29:29Z",
-   "vrsta": "salate",
-   "oznake": [],
-   "naslov_hr": "Moja zelena salata s rotkvicama"
-  },
-  {
    "naslov": "Keksi sa orasima",
    "opis": "Recept za Keksi sa orasima. Za spremanje poslastice neophodno je pripremiti maslac, šećer, limun, brašno, jaja, pekmez, čokoladu.",
    "url": "https://www.recepti.com/kuvar/kolaci/63317-keksi-sa-orasima",
@@ -206,6 +370,19 @@
    "cijeli": "80475cb4c0cf",
    "opis_hr": "Sočan kuglof s ribanom muškatnom bundevom, cijelom izmiksanom narančom, datuljama, čokoladom i lješnjacima.",
    "min": 60
+  },
+  {
+   "naslov": "Moja zelena salata sa rotkvicama",
+   "opis": "Recept za Moja zelena salata sa rotkvicama. Za spremanje ovog jela neophodno je pripremiti zelenu salatu, rotkivce, prazilu, šargarepu, đumbir, ulje, sok, med, so, biber.",
+   "url": "https://www.recepti.com/kuvar/salate/63318-moja-zelena-salata-sa-rotkvicama",
+   "izvor": "Recepti.com",
+   "kat": "  salate",
+   "kat_izvora": "salate",
+   "datum": "2026-12-18T05:29:29Z",
+   "dodano": "2026-12-18T05:29:29Z",
+   "vrsta": "salate",
+   "oznake": [],
+   "naslov_hr": "Moja zelena salata s rotkvicama"
   },
   {
    "naslov": "Vijenac od fritula",
