@@ -1,13 +1,24 @@
 {
- "osvjezeno": "2026-12-21T05:49:19Z",
+ "osvjezeno": "2026-12-22T05:37:39Z",
  "izvori": {
   "Coolinarika": 0,
-  "Recepti.com": 13,
+  "Recepti.com": 0,
   "Kuhaj.hr": 0,
-  "Budget Bytes": 0,
+  "Budget Bytes": 1,
   "Prijedlozi": 0
  },
  "recepti": [
+  {
+   "naslov": "Manicotti",
+   "url": "https://www.budgetbytes.com/manicotti/",
+   "izvor": "Budget Bytes",
+   "opis": "Make this easy Manicotti recipe with a creamy three-cheese filling, rich marinara, and tender pasta for a hearty, budget-friendly Italian-American dinner.",
+   "kat": "Budget Friendly Meal Prep Ideas Comfort Food Recipes Globally Inspired Recipes Italian Inspired Recipes Main Dish Recipes Pasta Recipes Recipes Recipes under $15 Soy Free Recipes Under $3 per serving ",
+   "datum": "2026-12-21T14:30:00Z",
+   "dodano": "2026-12-22T05:37:39Z",
+   "vrsta": "glavna",
+   "oznake": []
+  },
   {
    "naslov": "Posni pica rolat",
    "opis": "Recept za Posnu pica rolat. Za spremanje rolata neophodno je pripremiti kore, šampinjone, trapist, kečap, origano, ulje, prašak za pecivo, susam.",
