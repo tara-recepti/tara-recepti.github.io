@@ -1,13 +1,271 @@
 {
- "osvjezeno": "2026-12-22T05:37:39Z",
+ "osvjezeno": "2026-12-23T05:38:05Z",
  "izvori": {
-  "Coolinarika": 0,
-  "Recepti.com": 0,
+  "Coolinarika": 3,
+  "Recepti.com": 16,
   "Kuhaj.hr": 0,
-  "Budget Bytes": 1,
+  "Budget Bytes": 0,
   "Prijedlozi": 0
  },
  "recepti": [
+  {
+   "naslov": "Posni pasulj sa povrćem i pinđurom",
+   "opis": "Recept za Posni pasulj sa povrćem i pinđurom. Za spremanje ovog jela neophodno je pripremiti luk, papriku, pinđur, pasulj, lovor, biber, so, ulje, peršun.",
+   "url": "https://www.recepti.com/kuvar/glavna-jela/63351-posni-pasulj-sa-povrcem-i-pindjurom",
+   "izvor": "Recepti.com",
+   "kat": "  glavna jela",
+   "kat_izvora": "glavna",
+   "datum": "2026-12-23T05:38:05Z",
+   "dodano": "2026-12-23T05:38:05Z",
+   "vrsta": "glavna",
+   "oznake": [
+    "posno"
+   ],
+   "naslov_hr": "Posni grah s povrćem i pinđurom"
+  },
+  {
+   "naslov": "Posni vazdušasti uštipci",
+   "opis": "Recept za Posni vazdušasti uštipci. Za spremanje peciva neophodno je pripremiti brašno, vodu, ulje, šećer, so, kvasac, sirće.",
+   "url": "https://www.recepti.com/kuvar/pite-i-testa/63350-posni-vazdusasti-ustipci",
+   "izvor": "Recepti.com",
+   "kat": "  pite i testa",
+   "kat_izvora": "kruh",
+   "datum": "2026-12-23T05:38:05Z",
+   "dodano": "2026-12-23T05:38:05Z",
+   "vrsta": "kruh",
+   "oznake": [
+    "posno"
+   ],
+   "naslov_hr": "Posni vazdušasti uštipci"
+  },
+  {
+   "naslov": "Posna Grilijaž oblanda",
+   "opis": "Recept za Posnu Grilijaž oblandu. Za spremanje poslastice neophodno je pripremiti oblandu, šećer, vodu, margarin, orah, plazmu, vanil šećer.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63349-posna-grilijaz-oblanda",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-23T05:38:05Z",
+   "dodano": "2026-12-23T05:38:05Z",
+   "vrsta": "kolaci",
+   "oznake": [
+    "posno"
+   ],
+   "naslov_hr": "Posna Grilijaž oblanda"
+  },
+  {
+   "naslov": "Batat iz rerne",
+   "opis": "Recept za Batat iz rerne. Za spremanje ovog jela neophodno je pripremiti batat, ulje, so, biber, beli luk, ruzmarin.",
+   "url": "https://www.recepti.com/kuvar/glavna-jela/63348-batat-iz-rerne",
+   "izvor": "Recepti.com",
+   "kat": "  glavna jela",
+   "kat_izvora": "glavna",
+   "datum": "2026-12-23T05:38:05Z",
+   "dodano": "2026-12-23T05:38:05Z",
+   "vrsta": "glavna",
+   "oznake": [],
+   "naslov_hr": "Batat iz rerne"
+  },
+  {
+   "naslov": "Doručak iz air fryer-a",
+   "opis": "Recept za Doručak iz air fryer-a. Za spremanje doručka neophodno je pripremiti pomfrit, pileće belo meso, kačkavalj, začin, ulje.",
+   "url": "https://www.recepti.com/kuvar/glavna-jela/63347-dorucak-iz-air-fryer-a",
+   "izvor": "Recepti.com",
+   "kat": "  glavna jela",
+   "kat_izvora": "glavna",
+   "datum": "2026-12-23T05:38:05Z",
+   "dodano": "2026-12-23T05:38:05Z",
+   "vrsta": "glavna",
+   "oznake": [],
+   "naslov_hr": "Doručak iz air fryer-a"
+  },
+  {
+   "naslov": "Paša lokum (Sultanova sarma)",
+   "opis": "Recept za Paša lokum (Sultanova sarma). Za spremanje poslastice neophodno je pripremiti kokos, mleko, vanil šećer, čokoladu, maslac, šlag.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63346-pasa-lokum-sultanova-sarma",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-23T05:38:05Z",
+   "dodano": "2026-12-23T05:38:05Z",
+   "vrsta": "kolaci",
+   "oznake": [],
+   "naslov_hr": "Paša lokum (Sultanova sarma)"
+  },
+  {
+   "naslov": "Keks kolač sa mangom",
+   "opis": "Recept za Keks kolač sa mangom. Za spremanje poslastice neophodno je pripremiti mleko, šećer, puding, čokoladu, maslac, mango, keks, mleko, šlag.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63345-keks-kolac-sa-mangom",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-23T05:38:05Z",
+   "dodano": "2026-12-23T05:38:05Z",
+   "vrsta": "kolaci",
+   "oznake": [],
+   "naslov_hr": "Keks kolač s mangom"
+  },
+  {
+   "naslov": "Posna torta sa čajnim kolutićima",
+   "opis": "Recept za Posnu tortu sa čajnim kolutićima. Za spremanje poslastice neophodno je pripremiti čajne kolutiće, sok, puding, vodu, šećer, slatku pavlaku, margarin.",
+   "url": "https://www.recepti.com/kuvar/torte/63344-posna-torta-sa-cajnim-koluticima",
+   "izvor": "Recepti.com",
+   "kat": "  torte",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-23T05:38:05Z",
+   "dodano": "2026-12-23T05:38:05Z",
+   "vrsta": "kolaci",
+   "oznake": [
+    "posno"
+   ],
+   "naslov_hr": "Posna torta s čajnim kolutićima"
+  },
+  {
+   "naslov": "Pizza venac",
+   "opis": "Recept za Pizza venac. Za spremanje peciva neophodno je pripremiti mleko, ulje, šećer, so, kvasac, brašno, kečap, šunku, kačkavalj, origano.",
+   "url": "https://www.recepti.com/kuvar/pite-i-testa/63343-pizza-venac",
+   "izvor": "Recepti.com",
+   "kat": "  pite i testa",
+   "kat_izvora": "kruh",
+   "datum": "2026-12-23T05:38:05Z",
+   "dodano": "2026-12-23T05:38:05Z",
+   "vrsta": "kruh",
+   "oznake": [],
+   "naslov_hr": "Pizza venac"
+  },
+  {
+   "naslov": "Kolač sa rogačem i višnjama",
+   "opis": "Recept za Kolač sa rogačem i višnjama. Za spremanje poslastice neophodno je pripremiti jaja, šećer, mleko, rum, rogač, prašak za pecivo, višnje.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63342-kolac-sa-rogacem-i-visnjama",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-23T05:38:05Z",
+   "dodano": "2026-12-23T05:38:05Z",
+   "vrsta": "kolaci",
+   "oznake": [],
+   "naslov_hr": "Kolač s rogačem i višnjama"
+  },
+  {
+   "naslov": "Korneti od integralnih tortilja",
+   "opis": "Recept za Kornete od integralnih tortilja. Za spremanje ovog predjela neophodno je pripremiti tortilje, sir, pavlaku, ajvar, šunku, jaja, susam.",
+   "url": "https://www.recepti.com/kuvar/hladna-predjela/63341-korneti-od-integralnih-tortilja",
+   "izvor": "Recepti.com",
+   "kat": "  hladna predjela",
+   "kat_izvora": "predjela",
+   "datum": "2026-12-23T05:38:05Z",
+   "dodano": "2026-12-23T05:38:05Z",
+   "vrsta": "predjela",
+   "oznake": [],
+   "naslov_hr": "Korneti od integralnih tortilja"
+  },
+  {
+   "naslov": "Posno predjelo",
+   "opis": "Recept za Posno predjelo. Za spremanje poslastice neophodno je pripremiti krompir, margarin, so, ajvar, praziluk, kore, šargarepu.",
+   "url": "https://www.recepti.com/kuvar/hladna-predjela/63340-posno-predjelo",
+   "izvor": "Recepti.com",
+   "kat": "  hladna predjela",
+   "kat_izvora": "predjela",
+   "datum": "2026-12-23T05:38:05Z",
+   "dodano": "2026-12-23T05:38:05Z",
+   "vrsta": "predjela",
+   "oznake": [
+    "posno"
+   ],
+   "naslov_hr": "Posno predjelo"
+  },
+  {
+   "naslov": "Posne vanilice",
+   "opis": "Recept za Posne vanilice. Za spremanje poslastice neophodno je pripremiti maragrin, šećer, vanil šećer, orah, brašno, limun, džem.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63339-posne-vanilice",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-23T05:38:05Z",
+   "dodano": "2026-12-23T05:38:05Z",
+   "vrsta": "kolaci",
+   "oznake": [
+    "posno"
+   ],
+   "naslov_hr": "Posne vanilice"
+  },
+  {
+   "naslov": "Jelenina voćna posna torta",
+   "opis": "Recept za Jeleninu voćnu posnu tortu. Za spremanje poslastice neophodno je pripremiti keks, sok, puding, vodu, šećer, margarin, šećer, kivi, ananas, slatku pavlaku.",
+   "url": "https://www.recepti.com/kuvar/torte/63338-jelenina-vocna-posna-torta",
+   "izvor": "Recepti.com",
+   "kat": "  torte",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-23T05:38:05Z",
+   "dodano": "2026-12-23T05:38:05Z",
+   "vrsta": "kolaci",
+   "oznake": [
+    "posno"
+   ],
+   "naslov_hr": "Jelenina voćna posna torta"
+  },
+  {
+   "naslov": "Perkelt sa šampinjonima i pilećim želucem",
+   "opis": "Recept za Perkelt sa šampinjonima i pilećim želucem. Za spremanje ovog jela neophodno je pripremiti pileće želudce, šampinjone, luk, papriku, paradajz, so, začin, beli luk, mast, jaja, brašno.",
+   "url": "https://www.recepti.com/kuvar/glavna-jela/63337-perkelt-sa-sampinjonima-i-pilecim-zelucem",
+   "izvor": "Recepti.com",
+   "kat": "  glavna jela",
+   "kat_izvora": "glavna",
+   "datum": "2026-12-23T05:38:05Z",
+   "dodano": "2026-12-23T05:38:05Z",
+   "vrsta": "glavna",
+   "oznake": [],
+   "naslov_hr": "Perkelt sa šampinjonima i pilećim želucem"
+  },
+  {
+   "naslov": "Mak pita",
+   "opis": "Recept za Mak pita. Za spremanje poslastice neophodno je pripremiti brašno, mast, jaja, šećer, pavlaku, prašak za pecivo, mleko, mak, orah, plazmu, griz, belu čokoladu.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63329-mak-pita",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-23T05:38:05Z",
+   "dodano": "2026-12-23T05:38:05Z",
+   "vrsta": "kolaci",
+   "oznake": [],
+   "naslov_hr": "Mak pita"
+  },
+  {
+   "naslov": "Božićna proteinska pavlova sa skyrom i voćem",
+   "opis": "Pavlova je oduvijek desert za posebne prilike, ali uz šlag i puno šećera nakon blagdanskog ručka zna biti preteška. U ovoj verziji podloga od bjelanjka ima t...",
+   "min": 180,
+   "url": "https://www.coolinarika.com/recept/bozicna-proteinska-pavlova-sa-skyrom-i-vocem-877bf0b2-b63f-46ed-811b-5df4a893f3a5",
+   "izvor": "Coolinarika",
+   "kat": "  ",
+   "datum": "2026-12-23T01:36:11Z",
+   "dodano": "2026-12-23T05:38:05Z",
+   "vrsta": "glavna",
+   "oznake": []
+  },
+  {
+   "naslov": "Božićni brownie od bundeve",
+   "opis": "Ovo je brownie koji na blagdanskom stolu rijetko tko prepozna kao lakšu verziju. U smjesi nema maslaca ni bijelog brašna, nego pire od bundeve iz staklenke i...",
+   "min": 45,
+   "url": "https://www.coolinarika.com/recept/bozicni-brownie-od-bundeve-dc2b86f9-1878-45ea-b292-9e125089a054",
+   "izvor": "Coolinarika",
+   "kat": "  ",
+   "datum": "2026-12-23T01:23:50Z",
+   "dodano": "2026-12-23T05:38:05Z",
+   "vrsta": "kolaci",
+   "oznake": []
+  },
+  {
+   "naslov": "Naopaki kolač s narančama",
+   "opis": "Naopaki kolač s narančama sočan je i mirisan desert u kojem se slatkoća karamele savršeno spaja s osvježavajućom citrusnom aromom naranči.",
+   "min": 60,
+   "url": "https://www.coolinarika.com/recept/naopaki-kolac-s-narancama-dc7a74af-d72d-4168-8dbc-ee43a578673e",
+   "izvor": "Coolinarika",
+   "kat": "  ",
+   "datum": "2026-12-22T11:44:00Z",
+   "dodano": "2026-12-23T05:38:05Z",
+   "vrsta": "kolaci",
+   "oznake": []
+  },
   {
    "naslov": "Manicotti",
    "url": "https://www.budgetbytes.com/manicotti/",
