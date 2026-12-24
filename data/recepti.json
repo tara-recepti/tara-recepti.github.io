@@ -1,13 +1,39 @@
 {
- "osvjezeno": "2026-12-23T05:38:05Z",
+ "osvjezeno": "2026-12-24T05:39:08Z",
  "izvori": {
-  "Coolinarika": 3,
-  "Recepti.com": 16,
+  "Coolinarika": 1,
+  "Recepti.com": 0,
   "Kuhaj.hr": 0,
-  "Budget Bytes": 0,
+  "Budget Bytes": 1,
   "Prijedlozi": 0
  },
  "recepti": [
+  {
+   "komentara": 57,
+   "naslov": "Dutch Baby",
+   "url": "https://www.budgetbytes.com/dutch-baby/",
+   "izvor": "Budget Bytes",
+   "opis": "This Dutch Baby recipe looks super fancy, but is so easy to make! Perfect anytime you want an extra special breakfast or weekend brunch.",
+   "kat": "Breakfast Recipes Hot Breakfast Recipes Quick Recipes Recipes Recipes under $3 Soy Free Recipes Sweet Breakfast Recipes Under $1 per serving Vegetarian Recipes All-Purpose Flour Butter Egg Milk Sugar ",
+   "datum": "2026-12-23T14:30:00Z",
+   "dodano": "2026-12-24T05:39:08Z",
+   "vrsta": "dorucak",
+   "oznake": [
+    "brzo"
+   ]
+  },
+  {
+   "naslov": "Kolač od limuna s krem sirom",
+   "opis": "Kolač od limuna osvaja citrusnim okusom, mekanom teksturom i nježnom aromom limuna. Nadjev od krem sira savršeno se nadopunjuje s laganom kiselkastom notom l...",
+   "min": 60,
+   "url": "https://www.coolinarika.com/recept/kolac-od-limuna-s-krem-sirom-bcb733e2-c4f0-45b6-b5da-40d1a6bf136f",
+   "izvor": "Coolinarika",
+   "kat": "  ",
+   "datum": "2026-12-23T11:22:23Z",
+   "dodano": "2026-12-24T05:39:08Z",
+   "vrsta": "kolaci",
+   "oznake": []
+  },
   {
    "naslov": "Posni pasulj sa povrćem i pinđurom",
    "opis": "Recept za Posni pasulj sa povrćem i pinđurom. Za spremanje ovog jela neophodno je pripremiti luk, papriku, pinđur, pasulj, lovor, biber, so, ulje, peršun.",
