@@ -1,13 +1,177 @@
 {
- "osvjezeno": "2026-12-24T05:39:08Z",
+ "osvjezeno": "2026-12-25T05:41:29Z",
  "izvori": {
-  "Coolinarika": 1,
-  "Recepti.com": 0,
+  "Coolinarika": 0,
+  "Recepti.com": 12,
   "Kuhaj.hr": 0,
-  "Budget Bytes": 1,
+  "Budget Bytes": 0,
   "Prijedlozi": 0
  },
  "recepti": [
+  {
+   "naslov": "Starinska pita sa sirom",
+   "opis": "",
+   "url": "https://www.recepti.com/kuvar/pite-i-testa/63366-starinska-pita-sa-sirom",
+   "izvor": "Recepti.com",
+   "kat": "  pite i testa",
+   "kat_izvora": "kruh",
+   "datum": "2026-12-25T05:41:29Z",
+   "dodano": "2026-12-25T05:41:29Z",
+   "vrsta": "kruh",
+   "oznake": [],
+   "naslov_hr": "Starinska pita sa sirom"
+  },
+  {
+   "naslov": "Posne sarmice u vinovom lišću",
+   "opis": "Recept za Posne sarmice u vinovom lišću. Za spremanje ovog jela neophodno je pripremiti vinovu lozu, šampinjone, luk, so, biber, ulje, brašno, šargarepu.",
+   "url": "https://www.recepti.com/kuvar/glavna-jela/63362-posne-sarmice-u-vinovom-liscu",
+   "izvor": "Recepti.com",
+   "kat": "  glavna jela",
+   "kat_izvora": "glavna",
+   "datum": "2026-12-25T05:41:29Z",
+   "dodano": "2026-12-25T05:41:29Z",
+   "vrsta": "glavna",
+   "oznake": [
+    "posno"
+   ],
+   "naslov_hr": "Posne sarmice u vinovom lišću"
+  },
+  {
+   "naslov": "Posna pogača",
+   "opis": "Recept za Posnu pogaču. Za spremanje pogače neophodno je pripremiti brašno, kvasac, šećer, so, ulje, vodu.",
+   "url": "https://www.recepti.com/kuvar/pite-i-testa/63361-posna-pogaca",
+   "izvor": "Recepti.com",
+   "kat": "  pite i testa",
+   "kat_izvora": "kruh",
+   "datum": "2026-12-25T05:41:29Z",
+   "dodano": "2026-12-25T05:41:29Z",
+   "vrsta": "kruh",
+   "oznake": [
+    "posno"
+   ],
+   "naslov_hr": "Posna pogača"
+  },
+  {
+   "naslov": "Posni složenac od krompira i pirinča",
+   "opis": "Recept za Posni složenac od krompira i pirinča. Za spremanje ovog jela neophodno je pripremiti krompir, prinač, luk, šargarepu, začinsku papriku, biber, so, ulje.",
+   "url": "https://www.recepti.com/kuvar/glavna-jela/63360-posni-slozenac-od-krompira-i-pirinca",
+   "izvor": "Recepti.com",
+   "kat": "  glavna jela",
+   "kat_izvora": "glavna",
+   "datum": "2026-12-25T05:41:29Z",
+   "dodano": "2026-12-25T05:41:29Z",
+   "vrsta": "glavna",
+   "oznake": [
+    "posno"
+   ],
+   "naslov_hr": "Posni složenac od krumpira i riže"
+  },
+  {
+   "naslov": "Pita sa krompirom i prazilukom",
+   "opis": "Recept za Pitu sa krompirom i prazilukom. Za spremanje pite neophodno je pripremiti brašno, kvasac, šećer, vodu, ulje, so, praziluk, biber, margarin, susam.",
+   "url": "https://www.recepti.com/kuvar/pite-i-testa/63359-pita-sa-krompirom-i-prazilukom",
+   "izvor": "Recepti.com",
+   "kat": "  pite i testa",
+   "kat_izvora": "kruh",
+   "datum": "2026-12-25T05:41:29Z",
+   "dodano": "2026-12-25T05:41:29Z",
+   "vrsta": "kruh",
+   "oznake": [],
+   "naslov_hr": "Pita s krumpirom i prazilukom"
+  },
+  {
+   "naslov": "Praznična salata",
+   "opis": "Recept za Prazničnu salatu. Za spremanje salate neophodno je pripremiti grašak, šargarepu, krompir, kukuruz, krastavčiće, šunku, majonez.",
+   "url": "https://www.recepti.com/kuvar/salate/63358-praznicna-salata",
+   "izvor": "Recepti.com",
+   "kat": "  salate",
+   "kat_izvora": "salate",
+   "datum": "2026-12-25T05:41:29Z",
+   "dodano": "2026-12-25T05:41:29Z",
+   "vrsta": "salate",
+   "oznake": [],
+   "naslov_hr": "Praznična salata"
+  },
+  {
+   "naslov": "Čoko moko torta sa voćem",
+   "opis": "Recept za Čoko moko tortu sa voćem. Za spremanje poslastice neophodno je pripremiti kore, čokoladno mleko, plazmu, vanil šećer, slatku pavlaku, voće, puding, gustin.",
+   "url": "https://www.recepti.com/kuvar/torte/63357-coko-moko-torta-sa-vocem",
+   "izvor": "Recepti.com",
+   "kat": "  torte",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-25T05:41:29Z",
+   "dodano": "2026-12-25T05:41:29Z",
+   "vrsta": "kolaci",
+   "oznake": [],
+   "naslov_hr": "Čoko moko torta s voćem"
+  },
+  {
+   "naslov": "Dalgona kafa",
+   "opis": "Recept za Dalgona kafu. Za spremanje kafe neophodno je pripremiti kafu, šećer, mleko, piškote, čokoladu.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63356-dalgona-kafa",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-25T05:41:29Z",
+   "dodano": "2026-12-25T05:41:29Z",
+   "vrsta": "kolaci",
+   "oznake": [],
+   "naslov_hr": "Dalgona kava"
+  },
+  {
+   "naslov": "Sutlijaš sa pudingom od čokolade",
+   "opis": "Recept za Sutlijaš sa pudingom od čokolade. Za spremanje poslastice neophodno je pripremiti mleko, vodu, vanil šećer, pirinač, puding, šećer, kuglice.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63355-sutlijas-sa-pudingom-od-cokolade",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-25T05:41:29Z",
+   "dodano": "2026-12-25T05:41:29Z",
+   "vrsta": "kolaci",
+   "oznake": [],
+   "naslov_hr": "Sutlijaš s pudingom od čokolade"
+  },
+  {
+   "naslov": "Štrudla sa makom i grizom",
+   "opis": "Recept za Štrudlu sa makom i grizom. Za spremanje poslastice neophodno je pripremiti brašno, mleko, kvasac, jaja, mast, so, mak, mleko, griz.",
+   "url": "https://www.recepti.com/kuvar/pite-i-testa/63354-strudla-sa-makom-i-grizom",
+   "izvor": "Recepti.com",
+   "kat": "  pite i testa",
+   "kat_izvora": "kruh",
+   "datum": "2026-12-25T05:41:29Z",
+   "dodano": "2026-12-25T05:41:29Z",
+   "vrsta": "kruh",
+   "oznake": [],
+   "naslov_hr": "Štrudla s makom i grizom"
+  },
+  {
+   "naslov": "Korpice od krompira",
+   "opis": "Recept za Korpice od krompira. Za spremanje ovog predjela neophodno je pripremiti krompir, sir, pavlaku, jaja, šunku, kačkavalj, ajvar, krastavčiće.",
+   "url": "https://www.recepti.com/kuvar/topla-predjela/63353-korpice-od-krompira",
+   "izvor": "Recepti.com",
+   "kat": "  topla predjela",
+   "kat_izvora": "predjela",
+   "datum": "2026-12-25T05:41:29Z",
+   "dodano": "2026-12-25T05:41:29Z",
+   "vrsta": "predjela",
+   "oznake": [],
+   "naslov_hr": "Korpice od krumpira"
+  },
+  {
+   "naslov": "Posne palačinke sa fantom",
+   "opis": "Recept za Posne palačinke sa fantom. Za spremanje palačinki neophodno je pripremiti brašno, fantu, vodu, ulje, vanil šećer, prašak za pecivo, so.",
+   "url": "https://www.recepti.com/kuvar/pite-i-testa/63352-posne-palacinke-sa-fantom",
+   "izvor": "Recepti.com",
+   "kat": "  pite i testa",
+   "kat_izvora": "kruh",
+   "datum": "2026-12-25T05:41:29Z",
+   "dodano": "2026-12-25T05:41:29Z",
+   "vrsta": "kruh",
+   "oznake": [
+    "posno"
+   ],
+   "naslov_hr": "Posne palačinke s fantom"
+  },
   {
    "komentara": 57,
    "naslov": "Dutch Baby",
