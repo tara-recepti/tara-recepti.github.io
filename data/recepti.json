@@ -1,13 +1,127 @@
 {
- "osvjezeno": "2026-12-25T05:41:29Z",
+ "osvjezeno": "2026-12-26T05:29:34Z",
  "izvori": {
   "Coolinarika": 0,
-  "Recepti.com": 12,
+  "Recepti.com": 7,
   "Kuhaj.hr": 0,
-  "Budget Bytes": 0,
+  "Budget Bytes": 1,
   "Prijedlozi": 0
  },
  "recepti": [
+  {
+   "naslov": "Kocke sa mlekom u prahu i keksom",
+   "opis": "Recept za Kocke sa mlekom u prahu i keksom. Za spremanje kolača neophodno je pripremiti šećer, vodu, margarin, mleko u prahu, keks.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63373-kocke-sa-mlekom-u-prahu-i-keksom",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-26T05:29:34Z",
+   "dodano": "2026-12-26T05:29:34Z",
+   "vrsta": "kolaci",
+   "oznake": [],
+   "naslov_hr": "Kocke s mlijekom u prahu i keksom"
+  },
+  {
+   "naslov": "Posna salata sa cveklom i ribom",
+   "opis": "Recept za Posnu salatu sa cveklom i ribom. Za spremanje salate neophodno je pripremiti cveklu, krompir, tunjevinu, krastavčiće, šargarepu, susam.",
+   "url": "https://www.recepti.com/kuvar/salate/63371-posna-salata-sa-cveklom-i-ribom",
+   "izvor": "Recepti.com",
+   "kat": "  salate",
+   "kat_izvora": "salate",
+   "datum": "2026-12-26T05:29:34Z",
+   "dodano": "2026-12-26T05:29:34Z",
+   "vrsta": "salate",
+   "oznake": [
+    "posno"
+   ],
+   "naslov_hr": "Posna salata s cveklom i ribom"
+  },
+  {
+   "naslov": "Posne kocke sa ajvarom",
+   "opis": "Recept za Posne kocke sa ajvarom. Za spremanje ovog jela neophodno je pripremiti brašno, so, prašak za pecivo, ulje, kiselu vodu, posni margarin, krastavčiće, kačkavalj, susam.",
+   "url": "https://www.recepti.com/kuvar/hladna-predjela/63369-posne-kocke-sa-ajvarom",
+   "izvor": "Recepti.com",
+   "kat": "  hladna predjela",
+   "kat_izvora": "predjela",
+   "datum": "2026-12-26T05:29:34Z",
+   "dodano": "2026-12-26T05:29:34Z",
+   "vrsta": "predjela",
+   "oznake": [
+    "posno"
+   ],
+   "naslov_hr": "Posne kocke s ajvarom"
+  },
+  {
+   "naslov": "Posni rolat sa krem bananicama",
+   "opis": "Recept za Posni rolat sa krem bananicama. Za spremanje poslastice neophodno je pripremiti vodu, šećer, orah, lešnik, margarin, vanil šećer, krem bananice.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63368-posni-rolat-sa-krem-bananicama",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-26T05:29:34Z",
+   "dodano": "2026-12-26T05:29:34Z",
+   "vrsta": "kolaci",
+   "oznake": [
+    "posno"
+   ],
+   "naslov_hr": "Posni rolat s krem bananicama"
+  },
+  {
+   "naslov": "Posna pita sa šampinjonima i ajvarom",
+   "opis": "Recept za Posnu pitu sa šampinjonima i ajvarom. Za spremanje pite neophodno je pripremiti šampinjone, praziluk, ulje, so, biber, ajvar, kore, prašak za pecivo.",
+   "url": "https://www.recepti.com/kuvar/hladna-predjela/63367-posna-pita-sa-sampinjonima-i-ajvarom",
+   "izvor": "Recepti.com",
+   "kat": "  hladna predjela",
+   "kat_izvora": "predjela",
+   "datum": "2026-12-26T05:29:34Z",
+   "dodano": "2026-12-26T05:29:34Z",
+   "vrsta": "predjela",
+   "oznake": [
+    "posno"
+   ],
+   "naslov_hr": "Posna pita sa šampinjonima i ajvarom"
+  },
+  {
+   "naslov": "Posne slane rozen kocke",
+   "opis": "Recept za Posne slane rozen kocke. Za spremanje ovog jela neophodno je pripremiti rozen korice, margarin, posni majonez, ajavar, blitvu, šampinjone, so.",
+   "url": "https://www.recepti.com/kuvar/hladna-predjela/63365-posne-slane-rozen-kocke",
+   "izvor": "Recepti.com",
+   "kat": "  hladna predjela",
+   "kat_izvora": "predjela",
+   "datum": "2026-12-26T05:29:34Z",
+   "dodano": "2026-12-26T05:29:34Z",
+   "vrsta": "predjela",
+   "oznake": [
+    "posno"
+   ],
+   "naslov_hr": "Posne slane rozen kocke"
+  },
+  {
+   "naslov": "Posni rolat u oblandi s povrćem i kuglice sa mlevenom paprikom",
+   "opis": "Recept za Posni rolat u oblandi s povrćem i kuglice sa mlevenom paprikom. Za spremanje rolata neophodno je pripremiti oblandu, krompir, margarin, krastavčiće, pavlaku, majonez, posnu paštetu, mlevenu…",
+   "url": "https://www.recepti.com/kuvar/hladna-predjela/63364-posni-rolat-u-oblandi-s-povrcem-i-kuglice-sa-mlevenim-paprikom",
+   "izvor": "Recepti.com",
+   "kat": "  hladna predjela",
+   "kat_izvora": "predjela",
+   "datum": "2026-12-26T05:29:34Z",
+   "dodano": "2026-12-26T05:29:34Z",
+   "vrsta": "predjela",
+   "oznake": [
+    "posno"
+   ],
+   "naslov_hr": "Posni rolat u oblandi s povrćem i kuglice s mlevenom paprikom"
+  },
+  {
+   "naslov": "Slow Cooker Meatballs",
+   "url": "https://www.budgetbytes.com/slow-cooker-meatballs/",
+   "izvor": "Budget Bytes",
+   "opis": "These easy Slow Cooker Meatballs are tender, juicy, and simmered in homemade tomato sauce. Made with beef, pork, and ricotta, with no browning required!",
+   "kat": "Beef Meal Prep Recipes Beef Recipes Beef Slow Cooker Recipes Budget Friendly Meal Prep Ideas Comfort Food Recipes Italian Inspired Recipes Main Dish Recipes Meat Recipes Pork Meal Prep Recipes Pork Re",
+   "datum": "2026-12-25T14:30:00Z",
+   "dodano": "2026-12-26T05:29:34Z",
+   "vrsta": "glavna",
+   "oznake": []
+  },
   {
    "naslov": "Starinska pita sa sirom",
    "opis": "",
