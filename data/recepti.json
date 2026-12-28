@@ -1,13 +1,222 @@
 {
- "osvjezeno": "2026-12-27T05:31:26Z",
+ "osvjezeno": "2026-12-28T05:49:14Z",
  "izvori": {
   "Coolinarika": 0,
-  "Recepti.com": 0,
+  "Recepti.com": 15,
   "Kuhaj.hr": 0,
   "Budget Bytes": 0,
   "Prijedlozi": 0
  },
  "recepti": [
+  {
+   "naslov": "Kiseli kupus sa lososom",
+   "opis": "Recept za Kiseli kupus sa lososom. Za spremanje ovog jela neophodno je pripremiti kiseli kupus, losos, luk, šargarepu, biber, alevu papriku, začin, beli luk, ulje.",
+   "url": "https://www.recepti.com/kuvar/glavna-jela/63387-kiseli-kupus-sa-lososom",
+   "izvor": "Recepti.com",
+   "kat": "  glavna jela",
+   "kat_izvora": "glavna",
+   "datum": "2026-12-28T05:49:14Z",
+   "dodano": "2026-12-28T05:49:14Z",
+   "vrsta": "glavna",
+   "oznake": [],
+   "naslov_hr": "Kiseli kupus s lososom"
+  },
+  {
+   "naslov": "Salata sa tunom i narom",
+   "opis": "Recept za Salatu sa tunom i narom. Za spremanje salate neophodno je pripremiti nar, tunjevinu, posni majonez.",
+   "url": "https://www.recepti.com/kuvar/hladna-predjela/63386-salata-sa-tunom-i-narom",
+   "izvor": "Recepti.com",
+   "kat": "  hladna predjela",
+   "kat_izvora": "predjela",
+   "datum": "2026-12-28T05:49:14Z",
+   "dodano": "2026-12-28T05:49:14Z",
+   "vrsta": "predjela",
+   "oznake": [
+    "posno"
+   ],
+   "naslov_hr": "Salata s tunom i narom"
+  },
+  {
+   "naslov": "Posni šampinjoni s pavlakom",
+   "opis": "Recept za Posne šampinjone s pavlakom. Za spremanje ovog jela neophodno je pripremiti šampinjone, praziluk, so, biber, ulje, pavlaku, brašno.",
+   "url": "https://www.recepti.com/kuvar/glavna-jela/63385-posni-sampinjoni-s-pavlakom",
+   "izvor": "Recepti.com",
+   "kat": "  glavna jela",
+   "kat_izvora": "glavna",
+   "datum": "2026-12-28T05:49:14Z",
+   "dodano": "2026-12-28T05:49:14Z",
+   "vrsta": "glavna",
+   "oznake": [
+    "posno"
+   ],
+   "naslov_hr": "Posni šampinjoni s vrhnjem"
+  },
+  {
+   "naslov": "Posni pohovani karfiol sa kačkavaljem",
+   "opis": "Recept za Posni pohovani karfiol sa kačkavaljem. Za spremanje ovog jela neophodno je pripremiti karfiol, brašno, kiselu vodu, začin, prašak za pecivo, kari, beli luk, slatku papriku, kačkavalj, ulje…",
+   "url": "https://www.recepti.com/kuvar/glavna-jela/63384-posni-pohovani-karfiol-sa-kackavaljem",
+   "izvor": "Recepti.com",
+   "kat": "  glavna jela",
+   "kat_izvora": "glavna",
+   "datum": "2026-12-28T05:49:14Z",
+   "dodano": "2026-12-28T05:49:14Z",
+   "vrsta": "glavna",
+   "oznake": [
+    "posno"
+   ],
+   "naslov_hr": "Posni pohovani karfiol s kačkavaljem"
+  },
+  {
+   "naslov": "Posna keks torta sa bananama",
+   "opis": "Recept za Posnu keks torta sa bananama. Za spremanje poslastice neophodno je pripremiti banane, šlag, keks, sok, vodu.",
+   "url": "https://www.recepti.com/kuvar/torte/63383-posna-keks-torta-sa-bananama",
+   "izvor": "Recepti.com",
+   "kat": "  torte",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-28T05:49:14Z",
+   "dodano": "2026-12-28T05:49:14Z",
+   "vrsta": "kolaci",
+   "oznake": [
+    "posno"
+   ],
+   "naslov_hr": "Posna keks torta s bananama"
+  },
+  {
+   "naslov": "Musaka sa krompirom, klasična",
+   "opis": "Recept za Musaku sa krompirom, klasična. Za spremanje ovog jela neophodno je pripremiti krompir, luk, mleveno meos, mast, začin, so, biber, mleko, jaja.",
+   "url": "https://www.recepti.com/kuvar/glavna-jela/63382-musaka-sa-krompiromklasicna",
+   "izvor": "Recepti.com",
+   "kat": "  glavna jela",
+   "kat_izvora": "glavna",
+   "datum": "2026-12-28T05:49:14Z",
+   "dodano": "2026-12-28T05:49:14Z",
+   "vrsta": "glavna",
+   "oznake": [],
+   "naslov_hr": "Musaka s krumpirom, klasična"
+  },
+  {
+   "naslov": "Posna slavska sarma",
+   "opis": "Recept za Posna slavska sarma. Za spremanje ovog jela neophodno je pripremiti kiseli kupus, luk, šargarepu, krompir, beli luk, pirinač, lovor.",
+   "url": "https://www.recepti.com/kuvar/glavna-jela/63381-posna-slavska-sarma",
+   "izvor": "Recepti.com",
+   "kat": "  glavna jela",
+   "kat_izvora": "glavna",
+   "datum": "2026-12-28T05:49:14Z",
+   "dodano": "2026-12-28T05:49:14Z",
+   "vrsta": "glavna",
+   "oznake": [
+    "posno"
+   ],
+   "naslov_hr": "Posna slavska sarma"
+  },
+  {
+   "naslov": "Posna pasulj čorba",
+   "opis": "Recept za Posna pasulj čorba. Za spremanje ovog jela neophodno je pripremiti pasulj, luk, krompir, šargarepu, celer, peršun.",
+   "url": "https://www.recepti.com/kuvar/supe-i-corbe/63380-posna-pasulj-corba",
+   "izvor": "Recepti.com",
+   "kat": "  supe i corbe",
+   "kat_izvora": "juhe",
+   "datum": "2026-12-28T05:49:14Z",
+   "dodano": "2026-12-28T05:49:14Z",
+   "vrsta": "juhe",
+   "oznake": [
+    "posno"
+   ],
+   "naslov_hr": "Posna grah čorba"
+  },
+  {
+   "naslov": "Rafaelo kuglice",
+   "opis": "Recept za Rafaelo kuglice. Za spremanje poslastice neophodno je pripremiti margarin, šećer, vodu, mleko, kokos, lešnik.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63379-rafaelo-kuglice",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-28T05:49:14Z",
+   "dodano": "2026-12-28T05:49:14Z",
+   "vrsta": "kolaci",
+   "oznake": [],
+   "naslov_hr": "Rafaelo kuglice"
+  },
+  {
+   "naslov": "Kanapei",
+   "opis": "Recept za Kanape. Za spremanje ovog jela neophodno je pripremiti vodu, mleko, kvasac, šećer, so, maslac, jaja, belanca, paradajz, kačkavalj.",
+   "url": "https://www.recepti.com/kuvar/hladna-predjela/63378-kanapei",
+   "izvor": "Recepti.com",
+   "kat": "  hladna predjela",
+   "kat_izvora": "predjela",
+   "datum": "2026-12-28T05:49:14Z",
+   "dodano": "2026-12-28T05:49:14Z",
+   "vrsta": "predjela",
+   "oznake": [],
+   "naslov_hr": "Kanapei"
+  },
+  {
+   "naslov": "Posne cimet rolnice",
+   "opis": "Recept za Posne cimet rolnice. Za spremanje rolnice neophodno je pripremiti vodu, šećer, kvasac, brašno, so, vanilu, ulje, cimet, margarin.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63377-posne-cimet-rolnice",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-28T05:49:14Z",
+   "dodano": "2026-12-28T05:49:14Z",
+   "vrsta": "kolaci",
+   "oznake": [
+    "posno"
+   ],
+   "naslov_hr": "Posne cimet rolice"
+  },
+  {
+   "naslov": "Kolač sa bundevom i jabukom bez brašna",
+   "opis": "Recept za Kolač sa bundevom i jabukom bez brašna. Za spremanje poslastice neophodno je pripremiti bundevu, jabuke, šećer, keks, vanil šećer, prašak za pecivo, griz, jaja, cimet.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63376-kolac-sa-bundevom-i-jabukom-bez-brasna",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-28T05:49:14Z",
+   "dodano": "2026-12-28T05:49:14Z",
+   "vrsta": "kolaci",
+   "oznake": [],
+   "naslov_hr": "Kolač s bundevom i jabukom bez brašna"
+  },
+  {
+   "naslov": "Pečene urme sa čokoladom i orasima",
+   "opis": "Recept za Pečene urme sa čokoladom i orasima. Za spremanje poslastice neophodno je pripremiti urme, čokoladu, orah.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63375-pecene-urme-sa-cokoladom-i-orasima",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-28T05:49:14Z",
+   "dodano": "2026-12-28T05:49:14Z",
+   "vrsta": "kolaci",
+   "oznake": [],
+   "naslov_hr": "Pečene urme s čokoladom i orasima"
+  },
+  {
+   "naslov": "Integralna pogača",
+   "opis": "Recept za Integralnu pogaču. Za spremanje ovog jela neophodno je pripremiti brašno, kvasac, šećer, so, vodu, maslinovo ulje, susam.",
+   "url": "https://www.recepti.com/kuvar/pite-i-testa/63374-integralna-pogaca",
+   "izvor": "Recepti.com",
+   "kat": "  pite i testa",
+   "kat_izvora": "kruh",
+   "datum": "2026-12-28T05:49:14Z",
+   "dodano": "2026-12-28T05:49:14Z",
+   "vrsta": "kruh",
+   "oznake": [],
+   "naslov_hr": "Integralna pogača"
+  },
+  {
+   "naslov": "Slane jelkice",
+   "opis": "Recept za Slane jelkice. Za spremanje ovog predjela neophodno je pripremiti keks, feta sir, kajmak, kačkavalj, nara, šargarepu.",
+   "url": "https://www.recepti.com/kuvar/hladna-predjela/63370-slane-jelkice",
+   "izvor": "Recepti.com",
+   "kat": "  hladna predjela",
+   "kat_izvora": "predjela",
+   "datum": "2026-12-28T05:49:14Z",
+   "dodano": "2026-12-28T05:49:14Z",
+   "vrsta": "predjela",
+   "oznake": [],
+   "naslov_hr": "Slane jelkice"
+  },
   {
    "naslov": "Kocke sa mlekom u prahu i keksom",
    "opis": "Recept za Kocke sa mlekom u prahu i keksom. Za spremanje kolača neophodno je pripremiti šećer, vodu, margarin, mleko u prahu, keks.",
