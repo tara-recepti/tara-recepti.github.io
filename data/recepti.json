@@ -1,13 +1,80 @@
 {
- "osvjezeno": "2026-12-28T05:49:14Z",
+ "osvjezeno": "2026-12-29T06:15:02Z",
  "izvori": {
-  "Coolinarika": 0,
-  "Recepti.com": 15,
+  "Coolinarika": 1,
+  "Recepti.com": 3,
   "Kuhaj.hr": 0,
-  "Budget Bytes": 0,
+  "Budget Bytes": 1,
   "Prijedlozi": 0
  },
  "recepti": [
+  {
+   "naslov": "Slatki kroasani",
+   "opis": "Recept za Slatke kroasane. Za spremanje ovog jela neophodno je pripremiti kiselu vodu, ulje, slatku pavlaku, kvasac, so, brašno, nutelu, margarin.",
+   "url": "https://www.recepti.com/kuvar/pite-i-testa/63390-slatki-kroasani",
+   "izvor": "Recepti.com",
+   "kat": "  pite i testa",
+   "kat_izvora": "kruh",
+   "datum": "2026-12-29T06:15:02Z",
+   "dodano": "2026-12-29T06:15:02Z",
+   "vrsta": "kruh",
+   "oznake": [],
+   "naslov_hr": "Slatki kroasani"
+  },
+  {
+   "naslov": "Punjene lepinje",
+   "opis": "Recept za Punjene lepinje. Za spremanje ovog jela neophodno je pripremiti jogurt, prašak za pecivo, maslinovo ulje, so, brašno, maslac, sir, šunku.",
+   "url": "https://www.recepti.com/kuvar/pite-i-testa/63389-punjene-lepinje",
+   "izvor": "Recepti.com",
+   "kat": "  pite i testa",
+   "kat_izvora": "kruh",
+   "datum": "2026-12-29T06:15:02Z",
+   "dodano": "2026-12-29T06:15:02Z",
+   "vrsta": "kruh",
+   "oznake": [],
+   "naslov_hr": "Punjene lepinje"
+  },
+  {
+   "naslov": "Posne košnice",
+   "opis": "Recept za Posne košnice. Za spremanje poslastice neophodno je pripremiti vodu, šećer, orah, margarin, čokoladu, vanil šećer, keks, lešnik.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63388-posne-kosnice",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-29T06:15:02Z",
+   "dodano": "2026-12-29T06:15:02Z",
+   "vrsta": "kolaci",
+   "oznake": [
+    "posno"
+   ],
+   "naslov_hr": "Posne košnice"
+  },
+  {
+   "komentara": 790,
+   "naslov": "5 Minute Nacho Cheese Sauce",
+   "url": "https://www.budgetbytes.com/5-minute-nacho-cheese-sauce/",
+   "izvor": "Budget Bytes",
+   "opis": "This rich and tangy nacho cheese sauce only takes about 5 minutes to make and uses only real, simple ingredients.",
+   "kat": "Appetizer Recipes Dip Recipes Globally Inspired Recipes Quick Recipes Recipes Recipes under $3 Sauce Recipes Southwest Inspired Recipes Under $1 per serving Vegetarian Recipes All-Purpose Flour Butter",
+   "datum": "2026-12-28T14:30:00Z",
+   "dodano": "2026-12-29T06:15:02Z",
+   "vrsta": "predjela",
+   "oznake": [
+    "brzo"
+   ]
+  },
+  {
+   "naslov": "Panetone",
+   "opis": "Bozicni kolac",
+   "min": 240,
+   "url": "https://www.coolinarika.com/recept/panetone-2-7ba76e84-663d-4cbb-8002-ddfb869356e0",
+   "izvor": "Coolinarika",
+   "kat": "  ",
+   "datum": "2026-12-28T12:43:17Z",
+   "dodano": "2026-12-29T06:15:02Z",
+   "vrsta": "glavna",
+   "oznake": []
+  },
   {
    "naslov": "Kiseli kupus sa lososom",
    "opis": "Recept za Kiseli kupus sa lososom. Za spremanje ovog jela neophodno je pripremiti kiseli kupus, losos, luk, šargarepu, biber, alevu papriku, začin, beli luk, ulje.",
