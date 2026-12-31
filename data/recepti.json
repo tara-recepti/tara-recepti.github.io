@@ -1,13 +1,63 @@
 {
- "osvjezeno": "2026-12-30T05:42:25Z",
+ "osvjezeno": "2026-12-31T05:42:05Z",
  "izvori": {
   "Coolinarika": 0,
-  "Recepti.com": 0,
+  "Recepti.com": 3,
   "Kuhaj.hr": 0,
-  "Budget Bytes": 0,
+  "Budget Bytes": 1,
   "Prijedlozi": 0
  },
  "recepti": [
+  {
+   "naslov": "Čia puding sa kokosom i narom",
+   "opis": "Recept za Čia puding sa kokosom i narom. Za spremanje poslastice neophodno je pripremiti čia, ovsene pahuljice, kokosovo brašno, jogurt, med, nar.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63393-cia-puding-sa-kokosom-i-narom",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2026-12-31T05:42:05Z",
+   "dodano": "2026-12-31T05:42:05Z",
+   "vrsta": "kolaci",
+   "oznake": [],
+   "naslov_hr": "Čia puding s kokosom i narom"
+  },
+  {
+   "naslov": "Mafini-projice sa palentom",
+   "opis": "Recept za Mafini-projice sa palentom. Za spremanje ovog jela neophodno je pripremiti jaja, kiselo mleko, ulje, brašno, palentu, so, prašak za pecivo, sir.",
+   "url": "https://www.recepti.com/kuvar/pite-i-testa/63392-mfini-projice-sa-palentom",
+   "izvor": "Recepti.com",
+   "kat": "  pite i testa",
+   "kat_izvora": "kruh",
+   "datum": "2026-12-31T05:42:05Z",
+   "dodano": "2026-12-31T05:42:05Z",
+   "vrsta": "kruh",
+   "oznake": [],
+   "naslov_hr": "Mafini-projice s palentom"
+  },
+  {
+   "naslov": "Babini uštipci",
+   "opis": "Recept za Babini uštipci. Za spremanje ovog jela neophodno je pripremiti kvasac, vodu, šećer, so, sirće, brašno, ulje.",
+   "url": "https://www.recepti.com/kuvar/pite-i-testa/63391-babini-ustipci",
+   "izvor": "Recepti.com",
+   "kat": "  pite i testa",
+   "kat_izvora": "kruh",
+   "datum": "2026-12-31T05:42:05Z",
+   "dodano": "2026-12-31T05:42:05Z",
+   "vrsta": "kruh",
+   "oznake": [],
+   "naslov_hr": "Babini uštipci"
+  },
+  {
+   "naslov": "Hoppin’ John",
+   "url": "https://www.budgetbytes.com/hoppin-john/",
+   "izvor": "Budget Bytes",
+   "opis": "This easy Hoppin' John recipe combines canned black-eyed peas, smoky ham, Cajun seasoning, and rice for a budget-friendly New Year's meal in 45 minutes!",
+   "kat": "Bean & Grain Recipes Bean Recipes Budget Friendly Meal Prep Ideas Egg Free Recipes Main Dish Recipes Meat Recipes New Year's Eve Pork Meal Prep Recipes Pork Recipes Recipes Recipes under $10 Under $3 ",
+   "datum": "2026-12-30T14:30:00Z",
+   "dodano": "2026-12-31T05:42:05Z",
+   "vrsta": "glavna",
+   "oznake": []
+  },
   {
    "naslov": "Slatki kroasani",
    "opis": "Recept za Slatke kroasane. Za spremanje ovog jela neophodno je pripremiti kiselu vodu, ulje, slatku pavlaku, kvasac, so, brašno, nutelu, margarin.",
