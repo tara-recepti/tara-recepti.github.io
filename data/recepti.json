@@ -1,13 +1,124 @@
 {
- "osvjezeno": "2026-12-31T05:42:05Z",
+ "osvjezeno": "2027-01-01T05:46:40Z",
  "izvori": {
   "Coolinarika": 0,
-  "Recepti.com": 3,
+  "Recepti.com": 7,
   "Kuhaj.hr": 0,
   "Budget Bytes": 1,
   "Prijedlozi": 0
  },
  "recepti": [
+  {
+   "naslov": "6 recepata za posne sitne kolače",
+   "opis": "Recept za 6 recepata za posne sitne kolače. Za spremanje poslastice neophodno je pripremiti korice, šećer, vodu, margarin, posnu čokoladu, keks, džem, lešnik.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63401-6-recepata-za-posne-sitne-kolace",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2027-01-01T05:46:40Z",
+   "dodano": "2027-01-01T05:46:40Z",
+   "vrsta": "kolaci",
+   "oznake": [
+    "posno"
+   ],
+   "naslov_hr": "6 recepata za posne sitne kolače"
+  },
+  {
+   "naslov": "Popsi sa plazmom",
+   "opis": "Recept za Popse sa plazmom. Za spremanje poslastice neophodno je pripremiti margarin, mleko, plazmu, čokoladu.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63400-popsi-sa-plazmom",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2027-01-01T05:46:40Z",
+   "dodano": "2027-01-01T05:46:40Z",
+   "vrsta": "kolaci",
+   "oznake": [],
+   "naslov_hr": "Popsi s plazmom"
+  },
+  {
+   "naslov": "Posna sarma sa prosom",
+   "opis": "Recept za Posnu sarmu sa prosom. Za spremanje ovog jela neophodno je pripremiti kiseli kupus, luk, pirinač, proso, šargarepu, beli luk, praziluk, ulje, vodu, lovor, so, biber, začin.",
+   "url": "https://www.recepti.com/kuvar/glavna-jela/63399-posna-sarma-sa-prosom",
+   "izvor": "Recepti.com",
+   "kat": "  glavna jela",
+   "kat_izvora": "glavna",
+   "datum": "2027-01-01T05:46:40Z",
+   "dodano": "2027-01-01T05:46:40Z",
+   "vrsta": "glavna",
+   "oznake": [
+    "posno"
+   ],
+   "naslov_hr": "Posna sarma s prosom"
+  },
+  {
+   "naslov": "Slatki praznični štapići, posno",
+   "opis": "Recept za Slatki praznični štapići, posno. Za spremanje poslastice neophodno je pripremiti vodu, šećer, prašak za pecivo, kvasac, kakao.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63398-slatki-praznicni-stapici-posno",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2027-01-01T05:46:40Z",
+   "dodano": "2027-01-01T05:46:40Z",
+   "vrsta": "kolaci",
+   "oznake": [
+    "posno"
+   ],
+   "naslov_hr": "Slatki praznični štapići, posno"
+  },
+  {
+   "naslov": "Posne snikers bombice",
+   "opis": "Recept za Posne snikers bombice. Za spremanje poslastice neophodno je pripremiti šećer, margarin, vodu, kikirki, keks, čokoladu.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63397-posne-snikers-bombice",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2027-01-01T05:46:40Z",
+   "dodano": "2027-01-01T05:46:40Z",
+   "vrsta": "kolaci",
+   "oznake": [
+    "posno"
+   ],
+   "naslov_hr": "Posne snikers bombice"
+  },
+  {
+   "naslov": "Praznični keksići",
+   "opis": "Recept za Prazničn keksiće. Za spremanje poslastice neophodno je pripremiti brašno, margarin, prah šećer, vanil, šećer, limun.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63395-praznicni-keksici",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2027-01-01T05:46:40Z",
+   "dodano": "2027-01-01T05:46:40Z",
+   "vrsta": "kolaci",
+   "oznake": [],
+   "naslov_hr": "Praznični keksići"
+  },
+  {
+   "naslov": "Novogodišnji venčić",
+   "opis": "Recept za Novogodišnji venčić. Za spremanje ovog jela neophodno je pripremiti lisnato testo, lešnik, urme, kakao, vanil šećer, vodu, lesnik, badem.",
+   "url": "https://www.recepti.com/kuvar/pite-i-testa/63394-novogodisnji-vencic",
+   "izvor": "Recepti.com",
+   "kat": "  pite i testa",
+   "kat_izvora": "kruh",
+   "datum": "2027-01-01T05:46:40Z",
+   "dodano": "2027-01-01T05:46:40Z",
+   "vrsta": "kruh",
+   "oznake": [],
+   "naslov_hr": "Novogodišnji venčić"
+  },
+  {
+   "komentara": 186,
+   "naslov": "Chicken Congee",
+   "url": "https://www.budgetbytes.com/instant-pot-congee-jook/",
+   "izvor": "Budget Bytes",
+   "opis": "Chicken Congee is a warm and comforting porridge with endless possibilities for fun toppings. This classic dish can be made in the Instant Pot or on the stovetop!",
+   "kat": "Asian Inspired Recipes Bean & Grain Recipes Breakfast Recipes Budget Friendly Meal Prep Ideas Chicken Breast Recipes Chicken Meal Prep Chicken Recipes Globally Inspired Recipes Main Dish Recipes Meat ",
+   "datum": "2026-12-31T14:30:00Z",
+   "dodano": "2027-01-01T05:46:40Z",
+   "vrsta": "dorucak",
+   "oznake": []
+  },
   {
    "naslov": "Čia puding sa kokosom i narom",
    "opis": "Recept za Čia puding sa kokosom i narom. Za spremanje poslastice neophodno je pripremiti čia, ovsene pahuljice, kokosovo brašno, jogurt, med, nar.",
