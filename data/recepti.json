@@ -86,7 +86,10 @@
    "oznake": [
     "posno"
    ],
-   "naslov_hr": "Mini posne fokače"
+   "naslov_hr": "Mini posne focaccie sa sušenim rajčicama",
+   "cijeli": "ac0dc0e8e386",
+   "opis_hr": "Male mekane focaccie pečene u kalupu za muffine, s udubinama punjenim sušenim cherry rajčicama u maslinovom ulju.",
+   "min": 120
   },
   {
    "naslov": "Novogodišnji keksići",
@@ -268,7 +271,10 @@
    "dodano": "2027-01-01T05:46:40Z",
    "vrsta": "kruh",
    "oznake": [],
-   "naslov_hr": "Novogodišnji venčić"
+   "naslov_hr": "Novogodišnji vjenčić od lisnatog tijesta",
+   "cijeli": "4c9eb0f193fc",
+   "opis_hr": "Zvjezdice od lisnatog tijesta punjene kremom od datulja, lješnjaka i kakaa, složene u vijenac s mašnom u sredini.",
+   "min": 105
   },
   {
    "komentara": 186,
@@ -313,7 +319,10 @@
    "dodano": "2026-12-31T05:42:05Z",
    "vrsta": "kruh",
    "oznake": [],
-   "naslov_hr": "Mafini-projice s palentom"
+   "naslov_hr": "Projice s palentom iz kalupa za muffine",
+   "cijeli": "f649eb6b5910",
+   "opis_hr": "Brze slane projice od palente i brašna s jogurtom, po želji sa sirom, pečene u kalupu za muffine.",
+   "min": 30
   },
   {
    "naslov": "Babini uštipci",
@@ -326,7 +335,10 @@
    "dodano": "2026-12-31T05:42:05Z",
    "vrsta": "kruh",
    "oznake": [],
-   "naslov_hr": "Babini uštipci"
+   "naslov_hr": "Bakini uštipci",
+   "cijeli": "1a1b0ef1aa7f",
+   "opis_hr": "Stari recept za dizane uštipke od samo nekoliko sastojaka, s malo octa u tijestu.",
+   "min": 45
   },
   {
    "naslov": "Hoppin’ John",
@@ -354,7 +366,10 @@
    "dodano": "2026-12-29T06:15:02Z",
    "vrsta": "kruh",
    "oznake": [],
-   "naslov_hr": "Slatki kroasani"
+   "naslov_hr": "Slatki kroasani s Nutellom",
+   "cijeli": "a6a775381622",
+   "opis_hr": "Domaći kroasani od pet listova tijesta premazanih maslacem, punjeni Nutellom i posuti šećerom u prahu.",
+   "min": 90
   },
   {
    "naslov": "Punjene lepinje",
@@ -367,7 +382,10 @@
    "dodano": "2026-12-29T06:15:02Z",
    "vrsta": "kruh",
    "oznake": [],
-   "naslov_hr": "Punjene lepinje"
+   "naslov_hr": "Punjene lepinje iz tave",
+   "cijeli": "a3c6787b8ef0",
+   "opis_hr": "Brze lepinje od grčkog jogurta bez kvasca, punjene sirom i šunkom i pečene u tavi po 4 minute sa svake strane.",
+   "min": 40
   },
   {
    "naslov": "Posne košnice",
@@ -500,7 +518,10 @@
    "oznake": [
     "posno"
    ],
-   "naslov_hr": "Posna keks torta s bananama"
+   "naslov_hr": "Posna keks torta s bananama",
+   "cijeli": "cff3fa32736a",
+   "opis_hr": "Keksi umočeni u sok od jabuke i slagani s kremom od zgnječenih banana i posnog šlaga. Bez pečenja.",
+   "min": 60
   },
   {
    "naslov": "Musaka sa krompirom, klasična",
@@ -549,7 +570,10 @@
    "oznake": [
     "posno"
    ],
-   "naslov_hr": "Posna grah čorba"
+   "naslov_hr": "Posna čorba od graha s rezancima",
+   "cijeli": "64af1f75ea2b",
+   "opis_hr": "Gusta posna juha od bijelog graha s povrćem i paprikom, a pri kraju idu domaći posni rezanci.",
+   "min": 60
   },
   {
    "naslov": "Rafaelo kuglice",
@@ -644,7 +668,10 @@
    "dodano": "2026-12-28T05:49:14Z",
    "vrsta": "kruh",
    "oznake": [],
-   "naslov_hr": "Integralna pogača"
+   "naslov_hr": "Integralna pogača sa sezamom",
+   "cijeli": "e3610ade3f3e",
+   "opis_hr": "Dizana pogača od integralnog pšeničnog brašna posuta sezamom, izrezana na štapiće kad se ohladi.",
+   "min": 150
   },
   {
    "naslov": "Slane jelkice",
@@ -691,7 +718,10 @@
    "oznake": [
     "posno"
    ],
-   "naslov_hr": "Posna salata s cveklom i ribom"
+   "naslov_hr": "Posna slojevita salata s ciklom i tunom",
+   "cijeli": "1019b1db3514",
+   "opis_hr": "Slojevi ribane cikle, krumpira, tune, kiselih krastavaca i mrkve s posnom majonezom, posuti sezamom i sirom. Stoji u hladnjaku preko noći.",
+   "min": 80
   },
   {
    "naslov": "Posne kocke sa ajvarom",
@@ -806,7 +836,10 @@
    "dodano": "2026-12-25T05:41:29Z",
    "vrsta": "kruh",
    "oznake": [],
-   "naslov_hr": "Starinska pita sa sirom"
+   "naslov_hr": "Starinska pita sa sirom",
+   "cijeli": "01d6ee0cbb4d",
+   "opis_hr": "Gusto dizano tijesto s malo kukuruznog brašna u koje se umiješa izmrvljeni sir i jaje, pa se peče u okruglom kalupu.",
+   "min": 90
   },
   {
    "naslov": "Posne sarmice u vinovom lišću",
@@ -836,7 +869,10 @@
    "oznake": [
     "posno"
    ],
-   "naslov_hr": "Posna pogača"
+   "naslov_hr": "Posna pogača",
+   "cijeli": "1b33fe36c0ed",
+   "opis_hr": "Jednostavna dizana pogača od brašna, vode, ulja i kvasca, premazana uljem čim izađe iz pećnice.",
+   "min": 120
   },
   {
    "naslov": "Posni složenac od krompira i pirinča",
@@ -867,7 +903,10 @@
    "dodano": "2026-12-25T05:41:29Z",
    "vrsta": "kruh",
    "oznake": [],
-   "naslov_hr": "Pita s krumpirom i prazilukom"
+   "naslov_hr": "Posni puževi s krumpirom i porilukom",
+   "cijeli": "8bef151cd481",
+   "opis_hr": "Domaće razvučeno tijesto slagano s pireom od krumpira i poriluka, izrezano u trake i uvijeno u spirale.",
+   "min": 90
   },
   {
    "naslov": "Praznična salata",
@@ -880,7 +919,10 @@
    "dodano": "2026-12-25T05:41:29Z",
    "vrsta": "salate",
    "oznake": [],
-   "naslov_hr": "Praznična salata"
+   "naslov_hr": "Praznična salata u obliku vijenca",
+   "cijeli": "6c0e4c221729",
+   "opis_hr": "Francuska salata od kuhanog povrća, šunke i kiselih krastavaca s majonezom, oblikovana u vijenac i posuta sirom i žumanjkom.",
+   "min": 60
   },
   {
    "naslov": "Čoko moko torta sa voćem",
@@ -893,7 +935,10 @@
    "dodano": "2026-12-25T05:41:29Z",
    "vrsta": "kolaci",
    "oznake": [],
-   "naslov_hr": "Čoko moko torta s voćem"
+   "naslov_hr": "Čoko moko torta s crvenim voćem",
+   "cijeli": "37ca22a8b161",
+   "opis_hr": "Gotove tamne kore natopljene čokoladnim mlijekom, slagane s kremom od keksa i vrhnja i nadjevom od crvenog voća.",
+   "min": 60
   },
   {
    "naslov": "Dalgona kafa",
@@ -938,7 +983,10 @@
    "dodano": "2026-12-25T05:41:29Z",
    "vrsta": "kruh",
    "oznake": [],
-   "naslov_hr": "Štrudla s makom i grizom"
+   "naslov_hr": "Štrudla s makom i grizom",
+   "cijeli": "399c50ff2a33",
+   "opis_hr": "Dizano tijesto smotano s nadjevom od maka kuhanog u mlijeku s grizom.",
+   "min": 120
   },
   {
    "naslov": "Korpice od krompira",
@@ -951,7 +999,10 @@
    "dodano": "2026-12-25T05:41:29Z",
    "vrsta": "predjela",
    "oznake": [],
-   "naslov_hr": "Korpice od krumpira"
+   "naslov_hr": "Košarice od krumpira sa sirom i šunkom",
+   "cijeli": "0e7efc205fb5",
+   "opis_hr": "Tanke ploške krumpira složene u kalup za muffine kao košarice, punjene sirom, šunkom i kačkavaljem, s ajvarom i krastavcem na vrhu.",
+   "min": 90
   },
   {
    "naslov": "Posne palačinke sa fantom",
@@ -966,7 +1017,10 @@
    "oznake": [
     "posno"
    ],
-   "naslov_hr": "Posne palačinke s fantom"
+   "naslov_hr": "Posne palačinke s Fantom",
+   "cijeli": "a3e79a9852f0",
+   "opis_hr": "Tanke posne palačinke bez jaja i mlijeka, sa sokom od naranče s mjehurićima i mineralnom vodom u tijestu.",
+   "min": 40
   },
   {
    "komentara": 57,
@@ -1032,7 +1086,10 @@
    "oznake": [
     "posno"
    ],
-   "naslov_hr": "Posni vazdušasti uštipci"
+   "naslov_hr": "Posni prozračni uštipci",
+   "cijeli": "d0a7681574a5",
+   "opis_hr": "Mekani dizani uštipci s mineralnom vodom i malo octa, zbog kojeg upiju manje ulja.",
+   "min": 60
   },
   {
    "naslov": "Posna Grilijaž oblanda",
@@ -1126,7 +1183,10 @@
    "oznake": [
     "posno"
    ],
-   "naslov_hr": "Posna torta s čajnim kolutićima"
+   "naslov_hr": "Posna torta s čajnim kolutićima",
+   "cijeli": "bd38824aad20",
+   "opis_hr": "Čajni kolutići slagani s voćem i tri posne kreme od pudinga: od jagode, čokolade i vanilije. Torta bez pečenja.",
+   "min": 240
   },
   {
    "naslov": "Pizza venac",
@@ -1139,7 +1199,10 @@
    "dodano": "2026-12-23T05:38:05Z",
    "vrsta": "kruh",
    "oznake": [],
-   "naslov_hr": "Pizza venac"
+   "naslov_hr": "Pizza vijenac",
+   "cijeli": "51f7e1bec47f",
+   "opis_hr": "Dizano tijesto s kečapom, šunkom i kačkavaljem, izrezano u sredini i preklopljeno preko nadjeva u obliku vijenca.",
+   "min": 90
   },
   {
    "naslov": "Kolač sa rogačem i višnjama",
@@ -1219,7 +1282,10 @@
    "oznake": [
     "posno"
    ],
-   "naslov_hr": "Jelenina voćna posna torta"
+   "naslov_hr": "Jelenina posna voćna torta",
+   "cijeli": "fc6841d1d7eb",
+   "opis_hr": "Posni keksi natopljeni sokom od naranče, krema od pudinga od vanilije i margarina te sloj voća po izboru: banana, kivi, ananas.",
+   "min": 180
   },
   {
    "naslov": "Perkelt sa šampinjonima i pilećim želucem",
@@ -1373,7 +1439,10 @@
    "dodano": "2026-12-21T05:49:19Z",
    "vrsta": "predjela",
    "oznake": [],
-   "naslov_hr": "Španski omlet s krumpirom"
+   "naslov_hr": "Španjolski omlet s krumpirom",
+   "cijeli": "d829625a629d",
+   "opis_hr": "Tortilla de patatas: tanko narezan krumpir i luk polako prženi na ulju, pomiješani s jajima i pečeni u tavi s obje strane.",
+   "min": 40
   },
   {
    "naslov": "Keksi sa cimetom",
@@ -1402,7 +1471,10 @@
    "dodano": "2026-12-21T05:49:19Z",
    "vrsta": "kolaci",
    "oznake": [],
-   "naslov_hr": "Mamina omiljena torta"
+   "naslov_hr": "Mamina omiljena torta od keksa",
+   "cijeli": "2f808015a153",
+   "opis_hr": "Torta bez pečenja od mljevenog keksa, slatkog vrhnja, bananica, žele bombona i čokolade, prelivena čokoladom i ukrašena šlagom.",
+   "min": 30
   },
   {
    "naslov": "Crvena torta",
@@ -1446,7 +1518,10 @@
    "dodano": "2026-12-21T05:49:19Z",
    "vrsta": "kolaci",
    "oznake": [],
-   "naslov_hr": "Torta trio"
+   "naslov_hr": "Torta Trio s karamelom i čokoladom",
+   "cijeli": "d8b742eac2a8",
+   "opis_hr": "Gotove tamne kore slagane s tri kreme: od karamel pudinga, od Plazma keksa s vrhnjem i od čokoladnog ganachea. Bez pečenja.",
+   "min": 60
   },
   {
    "naslov": "Čoko oranž rozenka",
@@ -1459,7 +1534,10 @@
    "dodano": "2026-12-21T05:49:19Z",
    "vrsta": "kolaci",
    "oznake": [],
-   "naslov_hr": "Čoko oranž rozenka"
+   "naslov_hr": "Čoko-oranž rozenka",
+   "cijeli": "35bdf6925d04",
+   "opis_hr": "Rozen oblande slagane s čokoladnom kremom kuhanom u soku od naranče. Kolač bez pečenja.",
+   "min": 60
   },
   {
    "naslov": "Griz poriluk čorba",
@@ -1472,7 +1550,10 @@
    "dodano": "2026-12-21T05:49:19Z",
    "vrsta": "juhe",
    "oznake": [],
-   "naslov_hr": "Griz poriluk čorba"
+   "naslov_hr": "Juha od griza i poriluka",
+   "cijeli": "5a08a5a69225",
+   "opis_hr": "Brza juha od prženog griza i poriluka, gotova za dvadeset minuta, s malo kiselog vrhnja pri posluživanju.",
+   "min": 20
   },
   {
    "naslov": "Mini palačinke sa ovsenim pahuljicama i bananama",

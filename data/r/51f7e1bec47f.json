@@ -1,0 +1,33 @@
+{
+ "id": "51f7e1bec47f",
+ "naslov": "Pizza vijenac",
+ "uvod": "Dizano tijesto s kečapom, šunkom i kačkavaljem, izrezano u sredini i preklopljeno preko nadjeva u obliku vijenca.",
+ "porcije": 8,
+ "min": 90,
+ "tezina": "Srednje",
+ "sastojci": [
+  "Tijesto:",
+  "400 ml mlijeka",
+  "200 ml ulja",
+  "1 žlica šećera",
+  "1 žličica soli",
+  "1 kocka svježeg kvasca",
+  "oko 900 do 1000 g brašna",
+  "Nadjev:",
+  "200 ml kečapa",
+  "200 g šunke",
+  "200 g kačkavalja",
+  "5 g origana"
+ ],
+ "koraci": [
+  "U mlako mlijeko dodaj šećer, sol i razmrvljeni kvasac i miješaj dok se ne otopi. Umiješaj brašno, dodaj ulje i zamijesi glatko tijesto. Ostavi ga da naraste.",
+  "Naraslo tijesto razvaljaj u lim. U sredini okruglom posudom označi krug i podijeli ga na 8 dijelova, poput torte.",
+  "Prsten tijesta oko kruga premaži kečapom, pospi naribanom šunkom, pa naribanim kačkavaljem i origanom.",
+  "Izrezane trokute iz sredine preklopi preko nadjeva prema van.",
+  "Peci na 200 °C 25 minuta."
+ ],
+ "crtez": "muffin",
+ "izvor": "Recepti.com",
+ "url": "https://www.recepti.com/kuvar/pite-i-testa/63343-pizza-venac",
+ "vrsta": "kruh"
+}
