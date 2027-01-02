@@ -1,13 +1,136 @@
 {
- "osvjezeno": "2027-01-01T05:46:40Z",
+ "osvjezeno": "2027-01-02T05:30:14Z",
  "izvori": {
   "Coolinarika": 0,
-  "Recepti.com": 7,
+  "Recepti.com": 8,
   "Kuhaj.hr": 0,
   "Budget Bytes": 1,
   "Prijedlozi": 0
  },
  "recepti": [
+  {
+   "naslov": "Krofnice iz aparata",
+   "opis": "",
+   "url": "https://www.recepti.com/kuvar/kolaci/63412-krofnice-iz-aparata",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2027-01-02T05:30:14Z",
+   "dodano": "2027-01-02T05:30:14Z",
+   "vrsta": "kolaci",
+   "oznake": [],
+   "naslov_hr": "Krofnice iz aparata"
+  },
+  {
+   "naslov": "Pljeskavice",
+   "opis": "Recept za Pljeskavice. Za spremanje ovog jela neophodno je pripremiti svinjsko meso, beli luk, so, biber, sodu bikarbonu, prezle, jaja.",
+   "url": "https://www.recepti.com/kuvar/glavna-jela/63408-pljeskavice",
+   "izvor": "Recepti.com",
+   "kat": "  glavna jela",
+   "kat_izvora": "glavna",
+   "datum": "2027-01-02T05:30:14Z",
+   "dodano": "2027-01-02T05:30:14Z",
+   "vrsta": "glavna",
+   "oznake": [],
+   "naslov_hr": "Pljeskavice"
+  },
+  {
+   "naslov": "Posni crni kolač",
+   "opis": "Recept za Posni crni kolač. Za spremanje kolača neophodno je pripremiti brašno, šećer, ulje, kiselu vodu, sodu bikarbonu, kakao, cimet, vanil šećer.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63407-posni-crni-kolac",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2027-01-02T05:30:14Z",
+   "dodano": "2027-01-02T05:30:14Z",
+   "vrsta": "kolaci",
+   "oznake": [
+    "posno"
+   ],
+   "naslov_hr": "Posni crni kolač"
+  },
+  {
+   "naslov": "Posni trouglići sa sirom",
+   "opis": "Recept za Posne trougliće sa sirom. Za spremanje peciva neophodno je pripremiti kore, feta, ulje.",
+   "url": "https://www.recepti.com/kuvar/pite-i-testa/63406-posni-trouglici-sa-sirom",
+   "izvor": "Recepti.com",
+   "kat": "  pite i testa",
+   "kat_izvora": "kruh",
+   "datum": "2027-01-02T05:30:14Z",
+   "dodano": "2027-01-02T05:30:14Z",
+   "vrsta": "kruh",
+   "oznake": [
+    "posno"
+   ],
+   "naslov_hr": "Posni trokutići sa sirom"
+  },
+  {
+   "naslov": "Mini posne fokače",
+   "opis": "Recept za Mini posne fokače. Za spremanje ovog jela neophodno je pripremiti brašno, vodu, kvasac, prašak za pecivo, šećer, so, ulje, čeri paradajz.",
+   "url": "https://www.recepti.com/kuvar/pite-i-testa/63405-mini-posne-fokace",
+   "izvor": "Recepti.com",
+   "kat": "  pite i testa",
+   "kat_izvora": "kruh",
+   "datum": "2027-01-02T05:30:14Z",
+   "dodano": "2027-01-02T05:30:14Z",
+   "vrsta": "kruh",
+   "oznake": [
+    "posno"
+   ],
+   "naslov_hr": "Mini posne fokače"
+  },
+  {
+   "naslov": "Novogodišnji keksići",
+   "opis": "Recept za Novogodišnji keksići. Za spremanje poslastice neophodno je pripremiti maslac, šećer, vanilu, jaja, cimet, so, brašno.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63404-novogodisnji-keksici",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2027-01-02T05:30:14Z",
+   "dodano": "2027-01-02T05:30:14Z",
+   "vrsta": "kolaci",
+   "oznake": [],
+   "naslov_hr": "Novogodišnji keksići"
+  },
+  {
+   "naslov": "Rum dugmići (posni)",
+   "opis": "Recept za Rum dugmići (posni). Za spremanje poslastica neophodno je pripremiti keks, šećer, margarin, kakao, čokoladu, orah, rum, džem.",
+   "url": "https://www.recepti.com/kuvar/kolaci/63403-rum-dugmici-posni",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2027-01-02T05:30:14Z",
+   "dodano": "2027-01-02T05:30:14Z",
+   "vrsta": "kolaci",
+   "oznake": [
+    "posno"
+   ],
+   "naslov_hr": "Rum dugmići (posni)"
+  },
+  {
+   "naslov": "Trouglovi sa krem bananicama i kružiće sa želeom",
+   "opis": "Recept za Trouglovi sa krem bananicama i kružiće sa želeom. Za spremanje poslastice neophodno je pripremiti",
+   "url": "https://www.recepti.com/kuvar/kolaci/63402-trouglovi-sa-krem-bananicama-i-kruzice-sa-zeleom",
+   "izvor": "Recepti.com",
+   "kat": "  kolaci",
+   "kat_izvora": "kolaci",
+   "datum": "2027-01-02T05:30:14Z",
+   "dodano": "2027-01-02T05:30:14Z",
+   "vrsta": "kolaci",
+   "oznake": [],
+   "naslov_hr": "Trokuti s krem bananicama i kružiće sa želeom"
+  },
+  {
+   "naslov": "Pork Fried Rice",
+   "url": "https://www.budgetbytes.com/pork-fried-rice/",
+   "izvor": "Budget Bytes",
+   "opis": "This homemade Pork Fried Rice recipe is packed with golden-brown pork, scrambled eggs, veggies, and a savory sauce. Ready in 35 minutes with leftover rice!",
+   "kat": "Asian Inspired Recipes Bean & Grain Recipes Budget Friendly Meal Prep Ideas Dairy Free Recipes Globally Inspired Recipes Main Dish Recipes Meat Recipes Pork Meal Prep Recipes Pork Recipes Recipes Reci",
+   "datum": "2027-01-01T14:30:00Z",
+   "dodano": "2027-01-02T05:30:14Z",
+   "vrsta": "glavna",
+   "oznake": []
+  },
   {
    "naslov": "6 recepata za posne sitne kolače",
    "opis": "Recept za 6 recepata za posne sitne kolače. Za spremanje poslastice neophodno je pripremiti korice, šećer, vodu, margarin, posnu čokoladu, keks, džem, lešnik.",
