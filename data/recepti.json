@@ -32,7 +32,10 @@
    "dodano": "2027-01-02T05:30:14Z",
    "vrsta": "glavna",
    "oznake": [],
-   "naslov_hr": "Pljeskavice"
+   "naslov_hr": "Pljeskavice iz pećnice",
+   "cijeli": "4cdaddc62694",
+   "opis_hr": "Sočne pljeskavice od svinjetine i junetine s lukom, pečene na limu u pećnici umjesto na roštilju.",
+   "min": 60
   },
   {
    "naslov": "Posni crni kolač",
@@ -176,7 +179,10 @@
    "oznake": [
     "posno"
    ],
-   "naslov_hr": "Posna sarma s prosom"
+   "naslov_hr": "Posna sarma s prosom i rižom",
+   "cijeli": "637326afccfa",
+   "opis_hr": "Kiseli kupus punjen rižom, prosom i povrćem, a na kraju preliven zaprškom od paprike.",
+   "min": 120
   },
   {
    "naslov": "Slatki praznični štapići, posno",
@@ -389,7 +395,10 @@
    "dodano": "2026-12-28T05:49:14Z",
    "vrsta": "glavna",
    "oznake": [],
-   "naslov_hr": "Kiseli kupus s lososom"
+   "naslov_hr": "Kiseli kupus s lososom iz pećnice",
+   "cijeli": "40c09369112d",
+   "opis_hr": "Posni kiseli kupus zapečen sa svježim lososom, a na kraju s komadima dimljenog lososa na vrhu.",
+   "min": 90
   },
   {
    "naslov": "Salata sa tunom i narom",
@@ -419,7 +428,10 @@
    "oznake": [
     "posno"
    ],
-   "naslov_hr": "Posni šampinjoni s vrhnjem"
+   "naslov_hr": "Posni šampinjoni s porilukom u umaku od biljnog vrhnja",
+   "cijeli": "32fd35f269ff",
+   "opis_hr": "Šampinjoni i poriluk u kremastom umaku od biljnog vrhnja za kuhanje. Brzo posno jelo za pola sata.",
+   "min": 30
   },
   {
    "naslov": "Posni pohovani karfiol sa kačkavaljem",
@@ -434,7 +446,10 @@
    "oznake": [
     "posno"
    ],
-   "naslov_hr": "Posni pohovani karfiol s kačkavaljem"
+   "naslov_hr": "Posna pohana cvjetača s biljnim sirom",
+   "cijeli": "01d605e021ac",
+   "opis_hr": "Cvjetovi cvjetače u hrskavom tijestu od mineralne vode i začina, prekriveni otopljenim biljnim sirom.",
+   "min": 60
   },
   {
    "naslov": "Posna keks torta sa bananama",
@@ -462,7 +477,10 @@
    "dodano": "2026-12-28T05:49:14Z",
    "vrsta": "glavna",
    "oznake": [],
-   "naslov_hr": "Musaka s krumpirom, klasična"
+   "naslov_hr": "Klasična musaka s krumpirom",
+   "cijeli": "1a24553c81c4",
+   "opis_hr": "Slojevi tanko narezanog krumpira i mljevenog mesa s lukom, preliveni jajima i mlijekom i pečeni dok ne porumene.",
+   "min": 80
   },
   {
    "naslov": "Posna slavska sarma",
@@ -477,7 +495,10 @@
    "oznake": [
     "posno"
    ],
-   "naslov_hr": "Posna slavska sarma"
+   "naslov_hr": "Posna sarma s rižom i dimljenom ribom",
+   "cijeli": "a19a72139f4a",
+   "opis_hr": "Velika posna sarma za blagdane: kiseli kupus punjen rižom, lukom i krumpirom, kuhan s komadima dimljene ribe.",
+   "min": 120
   },
   {
    "naslov": "Posna pasulj čorba",
@@ -518,7 +539,10 @@
    "dodano": "2026-12-28T05:49:14Z",
    "vrsta": "predjela",
    "oznake": [],
-   "naslov_hr": "Kanapei"
+   "naslov_hr": "Kanapei u domaćim pecivima",
+   "cijeli": "ce6c97f7e145",
+   "opis_hr": "Mala domaća peciva prerezana i punjena kačkavaljem, krastavcem, suhim mesom i rajčicom, učvršćena čačkalicom s cherry rajčicom.",
+   "min": 90
   },
   {
    "naslov": "Posne cimet rolnice",
@@ -585,7 +609,10 @@
    "dodano": "2026-12-28T05:49:14Z",
    "vrsta": "predjela",
    "oznake": [],
-   "naslov_hr": "Slane jelkice"
+   "naslov_hr": "Slane jelkice od sira",
+   "cijeli": "32844f1c0d05",
+   "opis_hr": "Blagdansko predjelo: stošci od fete, kajmaka i kačkavalja na slanim krekerima, posuti koprom i narom, s mrkvinom zvijezdom na vrhu.",
+   "min": 20
   },
   {
    "naslov": "Kocke sa mlekom u prahu i keksom",
@@ -658,7 +685,10 @@
    "oznake": [
     "posno"
    ],
-   "naslov_hr": "Posna pita sa šampinjonima i ajvarom"
+   "naslov_hr": "Posna pita sa šampinjonima i ajvarom",
+   "cijeli": "28145bdf224a",
+   "opis_hr": "Rolane kore punjene šampinjonima, porilukom i ajvarom, premazane mješavinom griza, ulja i mineralne vode.",
+   "min": 90
   },
   {
    "naslov": "Posne slane rozen kocke",
@@ -673,7 +703,10 @@
    "oznake": [
     "posno"
    ],
-   "naslov_hr": "Posne slane rozen kocke"
+   "naslov_hr": "Posne slane kocke od rozen kora",
+   "cijeli": "fe9e66ab1e11",
+   "opis_hr": "Tanke kore punjene s tri posna nadjeva: ajvarom, blitvom i šampinjonima. Bez pečenja, samo se ohlade i izrežu.",
+   "min": 60
   },
   {
    "naslov": "Posni rolat u oblandi s povrćem i kuglice sa mlevenom paprikom",
@@ -688,7 +721,10 @@
    "oznake": [
     "posno"
    ],
-   "naslov_hr": "Posni rolat u oblandi s povrćem i kuglice s mlevenom paprikom"
+   "naslov_hr": "Posni rolat od krumpira u oblandi i kuglice s paprikom",
+   "cijeli": "17f96e30692f",
+   "opis_hr": "Dva posna predjela od krumpira: rolat u oblandi s povrćem i kiselim krastavcima, i kuglice uvaljane u slatku papriku.",
+   "min": 60
   },
   {
    "naslov": "Slow Cooker Meatballs",
@@ -761,7 +797,10 @@
    "oznake": [
     "posno"
    ],
-   "naslov_hr": "Posni složenac od krumpira i riže"
+   "naslov_hr": "Posni složenac od krumpira i riže",
+   "cijeli": "a1c96372d064",
+   "opis_hr": "Slojevi krumpira i riže s lukom i paprikom, zaliveni vodom i pečeni pod folijom. Jeftino i zasitno posno jelo.",
+   "min": 60
   },
   {
    "naslov": "Pita sa krompirom i prazilukom",
@@ -915,7 +954,10 @@
    "oznake": [
     "posno"
    ],
-   "naslov_hr": "Posni grah s povrćem i pinđurom"
+   "naslov_hr": "Posni grah s pečenom paprikom i pinđurom",
+   "cijeli": "572884d60d29",
+   "opis_hr": "Brzi posni grah iz konzerve s pečenim paprikama i pinđurom, koji mu daje gust i malo slatkast umak.",
+   "min": 70
   },
   {
    "naslov": "Posni vazdušasti uštipci",
@@ -958,7 +1000,10 @@
    "dodano": "2026-12-23T05:38:05Z",
    "vrsta": "glavna",
    "oznake": [],
-   "naslov_hr": "Batat iz rerne"
+   "naslov_hr": "Batat iz pećnice s češnjakom i ružmarinom",
+   "cijeli": "48a580655cc8",
+   "opis_hr": "Komadi slatkog krumpira pečeni s cijelim češnjakom i svježim ružmarinom. Jednostavan prilog za pola sata u pećnici.",
+   "min": 50
   },
   {
    "naslov": "Doručak iz air fryer-a",
@@ -971,7 +1016,10 @@
    "dodano": "2026-12-23T05:38:05Z",
    "vrsta": "glavna",
    "oznake": [],
-   "naslov_hr": "Doručak iz air fryer-a"
+   "naslov_hr": "Pomfrit s piletinom i sirom iz air fryera",
+   "cijeli": "26c3b3db5581",
+   "opis_hr": "Brzi obrok za dvoje: pomfrit, komadići piletine i otopljeni kačkavalj, sve pečeno u air fryeru za četvrt sata.",
+   "min": 25
   },
   {
    "naslov": "Paša lokum (Sultanova sarma)",
@@ -1051,7 +1099,10 @@
    "dodano": "2026-12-23T05:38:05Z",
    "vrsta": "predjela",
    "oznake": [],
-   "naslov_hr": "Korneti od integralnih tortilja"
+   "naslov_hr": "Korneti od integralnih tortilja sa sirom i ajvarom",
+   "cijeli": "79f44ef5504a",
+   "opis_hr": "Polovice tortilja smotane u kornete, pečene sa sezamom i punjene namazom od sira, vrhnja, ajvara i šunke.",
+   "min": 60
   },
   {
    "naslov": "Posno predjelo",
@@ -1109,7 +1160,10 @@
    "dodano": "2026-12-23T05:38:05Z",
    "vrsta": "glavna",
    "oznake": [],
-   "naslov_hr": "Perkelt sa šampinjonima i pilećim želucem"
+   "naslov_hr": "Perkelt od pilećih želudaca sa šampinjonima i žličnjacima",
+   "cijeli": "64fc8fcad99f",
+   "opis_hr": "Pileći želuci pirjani u soku od rajčice i paprike sa šampinjonima, uz domaće žličnjake od jaja i brašna.",
+   "min": 50
   },
   {
    "naslov": "Mak pita",
@@ -1197,7 +1251,10 @@
    "oznake": [
     "posno"
    ],
-   "naslov_hr": "Posni pica rolat"
+   "naslov_hr": "Posni pizza rolat",
+   "cijeli": "7b27514be66f",
+   "opis_hr": "Kore premazane mješavinom brašna i mineralne vode, punjene kečapom, šampinjonima, kiselim krastavcima i posnim sirom, smotane i pečene.",
+   "min": 40
   },
   {
    "naslov": "Posna salata od praziluka i krompira",
@@ -1212,7 +1269,10 @@
    "oznake": [
     "posno"
    ],
-   "naslov_hr": "Posna salata od praziluka i krumpira"
+   "naslov_hr": "Posna salata od krumpira i poriluka",
+   "cijeli": "ebdb7c277435",
+   "opis_hr": "Kuhani krumpir, sitno sjeckani poriluk i posna majoneza. Jednostavna salata za posne dane.",
+   "min": 40
   },
   {
    "naslov": "Lažni čupavci sa grizom i mlevenim keksom",
@@ -1292,7 +1352,10 @@
    "oznake": [
     "posno"
    ],
-   "naslov_hr": "Posni desert s rižom i voćem"
+   "naslov_hr": "Posni puding od riže i banane s umakom od malina",
+   "cijeli": "8f17ba9fdc06",
+   "opis_hr": "Kuhana riža izmiksana s bananom, cimetom i medom u kremasti puding, a preko njega topli umak od bobičastog voća.",
+   "min": 40
   },
   {
    "naslov": "Torta trio",
@@ -1359,7 +1422,10 @@
    "oznake": [
     "posno"
    ],
-   "naslov_hr": "Posne kakao kuglice"
+   "naslov_hr": "Posne kakao kuglice s narančom",
+   "cijeli": "2042f2c8db24",
+   "opis_hr": "Kuglice od mljevenog keksa, kakaa i soka od naranče, uvaljane u orahe ili keks. Bez pečenja, za pola sata.",
+   "min": 30
   },
   {
    "naslov": "Nadjev od dunja za štrudel",
