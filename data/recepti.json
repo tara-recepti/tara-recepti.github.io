@@ -19,7 +19,10 @@
    "dodano": "2027-01-02T05:30:14Z",
    "vrsta": "kolaci",
    "oznake": [],
-   "naslov_hr": "Krofnice iz aparata"
+   "naslov_hr": "Krofnice iz aparata",
+   "cijeli": "c611e943daae",
+   "opis_hr": "Male krofnice s jogurtom pečene u aparatu za krofne, umočene u tamnu i bijelu čokoladu.",
+   "min": 60
   },
   {
    "naslov": "Pljeskavice",
@@ -50,7 +53,10 @@
    "oznake": [
     "posno"
    ],
-   "naslov_hr": "Posni crni kolač"
+   "naslov_hr": "Posni crni kolač",
+   "cijeli": "3d46a30abd29",
+   "opis_hr": "Brzi posni kolač od mineralne vode, kakaa i cimeta, bez jaja i mlijeka. Sve se izmiješa u jednoj zdjeli.",
+   "min": 45
   },
   {
    "naslov": "Posni trouglići sa sirom",
@@ -93,7 +99,10 @@
    "dodano": "2027-01-02T05:30:14Z",
    "vrsta": "kolaci",
    "oznake": [],
-   "naslov_hr": "Novogodišnji keksići"
+   "naslov_hr": "Novogodišnji keksići s cimetom",
+   "cijeli": "3ebdb5edfda1",
+   "opis_hr": "Maslačni keksići s cimetom kojima se valjkom s uzorkom utisnu blagdanski motivi prije izrezivanja.",
+   "min": 105
   },
   {
    "naslov": "Rum dugmići (posni)",
@@ -108,7 +117,10 @@
    "oznake": [
     "posno"
    ],
-   "naslov_hr": "Rum dugmići (posni)"
+   "naslov_hr": "Posni rum dugmići",
+   "cijeli": "ba5d51903333",
+   "opis_hr": "Čokoladne kuglice s orasima i aromom ruma, s udubinom punjenom pekmezom od marelica. Bez pečenja.",
+   "min": 50
   },
   {
    "naslov": "Trouglovi sa krem bananicama i kružiće sa želeom",
@@ -121,7 +133,10 @@
    "dodano": "2027-01-02T05:30:14Z",
    "vrsta": "kolaci",
    "oznake": [],
-   "naslov_hr": "Trokuti s krem bananicama i kružiće sa želeom"
+   "naslov_hr": "Trokuti s bananicama i kornetići sa želeom",
+   "cijeli": "0324602158eb",
+   "opis_hr": "Čokoladni fil s keksom i orasima u trokutastom kalupu obloženom oblandom, s krem bananicama u sredini. Od ostatka se rade mali kornetići sa želeom.",
+   "min": 30
   },
   {
    "naslov": "Pork Fried Rice",
@@ -151,7 +166,10 @@
    "oznake": [
     "posno"
    ],
-   "naslov_hr": "6 recepata za posne sitne kolače"
+   "naslov_hr": "6 posnih sitnih kolača",
+   "cijeli": "f3ed9a4198eb",
+   "opis_hr": "Šest posnih sitnih kolača za blagdanski pladanj: karamel oblande, čokoladne šnite s lješnjacima, kuglice zrna kave, pralinei s kikiriki maslacem, oblande s kikirikijem i košarice s malinama.",
+   "min": 60
   },
   {
    "naslov": "Popsi sa plazmom",
@@ -164,7 +182,10 @@
    "dodano": "2027-01-01T05:46:40Z",
    "vrsta": "kolaci",
    "oznake": [],
-   "naslov_hr": "Popsi s plazmom"
+   "naslov_hr": "Cake pops od Plazma keksa",
+   "cijeli": "455362c2e30b",
+   "opis_hr": "Kuglice od mljevenog keksa na štapiću, umočene u čokoladu i posute šarenim mrvicama. Slatkiš za dječje zabave, bez pečenja.",
+   "min": 30
   },
   {
    "naslov": "Posna sarma sa prosom",
@@ -197,7 +218,10 @@
    "oznake": [
     "posno"
    ],
-   "naslov_hr": "Slatki praznični štapići, posno"
+   "naslov_hr": "Posni slatki praznični štapići",
+   "cijeli": "420c9b593573",
+   "opis_hr": "Šareni upleteni štapići od tri boje tijesta (bijelo, kakao i obojeno), preliveni hladnim sirupom čim izađu iz pećnice.",
+   "min": 40
   },
   {
    "naslov": "Posne snikers bombice",
@@ -212,7 +236,10 @@
    "oznake": [
     "posno"
    ],
-   "naslov_hr": "Posne snikers bombice"
+   "naslov_hr": "Posne snickers bombice s kikirikijem",
+   "cijeli": "cd25942c85e6",
+   "opis_hr": "Kuglice od kikirikija, čokolade i mljevenog keksa, uvaljane u sitno samljeveni kikiriki.",
+   "min": 30
   },
   {
    "naslov": "Praznični keksići",
@@ -225,7 +252,10 @@
    "dodano": "2027-01-01T05:46:40Z",
    "vrsta": "kolaci",
    "oznake": [],
-   "naslov_hr": "Praznični keksići"
+   "naslov_hr": "Praznični keksići s čokoladom",
+   "cijeli": "763a18d81373",
+   "opis_hr": "Posni keksići s limunom, izrezani kalupima, umočeni u tamnu i bijelu čokoladu i ukrašeni. Okrugli se spajaju pekmezom.",
+   "min": 60
   },
   {
    "naslov": "Novogodišnji venčić",
@@ -267,7 +297,10 @@
    "dodano": "2026-12-31T05:42:05Z",
    "vrsta": "kolaci",
    "oznake": [],
-   "naslov_hr": "Čia puding s kokosom i narom"
+   "naslov_hr": "Chia puding s kokosom i narom",
+   "cijeli": "9f224873c06c",
+   "opis_hr": "Jogurt s chia sjemenkama, zobi i kokosovim brašnom, ostavljen u hladnjaku da se zgusne i posut narom.",
+   "min": 40
   },
   {
    "naslov": "Mafini-projice sa palentom",
@@ -349,7 +382,10 @@
    "oznake": [
     "posno"
    ],
-   "naslov_hr": "Posne košnice"
+   "naslov_hr": "Posne košnice",
+   "cijeli": "cd6f35f74eca",
+   "opis_hr": "Male košnice od oraha, čokolade i mljevenog keksa, oblikovane u kalupu i ukrašene lješnjakom. Bez pečenja.",
+   "min": 30
   },
   {
    "komentara": 790,
@@ -526,7 +562,10 @@
    "dodano": "2026-12-28T05:49:14Z",
    "vrsta": "kolaci",
    "oznake": [],
-   "naslov_hr": "Rafaelo kuglice"
+   "naslov_hr": "Rafaelo kuglice s lješnjakom",
+   "cijeli": "8b0d7c04099e",
+   "opis_hr": "Kokos kuglice od mlijeka u prahu s prženim lješnjakom u sredini, uvaljane u kokos. Bez pečenja.",
+   "min": 45
   },
   {
    "naslov": "Kanapei",
@@ -557,7 +596,10 @@
    "oznake": [
     "posno"
    ],
-   "naslov_hr": "Posne cimet rolice"
+   "naslov_hr": "Posne cimet rolice s glazurom",
+   "cijeli": "03f88d68af66",
+   "opis_hr": "Mekane dizane rolice s nadjevom od smeđeg šećera i cimeta, pečene u biljnom vrhnju i premazane glazurom.",
+   "min": 120
   },
   {
    "naslov": "Kolač sa bundevom i jabukom bez brašna",
@@ -570,7 +612,10 @@
    "dodano": "2026-12-28T05:49:14Z",
    "vrsta": "kolaci",
    "oznake": [],
-   "naslov_hr": "Kolač s bundevom i jabukom bez brašna"
+   "naslov_hr": "Kolač s bundevom i jabukom bez brašna",
+   "cijeli": "ccd7d39e414d",
+   "opis_hr": "Sočan kolač od ribane bundeve i jabuka, s grizom i mljevenim keksom umjesto brašna, premazan pekmezom i posut orasima.",
+   "min": 50
   },
   {
    "naslov": "Pečene urme sa čokoladom i orasima",
@@ -583,7 +628,10 @@
    "dodano": "2026-12-28T05:49:14Z",
    "vrsta": "kolaci",
    "oznake": [],
-   "naslov_hr": "Pečene urme s čokoladom i orasima"
+   "naslov_hr": "Pečene datulje s čokoladom i orasima",
+   "cijeli": "b33ff42f1543",
+   "opis_hr": "Datulja, kockica čokolade i polovica oraha, deset minuta u pećnici. Najbrži slatkiš za goste.",
+   "min": 20
   },
   {
    "naslov": "Integralna pogača",
@@ -625,7 +673,10 @@
    "dodano": "2026-12-26T05:29:34Z",
    "vrsta": "kolaci",
    "oznake": [],
-   "naslov_hr": "Kocke s mlijekom u prahu i keksom"
+   "naslov_hr": "Kocke s mlijekom u prahu i keksom",
+   "cijeli": "dc52c768d26d",
+   "opis_hr": "Slatke kocke od mlijeka u prahu i mljevenog keksa, gotove za četvrt sata i bez pečenja.",
+   "min": 15
   },
   {
    "naslov": "Posna salata sa cveklom i ribom",
@@ -670,7 +721,10 @@
    "oznake": [
     "posno"
    ],
-   "naslov_hr": "Posni rolat s krem bananicama"
+   "naslov_hr": "Posni rolat s čokoladnim bananicama",
+   "cijeli": "e6d42479232c",
+   "opis_hr": "Rolat od oraha i mljevenog keksa kuhanih u šećernom sirupu, smotan oko čokoladnih krem bananica. Bez pečenja.",
+   "min": 30
   },
   {
    "naslov": "Posna pita sa šampinjonima i ajvarom",
@@ -852,7 +906,10 @@
    "dodano": "2026-12-25T05:41:29Z",
    "vrsta": "kolaci",
    "oznake": [],
-   "naslov_hr": "Dalgona kava"
+   "naslov_hr": "Dalgona kava",
+   "cijeli": "3d6a7e6e3846",
+   "opis_hr": "Pjenasta krema od instant kave, šećera i vruće vode preko hladnog mlijeka. Gotovo za par minuta.",
+   "min": 20
   },
   {
    "naslov": "Sutlijaš sa pudingom od čokolade",
@@ -865,7 +922,10 @@
    "dodano": "2026-12-25T05:41:29Z",
    "vrsta": "kolaci",
    "oznake": [],
-   "naslov_hr": "Sutlijaš s pudingom od čokolade"
+   "naslov_hr": "Sutlijaš s čokoladnim pudingom",
+   "cijeli": "128b51e695f9",
+   "opis_hr": "Kremasta riža na mlijeku kojoj se pri kraju doda čokoladni puding. Poslužuje se u zdjelicama, ukrašena po želji.",
+   "min": 45
   },
   {
    "naslov": "Štrudla sa makom i grizom",
@@ -987,7 +1047,10 @@
    "oznake": [
     "posno"
    ],
-   "naslov_hr": "Posna Grilijaž oblanda"
+   "naslov_hr": "Posne grilijaš oblande",
+   "cijeli": "ae40f68088cc",
+   "opis_hr": "Karamel s orasima i mljevenim keksom između dvije oblande. Brz posni kolač za pola sata, bez pećnice.",
+   "min": 30
   },
   {
    "naslov": "Batat iz rerne",
@@ -1032,7 +1095,10 @@
    "dodano": "2026-12-23T05:38:05Z",
    "vrsta": "kolaci",
    "oznake": [],
-   "naslov_hr": "Paša lokum (Sultanova sarma)"
+   "naslov_hr": "Paša lokum (Sultanova sarma)",
+   "cijeli": "ae034366480d",
+   "opis_hr": "Čokoladna krema razmazana po kokosu, premazana šlagom i smotana u rolice. Kolač bez pečenja.",
+   "min": 80
   },
   {
    "naslov": "Keks kolač sa mangom",
@@ -1086,7 +1152,10 @@
    "dodano": "2026-12-23T05:38:05Z",
    "vrsta": "kolaci",
    "oznake": [],
-   "naslov_hr": "Kolač s rogačem i višnjama"
+   "naslov_hr": "Kolač s rogačem i višnjama",
+   "cijeli": "22c8656b95d1",
+   "opis_hr": "Sočan kolač od rogača s rumom i puno višanja, posut šećerom u prahu.",
+   "min": 60
   },
   {
    "naslov": "Korneti od integralnih tortilja",
@@ -1132,7 +1201,10 @@
    "oznake": [
     "posno"
    ],
-   "naslov_hr": "Posne vanilice"
+   "naslov_hr": "Posne vanilice",
+   "cijeli": "e55d3c42398e",
+   "opis_hr": "Klasične vanilice s orasima i limunom, napravljene s posnim margarinom, slijepljene pekmezom i obilno posute šećerom u prahu.",
+   "min": 60
   },
   {
    "naslov": "Jelenina voćna posna torta",
@@ -1285,7 +1357,10 @@
    "dodano": "2026-12-21T05:49:19Z",
    "vrsta": "kolaci",
    "oznake": [],
-   "naslov_hr": "Lažni čupavci s grizom i mlevenim keksom"
+   "naslov_hr": "Lažni čupavci od griza i keksa",
+   "cijeli": "afa12bd0e172",
+   "opis_hr": "Čokoladni griz skuhan kao puding, ohlađen, izrezan na kocke i uvaljan u mljeveni keks. Izgledaju kao čupavci, a nema pečenja.",
+   "min": 135
   },
   {
    "naslov": "Španski omlet sa krompirom",
@@ -1311,7 +1386,10 @@
    "dodano": "2026-12-21T05:49:19Z",
    "vrsta": "kolaci",
    "oznake": [],
-   "naslov_hr": "Keksi s cimetom"
+   "naslov_hr": "Keksi s cimetom i pekmezom",
+   "cijeli": "3d4dd16b2bf1",
+   "opis_hr": "Prhki keksi s bademima i cimetom, slijepljeni pekmezom. Gornji imaju rupicu i posuti su šećerom u prahu.",
+   "min": 110
   },
   {
    "naslov": "Mamina omiljena torta",
@@ -1407,7 +1485,10 @@
    "dodano": "2026-12-21T05:49:19Z",
    "vrsta": "kruh",
    "oznake": [],
-   "naslov_hr": "Mini palačinke s ovsenim pahuljicama i bananama"
+   "naslov_hr": "Mini palačinke od zobi i banane",
+   "cijeli": "f884f400d3cd",
+   "opis_hr": "Debele male palačinke od zobenih pahuljica i banane, bez brašna i šećera. Smjesa se samo izmiksa u blenderu.",
+   "min": 15
   },
   {
    "naslov": "Posne kakao kuglice",

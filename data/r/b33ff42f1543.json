@@ -1,0 +1,22 @@
+{
+ "id": "b33ff42f1543",
+ "naslov": "Pečene datulje s čokoladom i orasima",
+ "uvod": "Datulja, kockica čokolade i polovica oraha, deset minuta u pećnici. Najbrži slatkiš za goste.",
+ "porcije": 10,
+ "min": 20,
+ "tezina": "Lako",
+ "sastojci": [
+  "10 datulja bez koštica",
+  "10 kockica čokolade za kuhanje",
+  "10 polovica oraha"
+ ],
+ "koraci": [
+  "Datulje rasporedi na lim, na svaku stavi kockicu čokolade i polovicu oraha i lagano pritisni.",
+  "Peci 10 minuta na 180 °C.",
+  "Ostavi da se ohlade prije jela."
+ ],
+ "crtez": "cake",
+ "izvor": "Recepti.com",
+ "url": "https://www.recepti.com/kuvar/kolaci/63375-pecene-urme-sa-cokoladom-i-orasima",
+ "vrsta": "kolaci"
+}
