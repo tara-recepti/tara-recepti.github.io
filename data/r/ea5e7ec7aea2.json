@@ -1,0 +1,30 @@
+{
+ "id": "ea5e7ec7aea2",
+ "naslov": "Keksi s krem sirom",
+ "uvod": "Mekani, maslačni keksići od samo šest sastojaka. Krem sir im daje nježnu, gotovo kremastu sredinu.",
+ "porcije": 9,
+ "min": 30,
+ "tezina": "Lako",
+ "sastojci": [
+  "113 g slanog maslaca, omekšalog",
+  "113 g krem sira, omekšalog",
+  "100 g šećera",
+  "120 g glatkog brašna",
+  "1/2 žličice praška za pecivo",
+  "1/2 žličice ekstrakta vanilije",
+  "šećer u prahu za posipanje, po želji"
+ ],
+ "koraci": [
+  "Zagrij pećnicu na 175 °C i obloži dva lima papirom za pečenje.",
+  "Omekšali maslac i krem sir izmiksaj ručnim mikserom u glatku, pjenastu smjesu.",
+  "Umiješaj šećer i vaniliju.",
+  "Dodaj brašno i prašak za pecivo i miješaj dok ne dobiješ mekano tijesto.",
+  "Oblikuj kuglice od oko žlicu tijesta (promjera 2,5 cm) i složi ih na lim s razmakom od oko 5 cm.",
+  "Peci 12 do 15 minuta, dok rubovi tek ne počnu dobivati boju.",
+  "Ostavi ih 5 minuta na limu, pa prebaci na rešetku da se potpuno ohlade. Po želji pospi šećerom u prahu."
+ ],
+ "crtez": "cake",
+ "izvor": "Budget Bytes",
+ "url": "https://www.budgetbytes.com/cream-cheese-cookies/",
+ "vrsta": "kolaci"
+}

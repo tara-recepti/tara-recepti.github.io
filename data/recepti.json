@@ -129,7 +129,11 @@
    "datum": "2027-01-01T14:30:00Z",
    "dodano": "2027-01-02T05:30:14Z",
    "vrsta": "glavna",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "85590c07f254",
+   "naslov_hr": "Pržena riža sa svinjetinom",
+   "opis_hr": "Brza pržena riža od ostataka riže, sa svinjetinom, jajima, graškom i mrkvom, začinjena soja i umakom od kamenica.",
+   "min": 35
   },
   {
    "naslov": "6 recepata za posne sitne kolače",
@@ -240,7 +244,11 @@
    "datum": "2026-12-31T14:30:00Z",
    "dodano": "2027-01-01T05:46:40Z",
    "vrsta": "dorucak",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "f1eed3385302",
+   "naslov_hr": "Congee, azijska rižina kaša s piletinom",
+   "opis_hr": "Kremasta slana kaša od riže s piletinom, đumbirom i gljivama shiitake, kuhana u ekspres loncu (Instant Pot). Na vrh idu mladi luk, kikiriki i sezamovo ulje.",
+   "min": 70
   },
   {
    "naslov": "Čia puding sa kokosom i narom",
@@ -290,7 +298,11 @@
    "datum": "2026-12-30T14:30:00Z",
    "dodano": "2026-12-31T05:42:05Z",
    "vrsta": "glavna",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "31c5ed608325",
+   "naslov_hr": "Hoppin' John, grah crno oko sa šunkom i rižom",
+   "opis_hr": "Južnjačko novogodišnje jelo iz SAD-a: grah crno oko sa šunkom, povrćem i cajun začinom, poslužen preko riže.",
+   "min": 45
   },
   {
    "naslov": "Slatki kroasani",
@@ -345,7 +357,11 @@
    "vrsta": "predjela",
    "oznake": [
     "brzo"
-   ]
+   ],
+   "cijeli": "d6247e0e8c68",
+   "naslov_hr": "Umak od sira za nachose u 5 minuta",
+   "opis_hr": "Gusti topli umak od cheddara za nachose, krumpiriće ili povrće. Gotov je za pet minuta, od maslaca, brašna, mlijeka i sira.",
+   "min": 5
   },
   {
    "naslov": "Panetone",
@@ -357,7 +373,10 @@
    "datum": "2026-12-28T12:43:17Z",
    "dodano": "2026-12-29T06:15:02Z",
    "vrsta": "glavna",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "98d7d5a3c8c4",
+   "naslov_hr": "Panetone s čokoladom i grožđicama",
+   "opis_hr": "Domaći panetone s biljnim mlijekom, žumanjcima, čokoladom i grožđicama, pečen polako na najnižoj temperaturi pećnice."
   },
   {
    "naslov": "Kiseli kupus sa lososom",
@@ -680,7 +699,11 @@
    "datum": "2026-12-25T14:30:00Z",
    "dodano": "2026-12-26T05:29:34Z",
    "vrsta": "glavna",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "e8c4b1e8856c",
+   "naslov_hr": "Mesne okruglice u umaku od rajčice iz sporog lonca",
+   "opis_hr": "Sočne okruglice s rikotom i parmezanom koje se sirove stave u umak od rajčice i polako kuhaju u sporom loncu.",
+   "min": 270
   },
   {
    "naslov": "Starinska pita sa sirom",
@@ -858,7 +881,11 @@
    "vrsta": "dorucak",
    "oznake": [
     "brzo"
-   ]
+   ],
+   "cijeli": "64cdd445f010",
+   "naslov_hr": "Dutch baby, napuhana palačinka iz pećnice",
+   "opis_hr": "Jedna velika palačinka pečena u vrućoj tavi od lijevanog željeza. U pećnici se napuhne i dobije hrskave rubove.",
+   "min": 30
   },
   {
    "naslov": "Kolač od limuna s krem sirom",
@@ -870,7 +897,10 @@
    "datum": "2026-12-23T11:22:23Z",
    "dodano": "2026-12-24T05:39:08Z",
    "vrsta": "kolaci",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "b21499b3aa54",
+   "naslov_hr": "Kolač od limuna s krem sirom",
+   "opis_hr": "Gusto, maslačno tijesto s limunom i preko njega krema od svježeg sira. Peče se dok sredina još ostane malo mekana."
   },
   {
    "naslov": "Posni pasulj sa povrćem i pinđurom",
@@ -1104,7 +1134,10 @@
    "datum": "2026-12-23T01:36:11Z",
    "dodano": "2026-12-23T05:38:05Z",
    "vrsta": "glavna",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "384a48ea4656",
+   "naslov_hr": "Božićna proteinska pavlova sa skyrom i voćem",
+   "opis_hr": "Lagana pavlova s malo šećera, premazana kremom od skyra i proteina i prekrivena svježim voćem. Složi se tik prije posluživanja."
   },
   {
    "naslov": "Božićni brownie od bundeve",
@@ -1116,7 +1149,10 @@
    "datum": "2026-12-23T01:23:50Z",
    "dodano": "2026-12-23T05:38:05Z",
    "vrsta": "kolaci",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "9c2bdc9fd97d",
+   "naslov_hr": "Božićni brownie od bundeve",
+   "opis_hr": "Sočan brownie od pirea bundeve i zobenog brašna, bez bijelog šećera, s kremom od grčkog jogurta i krem sira."
   },
   {
    "naslov": "Naopaki kolač s narančama",
@@ -1128,7 +1164,10 @@
    "datum": "2026-12-22T11:44:00Z",
    "dodano": "2026-12-23T05:38:05Z",
    "vrsta": "kolaci",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "5bd4e2e6e3f8",
+   "naslov_hr": "Naopaki kolač s narančama",
+   "opis_hr": "Na dnu kalupa karamelizirane ploške naranče, a preko njih sočno tijesto s kiselim vrhnjem. Nakon pečenja se okrene naopako."
   },
   {
    "naslov": "Manicotti",
@@ -1139,7 +1178,11 @@
    "datum": "2026-12-21T14:30:00Z",
    "dodano": "2026-12-22T05:37:39Z",
    "vrsta": "glavna",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "5ace430df21e",
+   "naslov_hr": "Manicotti punjeni rikotom",
+   "opis_hr": "Velike cijevi tjestenine punjene rikotom, mozzarellom i parmezanom, pečene u umaku od rajčice.",
+   "min": 60
   },
   {
    "naslov": "Posni pica rolat",
@@ -1359,7 +1402,11 @@
    "vrsta": "kolaci",
    "oznake": [
     "brzo"
-   ]
+   ],
+   "cijeli": "ea5e7ec7aea2",
+   "naslov_hr": "Keksi s krem sirom",
+   "opis_hr": "Mekani, maslačni keksići od samo šest sastojaka. Krem sir im daje nježnu, gotovo kremastu sredinu.",
+   "min": 30
   },
   {
    "naslov": "Cranberry Orange Roast Chicken Thighs",
@@ -1370,7 +1417,11 @@
    "datum": "2026-12-18T14:30:00Z",
    "dodano": "2026-12-19T05:21:52Z",
    "vrsta": "glavna",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "e9b3f27b887f",
+   "naslov_hr": "Pečeni pileći zabatci s brusnicama i narančom",
+   "opis_hr": "Hrskavi zabatci pečeni u tavi na umaku od naranče, brusnica, senfa i javorovog sirupa. Svečano jelo za blagdanski stol.",
+   "min": 120
   },
   {
    "naslov": "Posne kiflice sa majonezom",
@@ -1538,7 +1589,11 @@
    "datum": "2026-12-16T14:30:00Z",
    "dodano": "2026-12-17T05:31:24Z",
    "vrsta": "predjela",
-   "oznake": []
+   "oznake": [],
+   "cijeli": "6e60f3aee221",
+   "naslov_hr": "Mesne okruglice u slatko-ljutom umaku od grožđa",
+   "opis_hr": "Američki klasik za zabave: okruglice od junetine i svinjetine u umaku od želea od grožđa i čili umaka, dovršene u sporom loncu.",
+   "min": 85
   },
   {
    "naslov": "Domaće taljatele",

@@ -1,0 +1,37 @@
+{
+ "id": "31c5ed608325",
+ "naslov": "Hoppin' John, grah crno oko sa šunkom i rižom",
+ "uvod": "Južnjačko novogodišnje jelo iz SAD-a: grah crno oko sa šunkom, povrćem i cajun začinom, poslužen preko riže.",
+ "porcije": 6,
+ "min": 45,
+ "tezina": "Lako",
+ "sastojci": [
+  "1 žlica ulja",
+  "300 g kuhane šunke, narezane na kockice",
+  "1 manji luk (275 g), na kockice",
+  "2 stabljike celera (110 g), na kockice",
+  "1 zelena paprika (230 g), na kockice",
+  "2 režnja češnjaka, sitno sjeckana",
+  "1/2 žličice krupno mljevenog crnog papra",
+  "1 žličica cajun začina",
+  "1/4 žličice suhog timijana",
+  "2 konzerve (po oko 440 g) graha crno oko, ocijeđenog i ispranog",
+  "480 ml pilećeg temeljca",
+  "350 g dugozrnate bijele riže",
+  "530 ml vode"
+ ],
+ "koraci": [
+  "Nareži luk, celer i papriku na kockice i nasjeckaj češnjak.",
+  "U velikom loncu zagrij ulje na srednjoj vatri. Prži šunku oko 5 minuta dok ne porumeni, pa je izvadi.",
+  "Dodaj luk, celer, papriku i češnjak i pirjaj 5 minuta, povremeno miješajući.",
+  "Umiješaj papar, cajun začin i timijan.",
+  "Dodaj grah i temeljac, pusti da lagano zakuha i kuhaj 20 minuta, povremeno miješajući.",
+  "Dok se grah kuha, skuhaj rižu u vodi prema uputi na pakiranju.",
+  "Vrati šunku u lonac i zagrij.",
+  "Kušaj, prilagodi začine i poslužuj preko riže."
+ ],
+ "crtez": "soup",
+ "izvor": "Budget Bytes",
+ "url": "https://www.budgetbytes.com/hoppin-john/",
+ "vrsta": "glavna"
+}
